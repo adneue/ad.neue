@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>ad.neue</title>
+<meta name="description" content="새로운 것을 향하는 디자이너 정다은의 포트폴리오">
+<link rel="icon" href="favicon.ico" sizes="32x32"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:title" content="ad.neue"><meta property="og:description" content="새로운 것을 향하는 디자이너 정다은의 포트폴리오"><meta property="og:url" content="https://adneue.github.io/ad.neue/"><meta property="og:image" content="https://adneue.github.io/ad.neue/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--glass:rgba(108,108,108,.42);--glass2:rgba(108,108,108,.62);--f:clamp(9px,calc(100vw/120),13px);--gr:#d7d7d7;--tx:#1e1e1e;--tm:#6b6b6b;--pn:#e3e3e3;--m1:#ee3f18;--s1:#7d1d0a;--m2:#2746f5;--s2:#0f1d6b;--m3:#007a4d;--s3:#0b3a28;--m4:#7a3df0;--m5:#e0307a;--s5:#6b0f3a;--m6:#0083a3}
+:root.dark{color-scheme:dark;--gr:#080808;--tx:#d7d7d7;--tm:#8a8a8a;--pn:#171717;--s1:#ffb199;--m2:#5873ff;--s2:#b3c0ff;--m3:#1fa873;--s3:#9adcc0;--m4:#9a6bff;--m5:#f0508f;--s5:#ffb3d0;--m6:#1ea5c7}
+html,body{transition:background-color .4s}
+
+/* 드래그해 고른 글자는 버밀리온 */
+::selection{background:#FF4B1F;color:#fff;text-shadow:none;-webkit-text-fill-color:#fff;fill:#fff}img::selection,video::selection,canvas::selection,iframe::selection{background:transparent}
+@font-face{font-family:"Ioskeley Mono";font-weight:600;src:url(data:font/woff2;base64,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) format("woff2")}
+@font-face{font-family:"Ioskeley Mono";font-weight:400;src:url(data:font/woff2;base64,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) format("woff2")}
+/* 1920 시안 기준. --u는 시안의 1px이며 화면 폭에 비례한다 */
+:root{--u:calc(100vw/1920);--margin:calc(20*var(--u));--gutter:calc(40*var(--u));--tight:calc(14*var(--u));--top:max(160*var(--u),24*var(--u) + 8.6*var(--f));--col:calc((100vw - 2*var(--margin) - 11*var(--gutter))/12);--mark:calc(8*var(--col) + 7*var(--gutter));--round:4px}
+html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
+html,body{margin:0;height:100%;background:var(--gr)}
+html:not(.work){overflow:hidden}
+/* 메뉴: ad.neue와 같은 높이에 한 줄. 10, 11, 12단에서 시작한다 */
+nav svg{position:absolute;z-index:1}
+.logo{left:calc(20*var(--u) - 1.25*var(--f));top:calc(38*var(--u) - 2.375*var(--f));width:calc(6.25*var(--f));height:calc(3.5*var(--f))}
+.menu{left:calc(1460*var(--u) - .5*var(--f));top:calc(24*var(--u));width:calc(5.25*var(--f));height:calc(6.75*var(--f))}
+nav a{outline:none;cursor:pointer}
+nav rect{fill:transparent}
+nav text{font:600 16px "Ioskeley Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.08em;fill:var(--tx)}
+/* 밑줄: 왼쪽에서 그어지고, 벗어나면 오른쪽으로 빠진다 */
+nav .logo a:focus-visible text{fill:var(--tm)}
+nav line{stroke:var(--tx);stroke-width:1.5;transform-box:fill-box;transform:scaleX(0);transform-origin:right;transition:transform .32s cubic-bezier(.65,0,.2,1)}
+nav a[aria-current] line,nav a:focus-visible line{transform:scaleX(1);transform-origin:left}
+@media(hover:hover){.menu a:hover line{transform:scaleX(1);transform-origin:left}}
+@media(prefers-reduced-motion:reduce){nav line{transition:none}}
+/* 그래픽: 3~10단, 화면 정중앙 */
+#mark{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:var(--mark);height:min(calc(var(--mark)*.24749),calc(100dvh - 300*var(--u)));overflow:visible;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+/* Work: 12단을 6단씩 두 칸. 이름은 왼쪽 끝, 분야는 오른쪽 끝에 맞춘다 */
+#works{list-style:none;margin:0;box-sizing:border-box;padding:var(--top) var(--margin) calc(88*var(--u));display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(72*var(--u)) var(--tight);--k:var(--u);}
+#works[hidden]{display:none}
+
+.cover{position:relative;aspect-ratio:16/9;display:grid;place-items:center}
+.cover::before{content:"";position:absolute;inset:0;background:var(--pn);border-radius:var(--round)}
+
+.cover img{display:block;width:100%;height:100%;object-fit:cover}
+.info{margin-top:calc(12*var(--u));font:600 var(--f)/1.25 "Ioskeley Mono",ui-monospace,Menlo,Consolas,"Apple SD Gothic Neo","Malgun Gothic",monospace;letter-spacing:-.08em;word-spacing:-.1em;color:var(--tx)}
+.info h2,.info p{margin:0;font:inherit}
+.info h2{flex:none}
+.info p{color:var(--tm);font-weight:400;font-size:.9em;line-height:1.45;text-wrap:pretty}
+#works a{display:block;color:inherit;text-decoration:none;outline:none}
+.info h2{background:linear-gradient(var(--tx),var(--tx)) right 100%/0 calc(1.5*var(--u)) no-repeat;padding-bottom:calc(3*var(--u));transition:background-size .32s cubic-bezier(.65,0,.2,1)}
+#works a:focus-visible h2{background-position:left 100%;background-size:100% calc(1.5*var(--u))}
+/* 상세: 이미지는 가운데 4~9단(933), 메뉴보다 아래(160)에서 시작. 이름과 정보는 왼쪽 1~2단, 설명은 메뉴와 같은 오른쪽 10~12단에 고정한다 */
+#works.ghost{position:fixed;left:0;right:0;pointer-events:none;opacity:0;transition:opacity .35s}
+#project{position:relative;z-index:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);align-items:start;padding:var(--top) var(--margin) var(--margin)}
+#project[hidden]{display:none}
+#project.bye{position:fixed;left:0;right:0;pointer-events:none;z-index:2}
+/* 케이스 페이지가 있는 프로젝트: 첫 이미지가 자리 잡으면 같은 배치의 페이지를 위에 얹는다 */
+html.full,html.full body{overflow:hidden}
+.sheet{position:fixed;left:0;top:0;width:100vw;height:100dvh;z-index:1;border:0;display:block;opacity:0;transition:opacity .3s;color-scheme:normal}
+.sheet.on{opacity:1}
+/* 메뉴 글자는 배경에 맞춰 밝기가 뒤집힌다. 내리면 비키고 올리면 돌아온다 */
+nav svg{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+/* 동그란 아이콘 버튼: 확대 보기와 밝기 */
+.ctl{position:fixed;z-index:4;right:var(--margin);bottom:var(--margin);display:flex;flex-direction:column;gap:max(6px,calc(8*var(--u)))}
+.ctl button{display:grid;place-items:center;margin:0;padding:0;border:0;width:max(30px,calc(36*var(--u)));height:max(30px,calc(36*var(--u)));border-radius:50%;background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;cursor:pointer;transition:background-color .25s}
+.ctl svg{width:max(15px,calc(18*var(--u)));height:auto;fill:currentColor}/* 바깥 네모는 화면, 채운 네모는 내용. 누르면 내용이 화면을 채운다 */
+.ctl .ex rect{fill:transparent;stroke:currentColor;stroke-width:1.5}.ctl .ex .in{fill:currentColor;x:3.2px;y:9.4px;width:7.4px;height:7.4px;transition:y .45s cubic-bezier(.65,0,.2,1),width .45s cubic-bezier(.65,0,.2,1),height .45s cubic-bezier(.65,0,.2,1)}
+.wide .ctl .ex .in{y:3.2px;width:13.6px;height:13.6px}
+.ctl .dl circle{stroke:currentColor;stroke-width:1.5;fill:transparent;transition:fill .35s}.ctl .dl circle+circle{fill:currentColor}.dark .ctl .dl circle{fill:currentColor}.dark .ctl .dl circle+circle{fill:transparent}
+@media(hover:hover){.ctl button:hover{background:var(--glass2)}}
+.ctl button:focus{outline:none}.ctl button:focus-visible{outline:1.5px solid var(--tx);outline-offset:2px}
+
+.ctl .ex{display:none}.detail .ctl .ex{display:grid}
+.logo,.menu,.ctl{transition:opacity .3s}
+.wide .logo,.wide .menu,.viewing .logo,.viewing .menu,.viewing .ctl{opacity:0;pointer-events:none}
+.viewing:not(.full) #project{z-index:60}
+.wide #project{padding:var(--margin)}.wide .shots{grid-column:1/-1}.wide .side{display:none}
+.viewer{position:fixed;inset:0;z-index:60;background:var(--gr);color:var(--tx);opacity:0;transition:opacity .3s;touch-action:none}
+.viewer[hidden]{display:none}.viewer.on{opacity:1}
+.viewer button{position:absolute;z-index:62;margin:0;padding:0;border:0;background:none;color:inherit;width:56px;height:56px;cursor:pointer}
+.viewer button::before,.viewer button::after{content:"";position:absolute;box-sizing:border-box}
+.viewer .vx{right:4px;top:4px}.vx::before,.vx::after{left:19px;top:27px;width:18px;height:1.5px;background:currentColor;transform:rotate(45deg)}.vx::after{transform:rotate(-45deg)}
+.viewer .vp{left:4px;top:calc(50% - 28px)}.viewer .vn{right:4px;top:calc(50% - 28px)}
+.vp::before,.vn::before{left:20px;top:21px;width:14px;height:14px;border:solid currentColor;border-width:1.5px 0 0 1.5px;transform:rotate(-45deg);transition:translate .25s}
+.vn::before{left:22px;transform:rotate(135deg)}
+@media(hover:hover){.vp:hover::before{translate:-4px 0}.vn:hover::before{translate:4px 0}}
+.viewer button:focus{outline:none}.viewer button:focus-visible{outline:1.5px solid currentColor;outline-offset:-12px}
+.viewer.one .vp,.viewer.one .vn{display:none}
+.vc{position:absolute;left:0;right:0;bottom:20px;text-align:center;font:400 13px/1 "Ioskeley Mono",ui-monospace,monospace;letter-spacing:-.055em;word-spacing:-.14em;color:var(--tm)}
+html.viewing{overflow:hidden!important}
+.chip{position:fixed;left:0;top:0;z-index:99;pointer-events:none;display:grid;place-items:center;box-sizing:border-box;height:30px;padding:0 11px;border-radius:4px;background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);color:#fff;font:600 12px/1 "Ioskeley Mono",ui-monospace,monospace;letter-spacing:-.06em;word-spacing:-.14em;white-space:nowrap;opacity:0;transform:translate(-50%,-50%) scale(.9);transition:opacity .18s,transform .25s cubic-bezier(.2,.7,.2,1),width .2s,height .2s}
+.chip.on{opacity:1;transform:translate(-50%,-50%)}
+.chip.dot{width:12px;height:12px;padding:0;border-radius:50%;background:rgba(96,96,96,.55);-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+/* 누를 수 있는 곳: 글자와 아이콘이 비치는 고리 */
+.chip.dot.link{width:26px;height:26px;background:rgba(140,140,140,.12);-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 1.5px rgba(140,140,140,.75)}
+html.point,html.point *{cursor:none!important}
+.chip.drag{width:34px;height:34px;padding:0;border-radius:50%}
+.chip svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+[data-view]{cursor:zoom-in}[data-view]:focus{outline:none}[data-view]:focus-visible{outline:1.5px solid var(--tx);outline-offset:3px}
+
+/* 상세에서는 양옆 글과 함께 메뉴도 고정한다 */
+body:has(#project:not([hidden]):not(.bye)) nav svg{position:fixed;z-index:3}
+html.full nav svg{z-index:3;mix-blend-mode:difference}
+html.full nav text{fill:#fff}html.full nav line{stroke:#fff}
+.side{--dn:calc(1.8*var(--f));grid-row:1;position:sticky;top:calc(var(--top) + var(--dn));margin-top:var(--dn);max-height:calc(100dvh - var(--top) - var(--dn) - 20*var(--u));overflow:auto;scrollbar-width:none;color:var(--tx);-webkit-font-smoothing:auto}
+.side::-webkit-scrollbar{display:none}
+.side.l{grid-column:1/4}.side.r{grid-column:10/13;max-height:calc(100dvh - var(--top) - var(--dn) - 112px)}
+.go{position:relative;display:inline-block;width:.68em;height:.68em;margin-left:.5em;color:inherit;overflow:visible}.go::after{content:"";position:absolute;inset:-12px}.go svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.5;overflow:visible;transition:transform .3s cubic-bezier(.2,.7,.2,1)}.go:hover svg,.go:focus-visible svg{transform:translate(2px,-2px)}
+.side h1{margin:0 0 calc(1.5*var(--f));font:600 calc(1.35*var(--f))/.926 "Ioskeley Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.08em;word-spacing:-.1em}
+.side dl{margin:0;display:grid;grid-template-columns:5.2em 1fr;row-gap:.5em}
+.side dl,.side p,.side h2{font:400 var(--f)/1.5 "Ioskeley Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.055em;word-spacing:-.14em}
+.side dt,.side dd,.side p{margin:0}.side p{white-space:pre-line}#project .side p+p{margin-top:calc(2.4*var(--f))}
+.side dt,.side .team,.side [lang=en]{color:var(--tm)}.side .team{margin-bottom:2em}.side .team:empty{display:none}.side dt:has(+dd:empty),.side dd:empty{display:none}
+/* 왼쪽 맞춤. 단어 단위로 줄을 바꿔 오른쪽 끝은 자연스럽게 흘린다 */
+.side p{text-align:left;text-wrap:pretty}
+.side p[lang=ko]{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.7;letter-spacing:-.035em;word-spacing:-.02em;word-break:keep-all;margin:0}.side h2{margin:0 0 1.5em;line-height:1.25;color:var(--tm)}.side p[lang=en]{margin-top:1.2em}
+
+.shots{grid-column:4/10;grid-row:1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--tight)}
+.shot{grid-column:1/-1;position:relative;aspect-ratio:16/9}
+.pane{position:absolute;left:0;top:0;width:100%;height:100%;display:grid;place-items:center;overflow:hidden;background:var(--pn);border-radius:var(--round);--bg:var(--pn);--k:var(--u)}
+
+.pane>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shot.third{grid-column:span 2}.pane.card{background:#fff}.card svg,.card canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.shot.half{grid-column:span 3}@media(min-width:701px){.shot.fit{width:var(--w);align-self:start}.shot.fit+.shot.fit{justify-self:end}.shot.tall{grid-row:span 2;aspect-ratio:auto!important}}
+/* 인스타그램 피드: 오른쪽에서 왼쪽으로 흐른다 */
+.pane:has(>.strip){background:none}.strip{position:absolute;left:0;top:0;height:100%;display:flex;gap:var(--tight);width:max-content;animation:strip 60s linear infinite}
+.pane .strip img{position:static;width:auto;height:100%;aspect-ratio:var(--sr,4/5);border-radius:var(--round)}
+@keyframes strip{to{transform:translateX(calc(-50% - var(--tight)/2))}}@media(prefers-reduced-motion:reduce){.strip{animation:none}}
+/* 인스타그램 스토리 */
+.band{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:3.4%}.band video{height:67.5%;aspect-ratio:9/16;object-fit:cover;border-radius:calc(8*var(--u))}
+.pane img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* halo 첫 이미지는 원본 비율(1920x1325). 썸네일이 커지는 동안 위아래를 원본 사진이 채운다 */
+.full .shot{aspect-ratio:1920/1325}
+.full .pane{background:#05070c url(halo/img/hero.jpg) center/cover no-repeat}
+.full .pane img{object-fit:contain;-webkit-mask:linear-gradient(transparent 9%,#000 22%,#000 78%,transparent 91%);mask:linear-gradient(transparent 9%,#000 22%,#000 78%,transparent 91%)}
+#project .side,.shot+.shot{opacity:0;transition:opacity .4s}
+#project.on .side,#project.on .shot+.shot{opacity:1;transition-delay:.5s}
+@media(prefers-reduced-motion:reduce){#project .side,.shot+.shot,#works.ghost{transition:none!important}}
+.clip{position:absolute;inset:0;z-index:2;overflow:hidden;border-radius:var(--round)}
+/* Gallery: 모든 작업 이미지를 섞어 비율 그대로 쌓는다. 이름과 정보는 크게 띄웠을 때만 나온다 */
+#gallery{position:relative;z-index:0;display:flex;align-items:flex-start;gap:var(--tight);padding:var(--top) var(--margin) calc(88*var(--u))}#gallery[hidden]{display:none}.viewing #gallery{z-index:60}
+.gc{flex:1 1 0;min-width:0;display:grid;gap:var(--tight)}
+.gi{margin:0}.gb{position:relative;overflow:hidden;border-radius:var(--round);background:var(--pn)}.gb img,.gb video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gi{animation:gi .8s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:calc(min(var(--i),14)*45ms)}@keyframes gi{from{opacity:0;transform:translateY(calc(28*var(--u)))}}@media(prefers-reduced-motion:reduce){.gi{animation:none}}
+html.gallery nav svg{position:fixed;z-index:3;mix-blend-mode:difference}html.gallery nav text{fill:#fff}html.gallery nav line{stroke:#fff}html.gallery.away nav svg{transform:translateY(-130%)}
+@media(max-width:700px){.gc{gap:12px}#gallery{padding-top:160px;gap:12px}}
+/* About: 상세 화면의 글 묶음과 같은 크기, 같은 높이. 가운데는 비운다 */
+#about{box-sizing:border-box;min-height:100dvh;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:1fr auto;column-gap:var(--gutter);align-items:start;padding:calc(var(--top) + 1.8*var(--f)) var(--margin) var(--margin);row-gap:calc(72*var(--u));color:var(--tx);font:400 var(--f)/1.5 "Ioskeley Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.055em;word-spacing:-.14em}#about[hidden]{display:none}
+#about .d0{grid-column:1/4;margin-top:calc(-.42*var(--f))}#about .dd{grid-column:4/7}#about .d2{margin-top:calc(2.6*var(--f))}#about .d3{grid-column:10/13;grid-row:2}
+#about h2{margin:0 0 calc(1.5*var(--f));font:600 calc(1.35*var(--f))/.926 "Ioskeley Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.08em}
+#about p,#about dl,#about dd{margin:0}#about p{text-wrap:pretty}
+#about p[lang=en],#about dt,#about i{color:var(--tm)}
+#about p[lang=ko],#about dd{font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.7;letter-spacing:-.035em;word-spacing:-.02em;word-break:keep-all}
+#about .d1 p,#about .d2 p{font-size:.92em;max-width:23em}#about p+p{margin-top:1em}#about .d0>p{font-size:1.35em;line-height:1.6;letter-spacing:-.04em}
+#about dl{display:grid;grid-template-columns:6.6em 1fr}#about dt{grid-column:1;line-height:1.7}#about dd{grid-column:2;display:flex}#about dd+dt,#about dd+dt+dd{margin-top:1.4em}
+#about i{flex:none;width:3.4em;font:inherit;font-family:"Ioskeley Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.055em}
+#about a{color:inherit;text-decoration:none;outline:none;font-family:"Ioskeley Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.055em;background:linear-gradient(currentColor,currentColor) right 100%/0 1px no-repeat;transition:background-size .32s cubic-bezier(.65,0,.2,1)}#about a:focus-visible{background-position:left 100%;background-size:100% 1px}
+@media(hover:hover){#about a:hover{background-position:left 100%;background-size:100% 1px}}
+#about{animation:abt .6s backwards}@keyframes abt{from{opacity:0}}@media(prefers-reduced-motion:reduce){#about{animation:none}}
+@media(max-width:700px){#about.about{display:block;min-height:0;padding:168px 20px 72px;font-size:13px}#about.about[hidden]{display:none}#about h2{font-size:18px;margin-bottom:14px}#about .d1{margin-top:48px}#about .d2{margin-top:32px}#about .d3{margin-top:72px}#about dd{font-size:14px}#about .d1 p,#about .d2 p{font-size:12.5px}#about .d0>p{font-size:17px}}
+/* Gallery 크게 보기: 왼쪽에 이름, 가운데 사진, 오른쪽에 정보. 상세와 같은 단과 높이라 넘어가도 이름이 그 자리에 있다 */
+.vg .vp,.vg .vn{display:none}.vf{position:absolute;inset:0;pointer-events:none;box-sizing:border-box;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gutter);align-items:center;padding:0 var(--margin)}
+.vt{grid-column:1/4;justify-self:start;pointer-events:auto;color:var(--tx);text-decoration:none;font:600 calc(1.35*var(--f))/.926 "Ioskeley Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.08em;word-spacing:-.1em;position:relative}.vt::after{content:"";position:absolute;inset:-14px}
+.vt span{background:linear-gradient(currentColor,currentColor) right 100%/0 1.5px no-repeat;padding-bottom:3px;transition:background-size .32s cubic-bezier(.65,0,.2,1)}.vt:focus{outline:none}.vt:focus-visible span{background-position:left 100%;background-size:100% 1.5px}@media(hover:hover){.vt:hover span{background-position:left 100%;background-size:100% 1.5px}}
+.vd{grid-column:10/13;margin:0;display:grid;grid-template-columns:5.2em 1fr;row-gap:.5em;font:400 var(--f)/1.5 "Ioskeley Mono",ui-monospace,Menlo,Consolas,monospace;letter-spacing:-.055em;word-spacing:-.14em}.vd dd{margin:0}.vd dt{color:var(--tm)}
+.vg .vc{left:var(--margin);right:auto;bottom:var(--margin);font-size:var(--f)}
+@media(max-width:700px){.vf{align-items:start;inset:0 0 auto;padding:0 16px;grid-template-columns:auto 1fr;column-gap:28px}.vt,.vd{grid-column:auto}.vt{font-size:18px}.vd{font-size:12px}.vd .tl{display:none}.vg .vc{left:16px;bottom:20px;font-size:12px}}
+/* 색 바탕 가운데에 여백을 두고 놓는 영상 */
+.boxed.boxed>video{margin:auto;width:auto;height:100%;aspect-ratio:3/4}
+/* LET'S SYNC! 글자: 칸 바탕색과 글자가 함께 한 칸씩 넘어간다 */
+.lt img{visibility:hidden}.lt img.on{visibility:visible}
+/* 전환: 로고가 사라지고 작업 칸이 차례로 떠오른다 */
+#mark{transition:opacity .5s}
+.work #mark{opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
+#works li{opacity:0;transform:translateY(calc(28*var(--u)));transition:opacity .25s}
+#works.on li{opacity:1;transform:none;transition:opacity .6s,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(.15s + var(--i)*70ms)}
+#works.still li{transition:none}
+@media(prefers-reduced-motion:reduce){#works li,#mark{transition:none!important}}
+@media(max-width:700px){#works{grid-template-columns:minmax(0,1fr);row-gap:56px;padding-block:160px 64px;--k:.62px}.pane{--k:.62px}html.away nav svg{transform:translateY(-130%)}html.away .ctl{opacity:0;pointer-events:none}.detail .ctl .ex{display:none}body:has(#project:not([hidden]):not(.bye)) nav svg{position:absolute}html.full nav svg{position:fixed!important}#project{display:flex;flex-direction:column;align-items:stretch;padding:108px 20px 20px}.shots.shots{grid-column:1/-1}.shot.half,.shot.third{grid-column:1/-1}.side.side{position:static;margin:0;padding:0;max-height:none}.side h1{margin-bottom:24px}.side dl{font-size:13px;row-gap:8px}.side p.team{font-size:13px;margin-bottom:26px}.side h2{font-size:13px;margin-bottom:12px}.side p[lang=ko]{font-size:14px}.side p[lang=en]{font-size:12.5px}.side.r{margin:28px 0 32px}.side p[lang=en]{margin-top:12px}}
+@media(max-width:700px){:root{--u:1px;--f:16px;--mark:calc(100vw - 2*var(--margin))}.menu{left:auto;right:10px}}
+</style>
+<style>
+/* Pretendard, (c) 2021 Kil Hyung-jin, SIL Open Font License 1.1 */
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.0.woff2) format("woff2");unicode-range:U+f9ca-fa0b,U+ff03-ff05,U+ff07,U+ff0a-ff0b,U+ff0d-ff19,U+ff1b,U+ff1d,U+ff20-ff5b,U+ff5d,U+ffe0-ffe3,U+ffe5-ffe6}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.1.woff2) format("woff2");unicode-range:U+d723-d728,U+d72a-d733,U+d735-d748,U+d74a-d74f,U+d752-d753,U+d755-d757,U+d75a-d75f,U+d762-d764,U+d766-d768,U+d76a-d76b,U+d76d-d76f,U+d771-d787,U+d789-d78b,U+d78d-d78f,U+d791-d797,U+d79a,U+d79c,U+d79e-d7a3,U+f900-f909,U+f90b-f92e}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.2.woff2) format("woff2");unicode-range:U+d679-d68b,U+d68e-d69e,U+d6a0,U+d6a2-d6a7,U+d6a9-d6c3,U+d6c6-d6c7,U+d6c9-d6cb,U+d6cd-d6d3,U+d6d5-d6d6,U+d6d8-d6e3,U+d6e5-d6e7,U+d6e9-d6fb,U+d6fd-d717,U+d719-d71f,U+d721-d722}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.3.woff2) format("woff2");unicode-range:U+d5bc-d5c7,U+d5ca-d5cb,U+d5cd-d5cf,U+d5d1-d5d7,U+d5d9-d5da,U+d5dc,U+d5de-d5e3,U+d5e6-d5e7,U+d5e9-d5eb,U+d5ed-d5f6,U+d5f8,U+d5fa-d5ff,U+d602-d603,U+d605-d607,U+d609-d60f,U+d612-d613,U+d616-d61b,U+d61d-d637,U+d63a-d63b,U+d63d-d63f,U+d641-d647,U+d64a-d64c,U+d64e-d653,U+d656-d657,U+d659-d65b,U+d65d-d666,U+d668,U+d66a-d678}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.4.woff2) format("woff2");unicode-range:U+d507,U+d509-d50b,U+d50d-d513,U+d515-d53b,U+d53e-d53f,U+d541-d543,U+d545-d54c,U+d54e,U+d550,U+d552-d557,U+d55a-d55b,U+d55d-d55f,U+d561-d564,U+d566-d567,U+d56a,U+d56c,U+d56e-d573,U+d576-d577,U+d579-d583,U+d585-d586,U+d58a-d5a4,U+d5a6-d5bb}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.5.woff2) format("woff2");unicode-range:U+d464-d477,U+d47a-d47b,U+d47d-d47f,U+d481-d487,U+d489-d48a,U+d48c,U+d48e-d4e7,U+d4e9-d503,U+d505-d506}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.6.woff2) format("woff2");unicode-range:U+d3bf-d3c7,U+d3ca-d3cf,U+d3d1-d3eb,U+d3ee-d3ef,U+d3f1-d3f3,U+d3f5-d3fb,U+d3fd-d400,U+d402-d45b,U+d45d-d463}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.7.woff2) format("woff2");unicode-range:U+d2ff,U+d302-d304,U+d306-d30b,U+d30f,U+d311-d313,U+d315-d31b,U+d31e,U+d322-d324,U+d326-d327,U+d32a-d32b,U+d32d-d32f,U+d331-d337,U+d339-d33c,U+d33e-d37b,U+d37e-d37f,U+d381-d383,U+d385-d38b,U+d38e-d390,U+d392-d397,U+d39a-d39b,U+d39d-d39f,U+d3a1-d3a7,U+d3a9-d3aa,U+d3ac,U+d3ae-d3b3,U+d3b5-d3b7,U+d3b9-d3bb,U+d3bd-d3be}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.8.woff2) format("woff2");unicode-range:U+d257-d27f,U+d281-d29b,U+d29d-d29f,U+d2a1-d2ab,U+d2ad-d2b7,U+d2ba-d2bb,U+d2bd-d2bf,U+d2c1-d2c7,U+d2c9-d2ef,U+d2f2-d2f3,U+d2f5-d2f7,U+d2f9-d2fe}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.9.woff2) format("woff2");unicode-range:U+d1b4,U+d1b6-d1f3,U+d1f5-d22b,U+d22e-d22f,U+d231-d233,U+d235-d23b,U+d23d-d240,U+d242-d256}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.10.woff2) format("woff2");unicode-range:U+d105-d12f,U+d132-d133,U+d135-d137,U+d139-d13f,U+d141-d142,U+d144,U+d146-d14b,U+d14e-d14f,U+d151-d153,U+d155-d15b,U+d15e-d187,U+d189-d19f,U+d1a2-d1a3,U+d1a5-d1a7,U+d1a9-d1af,U+d1b2-d1b3}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.11.woff2) format("woff2");unicode-range:U+d04b-d04f,U+d051-d057,U+d059-d06b,U+d06d-d06f,U+d071-d073,U+d075-d07b,U+d07e-d0a3,U+d0a6-d0a7,U+d0a9-d0ab,U+d0ad-d0b3,U+d0b6,U+d0b8,U+d0ba-d0bf,U+d0c2-d0c3,U+d0c5-d0c7,U+d0c9-d0cf,U+d0d2,U+d0d6-d0db,U+d0de-d0df,U+d0e1-d0e3,U+d0e5-d0eb,U+d0ee-d0f0,U+d0f2-d104}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.12.woff2) format("woff2");unicode-range:U+cfa2-cfc3,U+cfc5-cfdf,U+cfe2-cfe3,U+cfe5-cfe7,U+cfe9-cff4,U+cff6-cffb,U+cffd-cfff,U+d001-d003,U+d005-d017,U+d019-d033,U+d036-d037,U+d039-d03b,U+d03d-d04a}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.13.woff2) format("woff2");unicode-range:U+cef0-cef3,U+cef6,U+cef9-ceff,U+cf01-cf03,U+cf05-cf07,U+cf09-cf0f,U+cf11-cf12,U+cf14-cf1b,U+cf1d-cf1f,U+cf21-cf2f,U+cf31-cf53,U+cf56-cf57,U+cf59-cf5b,U+cf5d-cf63,U+cf66,U+cf68,U+cf6a-cf6f,U+cf71-cf84,U+cf86-cf8b,U+cf8d-cfa1}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.14.woff2) format("woff2");unicode-range:U+ce3c-ce57,U+ce5a-ce5b,U+ce5d-ce5f,U+ce61-ce67,U+ce6a,U+ce6c,U+ce6e-ce73,U+ce76-ce77,U+ce79-ce7b,U+ce7d-ce83,U+ce85-ce88,U+ce8a-ce8f,U+ce91-ce93,U+ce95-ce97,U+ce99-ce9f,U+cea2,U+cea4-ceab,U+cead-cee3,U+cee6-cee7,U+cee9-ceeb,U+ceed-ceef}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.15.woff2) format("woff2");unicode-range:U+cd92-cd93,U+cd96-cd97,U+cd99-cd9b,U+cd9d-cda3,U+cda6-cda8,U+cdaa-cdaf,U+cdb1-cdc3,U+cdc5-cdcb,U+cdcd-cde7,U+cde9-ce03,U+ce05-ce1f,U+ce22-ce34,U+ce36-ce3b}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.16.woff2) format("woff2");unicode-range:U+ccef-cd07,U+cd0a-cd0b,U+cd0d-cd1a,U+cd1c,U+cd1e-cd2b,U+cd2d-cd5b,U+cd5d-cd77,U+cd79-cd91}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.17.woff2) format("woff2");unicode-range:U+cc3f-cc43,U+cc46-cc47,U+cc49-cc4b,U+cc4d-cc53,U+cc55-cc58,U+cc5a-cc5f,U+cc61-cc97,U+cc9a-cc9b,U+cc9d-cc9f,U+cca1-cca7,U+ccaa,U+ccac,U+ccae-ccb3,U+ccb6-ccb7,U+ccb9-ccbb,U+ccbd-cccf,U+ccd1-cce3,U+cce5-ccee}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.18.woff2) format("woff2");unicode-range:U+cb91-cbd3,U+cbd5-cbe3,U+cbe5-cc0b,U+cc0e-cc0f,U+cc11-cc13,U+cc15-cc1b,U+cc1d-cc20,U+cc23-cc27,U+cc2a-cc2b,U+cc2d,U+cc2f,U+cc31-cc37,U+cc3a,U+cc3c}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.19.woff2) format("woff2");unicode-range:U+caf4-cb47,U+cb4a-cb90}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.20.woff2) format("woff2");unicode-range:U+ca4a-ca4b,U+ca4e-ca4f,U+ca51-ca53,U+ca55-ca5b,U+ca5d-ca60,U+ca62-ca83,U+ca85-cabb,U+cabe-cabf,U+cac1-cac3,U+cac5-cacb,U+cacd-cad0,U+cad2,U+cad4-cad8,U+cada-caf3}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.21.woff2) format("woff2");unicode-range:U+c996-c997,U+c99a-c99c,U+c99e-c9bf,U+c9c2-c9c3,U+c9c5-c9c7,U+c9c9-c9cf,U+c9d2,U+c9d4,U+c9d7-c9d8,U+c9db,U+c9de-c9df,U+c9e1-c9e3,U+c9e5-c9e6,U+c9e8-c9eb,U+c9ee-c9f0,U+c9f2-c9f7,U+c9f9-ca0b,U+ca0d-ca28,U+ca2a-ca49}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.22.woff2) format("woff2");unicode-range:U+c8e9-c8f4,U+c8f6-c8fb,U+c8fe-c8ff,U+c901-c903,U+c905-c90b,U+c90e-c910,U+c912-c917,U+c919-c92b,U+c92d-c94f,U+c951-c953,U+c955-c96b,U+c96d-c973,U+c975-c987,U+c98a-c98b,U+c98d-c98f,U+c991-c995}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.23.woff2) format("woff2");unicode-range:U+c841-c84b,U+c84d-c86f,U+c872-c873,U+c875-c877,U+c879-c87f,U+c882-c884,U+c887-c88a,U+c88d-c8c3,U+c8c5-c8df,U+c8e1-c8e8}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.24.woff2) format("woff2");unicode-range:U+c779-c77b,U+c77e-c782,U+c786,U+c78b,U+c78d,U+c78f,U+c792-c793,U+c795,U+c797,U+c799-c79f,U+c7a2,U+c7a7-c7ab,U+c7ae-c7bb,U+c7bd-c7c0,U+c7c2-c7c7,U+c7c9-c7dc,U+c7de-c7ff,U+c802-c803,U+c805-c807,U+c809,U+c80b-c80f,U+c812,U+c814,U+c817-c81b,U+c81e-c81f,U+c821-c823,U+c825-c82e,U+c830-c837,U+c839-c83b,U+c83d-c840}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.25.woff2) format("woff2");unicode-range:U+c6bb-c6bf,U+c6c2,U+c6c4,U+c6c6-c6cb,U+c6ce-c6cf,U+c6d1-c6d3,U+c6d5-c6db,U+c6dd-c6df,U+c6e1-c6e7,U+c6e9-c6eb,U+c6ed-c6ef,U+c6f1-c6f8,U+c6fa-c703,U+c705-c707,U+c709-c70b,U+c70d-c716,U+c718,U+c71a-c71f,U+c722-c723,U+c725-c727,U+c729-c734,U+c736-c73b,U+c73e-c73f,U+c741-c743,U+c745-c74b,U+c74e-c750,U+c752-c757,U+c759-c773,U+c776-c777}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.26.woff2) format("woff2");unicode-range:U+c5f5-c5fb,U+c5fe,U+c602-c605,U+c607,U+c609-c60f,U+c611-c61a,U+c61c-c623,U+c626-c627,U+c629-c62b,U+c62d,U+c62f-c632,U+c636,U+c638,U+c63a-c63f,U+c642-c643,U+c645-c647,U+c649-c652,U+c656-c65b,U+c65d-c65f,U+c661-c663,U+c665-c677,U+c679-c67b,U+c67d-c693,U+c696-c697,U+c699-c69b,U+c69d-c6a3,U+c6a6,U+c6a8,U+c6aa-c6af,U+c6b2-c6b3,U+c6b5-c6b7,U+c6b9-c6ba}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.27.woff2) format("woff2");unicode-range:U+c517-c527,U+c52a-c52b,U+c52d-c52f,U+c531-c538,U+c53a,U+c53c,U+c53e-c543,U+c546-c547,U+c54b,U+c54d-c552,U+c556,U+c55a-c55b,U+c55d,U+c55f,U+c562-c563,U+c565-c567,U+c569-c56f,U+c572,U+c574,U+c576-c57b,U+c57e-c57f,U+c581-c583,U+c585-c586,U+c588-c58b,U+c58e,U+c590,U+c592-c596,U+c599-c5b3,U+c5b6-c5b7,U+c5ba,U+c5be-c5c3,U+c5ca-c5cb,U+c5cd,U+c5cf,U+c5d2-c5d3,U+c5d5-c5d7,U+c5d9-c5df,U+c5e1-c5e2,U+c5e4,U+c5e6-c5eb,U+c5ef,U+c5f1-c5f3}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.28.woff2) format("woff2");unicode-range:U+c475-c4ef,U+c4f2-c4f3,U+c4f5-c4f7,U+c4f9-c4ff,U+c502-c50b,U+c50d-c516}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.29.woff2) format("woff2");unicode-range:U+c3d0-c3d7,U+c3da-c3db,U+c3dd-c3de,U+c3e1-c3ec,U+c3ee-c3f3,U+c3f5-c42b,U+c42d-c463,U+c466-c474}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.30.woff2) format("woff2");unicode-range:U+c32b-c367,U+c36a-c36b,U+c36d-c36f,U+c371-c377,U+c37a-c37b,U+c37e-c383,U+c385-c387,U+c389-c3cf}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.31.woff2) format("woff2");unicode-range:U+c26a-c26b,U+c26d-c26f,U+c271-c273,U+c275-c27b,U+c27e-c287,U+c289-c28f,U+c291-c297,U+c299-c29a,U+c29c-c2a3,U+c2a5-c2a7,U+c2a9-c2ab,U+c2ad-c2b3,U+c2b6,U+c2b8,U+c2ba-c2bb,U+c2bd-c2db,U+c2de-c2df,U+c2e1-c2e2,U+c2e5-c2ea,U+c2ee,U+c2f0,U+c2f2-c2f5,U+c2f7,U+c2fa-c2fb,U+c2fd-c2ff,U+c301-c307,U+c309-c30c,U+c30e-c312,U+c315-c323,U+c325-c328,U+c32a}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.32.woff2) format("woff2");unicode-range:U+c1bc-c1c3,U+c1c5-c1df,U+c1e1-c1fb,U+c1fd-c203,U+c205-c20c,U+c20e,U+c210-c217,U+c21a-c21b,U+c21d-c21e,U+c221-c227,U+c229-c22a,U+c22c,U+c22e,U+c230,U+c233-c24f,U+c251-c257,U+c259-c269}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.33.woff2) format("woff2");unicode-range:U+c101-c11b,U+c11f,U+c121-c123,U+c125-c12b,U+c12e,U+c132-c137,U+c13a-c13b,U+c13d-c13f,U+c141-c147,U+c14a,U+c14c-c153,U+c155-c157,U+c159-c15b,U+c15d-c166,U+c169-c16f,U+c171-c177,U+c179-c18b,U+c18e-c18f,U+c191-c193,U+c195-c19b,U+c19d-c19e,U+c1a0,U+c1a2-c1a4,U+c1a6-c1bb}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.34.woff2) format("woff2");unicode-range:U+c049-c057,U+c059-c05b,U+c05d-c05f,U+c061-c067,U+c069-c08f,U+c091-c0ab,U+c0ae-c0af,U+c0b1-c0b3,U+c0b5,U+c0b7-c0bb,U+c0be,U+c0c2-c0c7,U+c0ca-c0cb,U+c0cd-c0cf,U+c0d1-c0d7,U+c0d9-c0da,U+c0dc,U+c0de-c0e3,U+c0e5-c0eb,U+c0ed-c0f3,U+c0f6,U+c0f8,U+c0fa-c0ff}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.35.woff2) format("woff2");unicode-range:U+bfa7-bfaf,U+bfb1-bfc4,U+bfc6-bfcb,U+bfce-bfcf,U+bfd1-bfd3,U+bfd5-bfdb,U+bfdd-c048}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.36.woff2) format("woff2");unicode-range:U+bf07,U+bf09-bf3f,U+bf41-bf4f,U+bf52-bf54,U+bf56-bfa6}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.37.woff2) format("woff2");unicode-range:U+be56,U+be58,U+be5c-be5f,U+be62-be63,U+be65-be67,U+be69-be74,U+be76-be7b,U+be7e-be7f,U+be81-be8e,U+be90,U+be92-bea7,U+bea9-becf,U+bed2-bed3,U+bed5-bed6,U+bed9-bee3,U+bee6-bf06}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.38.woff2) format("woff2");unicode-range:U+bdb0-bdd3,U+bdd5-bdef,U+bdf1-be0b,U+be0d-be0f,U+be11-be13,U+be15-be43,U+be46-be47,U+be49-be4b,U+be4d-be53}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.39.woff2) format("woff2");unicode-range:U+bd03,U+bd06,U+bd08,U+bd0a-bd0f,U+bd11-bd22,U+bd25-bd47,U+bd49-bd58,U+bd5a-bd7f,U+bd82-bd83,U+bd85-bd87,U+bd8a-bd8f,U+bd91-bd92,U+bd94,U+bd96-bd98,U+bd9a-bdaf}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.40.woff2) format("woff2");unicode-range:U+bc4e-bc83,U+bc86-bc87,U+bc89-bc8b,U+bc8d-bc93,U+bc96,U+bc98,U+bc9b-bc9f,U+bca2-bca3,U+bca5-bca7,U+bca9-bcb2,U+bcb4-bcbb,U+bcbe-bcbf,U+bcc1-bcc3,U+bcc5-bccc,U+bcce-bcd0,U+bcd2-bcd4,U+bcd6-bcf3,U+bcf7,U+bcf9-bcfb,U+bcfd-bd02}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.41.woff2) format("woff2");unicode-range:U+bb90-bba3,U+bba5-bbab,U+bbad-bbbf,U+bbc1-bbf7,U+bbfa-bbfb,U+bbfd-bbfe,U+bc01-bc07,U+bc09-bc0a,U+bc0e,U+bc10,U+bc12-bc13,U+bc17,U+bc19-bc1a,U+bc1e,U+bc20-bc23,U+bc26,U+bc28,U+bc2a-bc2c,U+bc2e-bc2f,U+bc32-bc33,U+bc35-bc37,U+bc39-bc3f,U+bc41-bc42,U+bc44,U+bc46-bc48,U+bc4a-bc4d}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.42.woff2) format("woff2");unicode-range:U+bae6-bafb,U+bafd-bb17,U+bb19-bb33,U+bb37,U+bb39-bb3a,U+bb3d-bb43,U+bb45-bb46,U+bb48,U+bb4a-bb4f,U+bb51-bb53,U+bb55-bb57,U+bb59-bb62,U+bb64-bb8f}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.43.woff2) format("woff2");unicode-range:U+ba30-ba37,U+ba3a-ba3b,U+ba3d-ba3f,U+ba41-ba47,U+ba49-ba4a,U+ba4c,U+ba4e-ba53,U+ba56-ba57,U+ba59-ba5b,U+ba5d-ba63,U+ba65-ba66,U+ba68-ba6f,U+ba71-ba73,U+ba75-ba77,U+ba79-ba84,U+ba86,U+ba88-baa7,U+baaa,U+baad-baaf,U+bab1-bab7,U+baba,U+babc,U+babe-bae5}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.44.woff2) format("woff2");unicode-range:U+b96e-b973,U+b976-b977,U+b979-b97b,U+b97d-b983,U+b986,U+b988,U+b98a-b98d,U+b98f-b9ab,U+b9ae-b9af,U+b9b1-b9b3,U+b9b5-b9bb,U+b9be,U+b9c0,U+b9c2-b9c7,U+b9ca-b9cb,U+b9cd,U+b9d2-b9d7,U+b9da,U+b9dc,U+b9df-b9e0,U+b9e2,U+b9e6-b9e7,U+b9e9-b9f3,U+b9f6,U+b9f8,U+b9fb-ba2f}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.45.woff2) format("woff2");unicode-range:U+b8bf-b8cb,U+b8cd-b8e0,U+b8e2-b8e7,U+b8ea-b8eb,U+b8ed-b8ef,U+b8f1-b8f7,U+b8fa,U+b8fc,U+b8fe-b903,U+b905-b917,U+b919-b91f,U+b921-b93b,U+b93d-b957,U+b95a-b95b,U+b95d-b95f,U+b961-b967,U+b969-b96c}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.46.woff2) format("woff2");unicode-range:U+b80d-b80f,U+b811-b817,U+b81a,U+b81c-b823,U+b826-b827,U+b829-b82b,U+b82d-b833,U+b836,U+b83a-b83f,U+b841-b85b,U+b85e-b85f,U+b861-b863,U+b865-b86b,U+b86e,U+b870,U+b872-b8af,U+b8b1-b8be}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.47.woff2) format("woff2");unicode-range:U+b74d-b75f,U+b761-b763,U+b765-b774,U+b776-b77b,U+b77e-b77f,U+b781-b783,U+b785-b78b,U+b78e,U+b792-b796,U+b79a-b79b,U+b79d-b7a7,U+b7aa,U+b7ae-b7b3,U+b7b6-b7c8,U+b7ca-b7eb,U+b7ee-b7ef,U+b7f1-b7f3,U+b7f5-b7fb,U+b7fe,U+b802-b806,U+b80a-b80b}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.48.woff2) format("woff2");unicode-range:U+b6a7-b6aa,U+b6ac-b6b0,U+b6b2-b6ef,U+b6f1-b727,U+b72a-b72b,U+b72d-b72e,U+b731-b737,U+b739-b73a,U+b73c-b743,U+b745-b74c}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.49.woff2) format("woff2");unicode-range:U+b605-b60f,U+b612-b617,U+b619-b624,U+b626-b69b,U+b69e-b6a3,U+b6a5-b6a6}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.50.woff2) format("woff2");unicode-range:U+b55f,U+b562-b583,U+b585-b59f,U+b5a2-b5a3,U+b5a5-b5a7,U+b5a9-b5b2,U+b5b5-b5ba,U+b5bd-b604}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.51.woff2) format("woff2");unicode-range:U+b4a5-b4b6,U+b4b8-b4bf,U+b4c1-b4c7,U+b4c9-b4db,U+b4de-b4df,U+b4e1-b4e2,U+b4e5-b4eb,U+b4ee,U+b4f0,U+b4f2-b513,U+b516-b517,U+b519-b51a,U+b51d-b523,U+b526,U+b528,U+b52b-b52f,U+b532-b533,U+b535-b537,U+b539-b53f,U+b541-b544,U+b546-b54b,U+b54d-b54f,U+b551-b55b,U+b55d-b55e}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.52.woff2) format("woff2");unicode-range:U+b3f8-b3fb,U+b3fd-b40f,U+b411-b417,U+b419-b41b,U+b41d-b41f,U+b421-b427,U+b42a-b42b,U+b42d-b44f,U+b452-b453,U+b455-b457,U+b459-b45f,U+b462-b464,U+b466-b46b,U+b46d-b47f,U+b481-b4a3}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.53.woff2) format("woff2");unicode-range:U+b342-b353,U+b356-b357,U+b359-b35b,U+b35d-b35e,U+b360-b363,U+b366,U+b368,U+b36a-b36d,U+b36f,U+b372-b373,U+b375-b377,U+b379-b37f,U+b381-b382,U+b384,U+b386-b38b,U+b38d-b3c3,U+b3c6-b3c7,U+b3c9-b3ca,U+b3cd-b3d3,U+b3d6,U+b3d8,U+b3da-b3f7}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.54.woff2) format("woff2");unicode-range:U+b27c-b283,U+b285-b28f,U+b292-b293,U+b295-b297,U+b29a-b29f,U+b2a1-b2a4,U+b2a7-b2a9,U+b2ab,U+b2ad-b2c7,U+b2ca-b2cb,U+b2cd-b2cf,U+b2d1-b2d7,U+b2da,U+b2dc,U+b2de-b2e3,U+b2e7,U+b2e9-b2ea,U+b2ef-b2f3,U+b2f6,U+b2f8,U+b2fa-b2fb,U+b2fd-b2fe,U+b302-b303,U+b305-b307,U+b309-b30f,U+b312,U+b316-b31b,U+b31d-b341}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.55.woff2) format("woff2");unicode-range:U+b1d6-b1e7,U+b1e9-b1fc,U+b1fe-b203,U+b206-b207,U+b209-b20b,U+b20d-b213,U+b216-b21f,U+b221-b257,U+b259-b273,U+b275-b27b}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.56.woff2) format("woff2");unicode-range:U+b120-b122,U+b126-b127,U+b129-b12b,U+b12d-b133,U+b136,U+b138,U+b13a-b13f,U+b142-b143,U+b145-b14f,U+b151-b153,U+b156-b157,U+b159-b177,U+b17a-b17b,U+b17d-b17f,U+b181-b187,U+b189-b18c,U+b18e-b191,U+b195-b1a7,U+b1a9-b1cb,U+b1cd-b1d5}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.57.woff2) format("woff2");unicode-range:U+b05f-b07b,U+b07e-b07f,U+b081-b083,U+b085-b08b,U+b08d-b097,U+b09b,U+b09d-b09f,U+b0a2-b0a7,U+b0aa,U+b0b0,U+b0b2,U+b0b6-b0b7,U+b0b9-b0bb,U+b0bd-b0c3,U+b0c6-b0c7,U+b0ca-b0cf,U+b0d1-b0df,U+b0e1-b0e4,U+b0e6-b107,U+b10a-b10b,U+b10d-b10f,U+b111-b112,U+b114-b117,U+b119-b11a,U+b11c-b11f}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.58.woff2) format("woff2");unicode-range:U+afac-afb7,U+afba-afbb,U+afbd-afbf,U+afc1-afc6,U+afca-afcc,U+afce-afd3,U+afd5-afe7,U+afe9-afef,U+aff1-b00b,U+b00d-b00f,U+b011-b013,U+b015-b01b,U+b01d-b027,U+b029-b043,U+b045-b047,U+b049,U+b04b,U+b04d-b052,U+b055-b056,U+b058-b05c,U+b05e}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.59.woff2) format("woff2");unicode-range:U+af03-af07,U+af09-af2b,U+af2e-af33,U+af35-af3b,U+af3e-af40,U+af44-af47,U+af4a-af5c,U+af5e-af63,U+af65-af7f,U+af81-afab}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.60.woff2) format("woff2");unicode-range:U+ae56-ae5b,U+ae5e-ae60,U+ae62-ae64,U+ae66-ae67,U+ae69-ae6b,U+ae6d-ae83,U+ae85-aebb,U+aebf,U+aec1-aec3,U+aec5-aecb,U+aece,U+aed0,U+aed2-aed7,U+aed9-aef3,U+aef5-af02}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.61.woff2) format("woff2");unicode-range:U+ad9c-ada3,U+ada5-adbf,U+adc1-adc3,U+adc5-adc7,U+adc9-add2,U+add4-addb,U+addd-addf,U+ade1-ade3,U+ade5-adf7,U+adfa-adfb,U+adfd-adff,U+ae02-ae07,U+ae0a,U+ae0c,U+ae0e-ae13,U+ae15-ae2f,U+ae31-ae33,U+ae35-ae37,U+ae39-ae3f,U+ae42,U+ae44,U+ae46-ae49,U+ae4b,U+ae4f,U+ae51-ae53,U+ae55}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.62.woff2) format("woff2");unicode-range:U+ace2-ace3,U+ace5-ace6,U+ace9-acef,U+acf2,U+acf4,U+acf7-acfb,U+acfe-acff,U+ad01-ad03,U+ad05-ad0b,U+ad0d-ad10,U+ad12-ad1b,U+ad1d-ad33,U+ad35-ad48,U+ad4a-ad4f,U+ad51-ad6b,U+ad6e-ad6f,U+ad71-ad72,U+ad77-ad7c,U+ad7e,U+ad80,U+ad82-ad87,U+ad89-ad8b,U+ad8d-ad8f,U+ad91-ad9b}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.63.woff2) format("woff2");unicode-range:U+ac25-ac2c,U+ac2e,U+ac30,U+ac32-ac37,U+ac39-ac3f,U+ac41-ac4c,U+ac4e-ac6f,U+ac72-ac73,U+ac75-ac76,U+ac79-ac7f,U+ac82,U+ac84-ac88,U+ac8a-ac8b,U+ac8d-ac8f,U+ac91-ac93,U+ac95-ac9b,U+ac9d-ac9e,U+aca1-aca7,U+acab,U+acad-acaf,U+acb1-acb7,U+acba-acbb,U+acbe-acc0,U+acc2-acc3,U+acc5-acdf}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.64.woff2) format("woff2");unicode-range:U+99df,U+99ed,U+99f1,U+99ff,U+9a01,U+9a08,U+9a0e-9a0f,U+9a19,U+9a2b,U+9a30,U+9a36-9a37,U+9a40,U+9a43,U+9a45,U+9a4d,U+9a55,U+9a57,U+9a5a-9a5b,U+9a5f,U+9a62,U+9a65,U+9a69-9a6a,U+9aa8,U+9ab8,U+9ad3,U+9ae5,U+9aee,U+9b1a,U+9b27,U+9b2a,U+9b31,U+9b3c,U+9b41-9b45,U+9b4f,U+9b54,U+9b5a,U+9b6f,U+9b8e,U+9b91,U+9b9f,U+9bab,U+9bae,U+9bc9,U+9bd6,U+9be4,U+9be8,U+9c0d,U+9c10,U+9c12,U+9c15,U+9c25,U+9c32,U+9c3b,U+9c47,U+9c49,U+9c57,U+9ce5,U+9ce7,U+9ce9,U+9cf3-9cf4,U+9cf6,U+9d09,U+9d1b,U+9d26,U+9d28,U+9d3b,U+9d51,U+9d5d,U+9d60-9d61,U+9d6c,U+9d72,U+9da9,U+9daf,U+9db4,U+9dc4,U+9dd7,U+9df2,U+9df8-9dfa,U+9e1a,U+9e1e,U+9e75,U+9e79,U+9e7d,U+9e7f,U+9e92-9e93,U+9e97,U+9e9d,U+9e9f,U+9ea5,U+9eb4-9eb5,U+9ebb,U+9ebe,U+9ec3,U+9ecd-9ece,U+9ed4,U+9ed8,U+9edb-9edc,U+9ede,U+9ee8,U+9ef4,U+9f07-9f08,U+9f0e,U+9f13,U+9f20,U+9f3b,U+9f4a-9f4b,U+9f4e,U+9f52,U+9f5f,U+9f61,U+9f67,U+9f6a,U+9f6c,U+9f77,U+9f8d,U+9f90,U+9f95,U+9f9c,U+ac02-ac03,U+ac05-ac06,U+ac09-ac0f,U+ac17-ac18,U+ac1b,U+ac1e-ac1f,U+ac21-ac23}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.65.woff2) format("woff2");unicode-range:U+338c-339c,U+339f-33a0,U+33a2-33cb,U+33cf-33d0,U+33d3,U+33d6,U+33d8,U+33db-33dd,U+4e01,U+4e03,U+4e07-4e08,U+4e11,U+4e14-4e15,U+4e18-4e19,U+4e1e,U+4e32,U+4e38-4e39,U+4e42-4e43,U+4e45,U+4e4d-4e4f,U+4e56,U+4e58-4e59,U+4e5d-4e5e,U+4e6b,U+4e6d,U+4e73,U+4e76-4e77,U+4e7e,U+4e82,U+4e86,U+4e88,U+4e8e,U+4e90-4e92,U+4e94-4e95,U+4e98,U+4e9b,U+4e9e,U+4ea1-4ea2,U+4ea4-4ea6,U+4ea8,U+4eab,U+4ead-4eae,U+4eb6,U+4ec0-4ec1,U+4ec4,U+4ec7,U+4ecb,U+4ecd,U+4ed4-4ed5,U+4ed7-4ed9,U+4edd,U+4edf,U+4ee4,U+4ef0,U+4ef2,U+4ef6-4ef7,U+4efb,U+4f01,U+4f09,U+4f0b,U+4f0d-4f11,U+4f2f,U+4f34,U+4f36,U+4f38,U+4f3a,U+4f3c-4f3d}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.66.woff2) format("woff2");unicode-range:U+3136,U+3138,U+313a-3140,U+3143-3144,U+3150,U+3152,U+3154-3156,U+3158-315b,U+315d-315f,U+3162,U+3164-318c,U+318e,U+3200-321b,U+3231,U+3239,U+3251-325a,U+3260-327b,U+327e-327f,U+328a-3290,U+3294,U+329e,U+32a5,U+3380-3384,U+3388-338b}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.67.woff2) format("woff2");unicode-range:U+2f7d,U+2f7f-2f8b,U+2f8e-2f90,U+2f92-2f97,U+2f99-2fa0,U+2fa2-2fa3,U+2fa5-2fa9,U+2fac-2fb1,U+2fb3-2fbc,U+2fc1-2fca,U+2fcd-2fd4,U+3003,U+3012-3019,U+301c,U+301e-3020,U+3036,U+3041,U+3043,U+3045,U+3047,U+3049,U+304e,U+3050,U+3052,U+3056,U+305a,U+305c,U+305e,U+3062,U+3065,U+306c,U+3070-307d,U+3080,U+3085,U+3087,U+308e,U+3090-3091,U+30a1,U+30a5,U+30a9,U+30ae,U+30b1-30b2,U+30b4,U+30b6,U+30bc-30be,U+30c2,U+30c5,U+30cc,U+30d2,U+30d4,U+30d8-30dd,U+30e4,U+30e6,U+30e8,U+30ee,U+30f0-30f2,U+30f4-30f6,U+3133,U+3135}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.68.woff2) format("woff2");unicode-range:U+2541-254b,U+25a4-25a9,U+25b1,U+25b5,U+25b9,U+25bf,U+25c1,U+25c3,U+25c9-25ca,U+25cc,U+25ce,U+25d0-25d1,U+25e6,U+25ef,U+260f,U+261d,U+261f,U+262f,U+2660,U+2664,U+2667-2669,U+266d,U+266f,U+2716,U+271a,U+273d,U+2756,U+2776-277f,U+278a-2793,U+2963,U+2965,U+2ac5-2ac6,U+2acb-2acc,U+2f00,U+2f04,U+2f06,U+2f08,U+2f0a-2f0b,U+2f11-2f12,U+2f14,U+2f17-2f18,U+2f1c-2f1d,U+2f1f-2f20,U+2f23-2f26,U+2f28-2f29,U+2f2b,U+2f2d,U+2f2f-2f32,U+2f38,U+2f3c-2f40,U+2f42-2f4c,U+2f4f-2f52,U+2f54-2f58,U+2f5a-2f66,U+2f69-2f70,U+2f72-2f76,U+2f78,U+2f7a-2f7c}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.69.woff2) format("woff2");unicode-range:U+2479-2487,U+249c-24d1,U+24d3-24d7,U+24d9-24e9,U+24eb-24f4,U+2500-2501,U+2503,U+250c-2513,U+2515-2516,U+2518-2540}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.70.woff2) format("woff2");unicode-range:U+215b-215e,U+2162-2169,U+2170-2179,U+2195-2199,U+21b0-21b4,U+21bc,U+21c0,U+21c4-21c5,U+21cd,U+21cf-21d4,U+21e0-21e3,U+21e6-21e9,U+2200,U+2202-2203,U+2206-2209,U+220b-220c,U+220f,U+2211,U+2213,U+221a,U+221d-2220,U+2222,U+2225-2227,U+2229-222c,U+222e,U+2234-2237,U+223d,U+2243,U+2245,U+2248,U+2250-2253,U+225a,U+2260-2262,U+2264-2267,U+226a-226b,U+226e-2273,U+2276-2277,U+2279-227b,U+2280-2287,U+228a-228b,U+2295-2297,U+22a3-22a5,U+22bb-22bc,U+22ce-22cf,U+22da-22db,U+22ee-22ef,U+2306,U+2312,U+2314,U+2467-2478}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.71.woff2) format("woff2");unicode-range:U+81-82,U+84,U+a2-a5,U+a7-a8,U+aa,U+ac,U+b1-b3,U+b6,U+b8-ba,U+bc-be,U+c0,U+c2,U+c6-cb,U+ce-d0,U+d4,U+d8-d9,U+db-dc,U+de-df,U+e6,U+eb,U+ee-f0,U+f4,U+f7-f9,U+fb,U+fe-ff,U+111,U+126-127,U+132-133,U+138,U+13f-142,U+149-14b,U+152-153,U+166-167,U+2bc,U+2c7,U+2d0,U+2d8-2d9,U+2db-2dd,U+391-394,U+396-3a1,U+3a3-3a9,U+3b2-3b6,U+3b8,U+3bc,U+3be-3c1,U+3c3-3c9,U+2010,U+2015-2016,U+2018-2019,U+201b,U+201f-2021,U+2025,U+2030,U+2033-2036,U+203c,U+203e,U+2042,U+2074,U+207a-207f,U+2081-2084,U+2109,U+2113,U+2116,U+2121,U+2126,U+212b,U+2153-2154}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.72.woff2) format("woff2");unicode-range:U+e8,U+2da,U+2160,U+2194,U+3054,U+3058,U+306d,U+3086,U+308d,U+30ac,U+30bb,U+30c4,U+30cd-30ce,U+30e2,U+3132,U+3146,U+3149,U+339d,U+4e3b,U+4f0a,U+4fdd,U+4fe1,U+5409,U+540c,U+5834,U+592a-592b,U+5b9a,U+5dde,U+5e0c,U+5e73,U+5f0f,U+60f3,U+653f,U+661f,U+662f,U+667a,U+683c,U+6b4c,U+6c11,U+767c,U+76ee,U+76f4,U+77f3,U+79d1,U+7a7a,U+7b2c,U+7d22,U+8207,U+8a00,U+8a71,U+9280,U+9580,U+958b,U+96c6,U+9762,U+98df,U+9ed1,U+ac2d,U+adc8,U+add3,U+af48,U+b014,U+b134-b135,U+b158,U+b2aa,U+b35f,U+b6a4,U+b9cf,U+bb63,U+bd23,U+be91,U+c29b,U+c3f4,U+c42c,U+c55c,U+c573,U+c58f,U+c78c,U+c7dd,U+c8f5,U+cad1,U+cc48,U+cf10,U+cf20,U+d03c,U+d07d,U+d2a0,U+d30e,U+d38d,U+d3a8,U+d3c8,U+d5e5,U+d5f9,U+d6e4,U+f90a,U+ff02,U+ff1c}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.73.woff2) format("woff2");unicode-range:U+3b1,U+2466,U+25a1,U+25a3,U+261c,U+3008-3009,U+305b,U+305d,U+3069,U+30a7,U+30ba,U+30cf,U+30ef,U+3151,U+3157,U+4e4b,U+4e5f,U+4e8c,U+4eca,U+4ed6,U+4f5b,U+50cf,U+5149,U+5165,U+5171,U+5229,U+529b,U+5316,U+539f,U+53f2,U+571f,U+5728,U+58eb,U+591c,U+5b78,U+5c11,U+5c55,U+5ddd,U+5e02,U+5fb7,U+60c5,U+610f,U+611f,U+6625,U+66f8,U+6797,U+679c,U+682a,U+6d2a,U+706b,U+7406,U+767b,U+76f8,U+77e5,U+7acb,U+898b,U+8a69,U+8def,U+8fd1,U+901a,U+90e8,U+91cd,U+975e,U+ae14,U+ae6c,U+aec0,U+afc7,U+afc9,U+b01c,U+b028,U+b308,U+b311,U+b314,U+b31c,U+b524,U+b560,U+b764,U+b920,U+b9e3,U+bd48,U+be7d,U+c0db,U+c231,U+c270,U+c2e3,U+c37d,U+c3ed,U+c530,U+c6a5,U+c6dc,U+c7a4,U+c954,U+c974,U+d000,U+d565,U+d667,U+d6c5,U+d79d,U+ff1e}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.74.woff2) format("woff2");unicode-range:U+131,U+2032,U+2465,U+2642,U+3048,U+3051,U+3083-3084,U+308f,U+30c0,U+30d1,U+30d3,U+30d6,U+30df,U+30e7,U+3153,U+4e16,U+4e8b,U+4ee5,U+5206,U+52a0,U+52d5,U+53e4,U+53ef,U+54c1,U+57ce,U+597d,U+5b8c,U+5ea6,U+5f8c,U+5f97,U+6210,U+6240,U+624b,U+6728,U+6bd4,U+7236,U+7269,U+7279,U+738b,U+7528,U+7530,U+767e,U+798f,U+8005,U+8a18,U+90fd,U+91cc,U+9577,U+9593,U+98a8,U+ac20,U+acf6,U+ad90,U+af5d,U+af80,U+afcd,U+aff0,U+b0a1,U+b0b5,U+b1fd,U+b2fc,U+b380,U+b51b,U+b584,U+b5b3,U+b8fd,U+b93c,U+b9f4,U+bb44,U+bc08,U+bc27,U+bc49,U+be55,U+be64,U+bfb0,U+bfc5,U+c178,U+c21f,U+c314,U+c4f1,U+c58d,U+c664,U+c698,U+c6a7,U+c6c1,U+c9ed,U+cac0,U+cacc,U+cad9,U+ccb5,U+cdcc,U+d0e4,U+d143,U+d320,U+d330,U+d54d,U+ff06,U+ff1f,U+ff5e}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.75.woff2) format("woff2");unicode-range:U+b4,U+20a9,U+20ac,U+2190,U+24d8,U+2502,U+2514,U+2592,U+25c7-25c8,U+2663,U+3060,U+3064,U+3081,U+3088,U+30a3,U+30a6,U+30aa,U+30b5,U+30c7,U+30ca-30cb,U+30d0,U+30e3,U+30e5,U+339e,U+4e09,U+4eac,U+4f5c,U+5167-5168,U+516c,U+51fa,U+5408,U+540d,U+591a,U+5b57,U+6211,U+65b9,U+660e,U+6642,U+6700,U+6b63,U+6e2f,U+7063,U+7532,U+793e,U+81ea,U+8272,U+82b1,U+897f,U+8eca,U+91ce,U+ac38,U+ad76,U+ae84,U+aecc,U+b07d,U+b0b1,U+b215,U+b2a0,U+b310,U+b3d7,U+b52a,U+b618,U+b775,U+b797,U+bcd5,U+bd59,U+be80,U+bea8,U+bed1,U+bee4-bee5,U+c060,U+c2ef,U+c329,U+c3dc,U+c597,U+c5bd,U+c5e5,U+c69c,U+c9d6,U+ca29,U+ca5c,U+ca84,U+cc39,U+cc3b,U+ce89,U+cee5,U+cf65,U+cf85,U+d058,U+d145,U+d22d,U+d325,U+d37d,U+d3ad,U+d769,U+ff0c}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.76.woff2) format("woff2");unicode-range:U+2161,U+2228,U+2299,U+2464,U+2517,U+2640,U+3042,U+304a,U+3053,U+3061,U+307f,U+3082,U+308c,U+3092,U+30a8,U+30ab,U+30ad,U+30b0,U+30b3,U+30b7,U+30c1,U+30c6,U+30c9,U+30d5,U+30d7,U+30de,U+30e0-30e1,U+30ec-30ed,U+4e0b,U+4e0d,U+4ee3,U+53f0,U+548c,U+5b89,U+5bb6,U+5c0f,U+611b,U+6771,U+6aa2,U+6bcd,U+6c34,U+6cd5,U+6d77,U+767d,U+795e,U+8ecd,U+9999,U+9ad8,U+ac07,U+ac1a,U+ac40,U+ad0c,U+ad88,U+ada4,U+ae01,U+ae65,U+aebd,U+aec4,U+afe8,U+b139,U+b205,U+b383,U+b38c,U+b42c,U+b461,U+b55c,U+b78f,U+b8fb,U+b9f7,U+bafc,U+bc99,U+bed8,U+bfcd,U+c0bf,U+c0f9,U+c167,U+c204,U+c20f,U+c22f,U+c258,U+c298,U+c2bc,U+c388,U+c501,U+c50c,U+c5b9,U+c5ce,U+c641,U+c648,U+c73d,U+ca50,U+ca61,U+cc4c,U+ceac,U+d0d4,U+d5f7,U+d6d7,U+ff1a}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.77.woff2) format("woff2");unicode-range:U+2103,U+2463,U+25c6,U+25cb,U+266c,U+3001,U+300a,U+3046,U+304c-304d,U+304f,U+3055,U+3059,U+3063,U+3066-3068,U+306f,U+3089,U+30b8,U+30bf,U+314f,U+4e0a,U+570b,U+5730,U+5916,U+5929,U+5c71,U+5e74,U+5fc3,U+601d,U+6027,U+63d0,U+6709,U+6734,U+751f,U+7684,U+82f1,U+9053,U+91d1,U+97f3,U+ac2f,U+ac4d,U+adc4,U+ade4,U+ae41,U+ae4d-ae4e,U+aed1,U+afb9,U+b0e0,U+b299,U+b365,U+b46c,U+b480,U+b4c8,U+b7b4,U+b819,U+b918,U+baab,U+bab9,U+be8f,U+bed7,U+c0ec,U+c19f,U+c1a5,U+c3d9,U+c464,U+c53d,U+c553,U+c570,U+c5cc,U+c633,U+c6a4,U+c7a3,U+c7a6,U+c886,U+c9d9-c9da,U+c9ec,U+ca0c,U+cc21,U+cd1b,U+cd78,U+cdc4,U+cef8,U+cfe4,U+d0a5,U+d0b5,U+d0ec,U+d15d,U+d188,U+d23c,U+d2ac,U+d729,U+d79b,U+ff01,U+ff08-ff09,U+ff5c}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.78.woff2) format("woff2");unicode-range:U+2039-203a,U+223c,U+25b3,U+25b7,U+25bd,U+25cf,U+266a,U+3002,U+300b,U+304b,U+3057,U+305f,U+306a-306b,U+307e,U+308a-308b,U+3093,U+30a2,U+30af,U+30b9,U+30c3,U+30c8,U+30e9-30eb,U+33a1,U+4e00,U+524d,U+5357,U+5b50,U+7121,U+884c,U+9751,U+ac94,U+aebe,U+aecd,U+af08,U+af41,U+af49,U+b010,U+b053,U+b109,U+b11b,U+b128,U+b154,U+b291,U+b2e6,U+b301,U+b385,U+b525,U+b5b4,U+b729,U+b72f,U+b738,U+b7ff,U+b837,U+b975,U+ba67,U+bb47,U+bc1f,U+bd90,U+bfd4,U+c27c,U+c324,U+c379,U+c3e0,U+c465,U+c53b,U+c58c,U+c610,U+c653,U+c6cd,U+c813,U+c82f,U+c999,U+c9e0,U+cac4,U+cad3,U+cbd4,U+cc10,U+cc22,U+ccb8,U+ccbc,U+cda5,U+ce84,U+cea3,U+cf67,U+cfe1,U+d241,U+d30d,U+d31c,U+d391,U+d401,U+d479,U+d5c9,U+d5db,U+d649,U+d6d4}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.79.woff2) format("woff2");unicode-range:U+b0,U+e9,U+2193,U+2462,U+260e,U+261e,U+300e-300f,U+3044,U+30a4,U+30fb-30fc,U+314d,U+5973,U+6545,U+6708,U+7537,U+ac89,U+ac9c,U+acc1,U+ad04,U+ad75,U+ad7d,U+ae45,U+ae61,U+af42,U+b0ab,U+b0af,U+b0b3,U+b12c,U+b194,U+b1a8,U+b220,U+b258,U+b284,U+b2ff,U+b315,U+b371,U+b3d4-b3d5,U+b460,U+b527,U+b534,U+b810,U+b818,U+b98e,U+ba55,U+bbac,U+bc0b,U+bc40,U+bca1,U+bccd,U+bd93,U+be54,U+be5a,U+bf08,U+bf50,U+bf55,U+bfdc,U+c0c0,U+c0d0,U+c0f4,U+c100,U+c11e,U+c170,U+c20d,U+c274,U+c290,U+c308,U+c369,U+c539,U+c587,U+c5ff,U+c6ec,U+c70c,U+c7ad,U+c7c8,U+c83c,U+c881,U+cb48,U+cc60,U+ce69,U+ce6b,U+ce75,U+cf04,U+cf08,U+cf55,U+cf70,U+cffc,U+d0b7,U+d1a8,U+d2c8,U+d384,U+d47c,U+d48b,U+d5dd,U+d5e8,U+d720,U+d759,U+f981}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.80.woff2) format("woff2");unicode-range:U+e0,U+e2,U+395,U+3b7,U+3ba,U+2460-2461,U+25a0,U+3010-3011,U+306e,U+30f3,U+314a,U+314c,U+5927,U+65b0,U+7e41,U+97d3,U+9ad4,U+ad49,U+ae0b,U+ae0d,U+ae43,U+ae5d,U+aecf,U+af3c,U+af64,U+afd4,U+b080,U+b084,U+b0c5,U+b10c,U+b1e8,U+b2ac,U+b36e,U+b451,U+b515,U+b540,U+b561,U+b6ab,U+b6b1,U+b72c,U+b730,U+b744,U+b800,U+b8ec,U+b8f0,U+b904,U+b968,U+b96d,U+b987,U+b9d9,U+bb36,U+bb49,U+bc2d,U+bc43,U+bcf6,U+bd89,U+be57,U+be61,U+bed4,U+c090,U+c130,U+c148,U+c19c,U+c2f9,U+c36c,U+c37c,U+c384,U+c3df,U+c575,U+c584,U+c660,U+c719,U+c816,U+ca4d,U+ca54,U+cabc,U+cb49,U+cc14,U+cff5,U+d004,U+d038,U+d0b4,U+d0d3,U+d0e0,U+d0ed,U+d131,U+d1b0,U+d31f,U+d33d,U+d3a0,U+d3ab,U+d514,U+d584,U+d6a1,U+d6cc,U+d749,U+d760,U+d799}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.81.woff2) format("woff2");unicode-range:U+24,U+60,U+3b9,U+3bb,U+3bd,U+2191,U+2606,U+300c-300d,U+3131,U+3134,U+3139,U+3141-3142,U+3148,U+3161,U+3163,U+321c,U+4eba,U+5317,U+ac31,U+ac77,U+ac9f,U+acb9,U+acf0-acf1,U+acfd,U+ad73,U+af3d,U+b00c,U+b04a,U+b057,U+b0c4,U+b188,U+b1cc,U+b214,U+b2db,U+b2ee,U+b304,U+b4ed,U+b518,U+b5bc,U+b625,U+b69c-b69d,U+b7ac,U+b801,U+b86c,U+b959,U+b95c,U+b985,U+ba48,U+bb58,U+bc0c,U+bc38,U+bc85,U+bc9a,U+bf40,U+c068,U+c0bd,U+c0cc,U+c12f,U+c149,U+c1e0,U+c22b,U+c22d,U+c250,U+c2fc,U+c300,U+c313,U+c370,U+c3d8,U+c557,U+c580,U+c5e3,U+c62e,U+c634,U+c6f0,U+c74d,U+c783,U+c78e,U+c796,U+c7bc,U+c92c,U+ca4c,U+cc1c,U+cc54,U+cc59,U+ce04,U+cf30,U+cfc4,U+d140,U+d321,U+d38c,U+d399,U+d54f,U+d587,U+d5d0,U+d6e8,U+d770}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.82.woff2) format("woff2");unicode-range:U+d7,U+ea,U+fc,U+2192,U+25bc,U+3000,U+3137,U+3145,U+315c,U+7f8e,U+ac13,U+ac71,U+ac90,U+acb8,U+ace7,U+ad7f,U+ae50,U+aef4,U+af34,U+afbc,U+b048,U+b09a,U+b0ad,U+b0bc,U+b113,U+b125,U+b141,U+b20c,U+b2d9,U+b2ed,U+b367,U+b369,U+b374,U+b3cb,U+b4ec,U+b611,U+b760,U+b81b,U+b834,U+b8b0,U+b8e1,U+b989,U+b9d1,U+b9e1,U+b9fa,U+ba4d,U+ba78,U+bb35,U+bb54,U+bbf9,U+bc11,U+bcb3,U+bd05,U+bd95,U+bdd4,U+be10,U+bed0,U+bf51,U+c0d8,U+c232,U+c2b7,U+c2eb,U+c378,U+c500,U+c52c,U+c549,U+c568,U+c598,U+c5c9,U+c61b,U+c639,U+c67c,U+c717,U+c78a,U+c80a,U+c90c-c90d,U+c950,U+c9e7,U+cbe4,U+cca9,U+cce4,U+cdb0,U+ce78,U+ce94,U+ce98,U+cf8c,U+d018,U+d034,U+d0f1,U+d1b1,U+d280,U+d2f8,U+d338,U+d380,U+d3b4,U+d610,U+d69f,U+d6fc,U+d758}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.83.woff2) format("woff2");unicode-range:U+e7,U+2022,U+203b,U+25c0,U+2605,U+2661,U+3147,U+318d,U+672c,U+8a9e,U+acaa,U+acbc,U+ad1c,U+ae4a,U+ae5c,U+b044,U+b054,U+b0c8-b0c9,U+b2a6,U+b2d0,U+b35c,U+b364,U+b428,U+b454,U+b465,U+b4b7,U+b4e3,U+b51c,U+b5a1,U+b784,U+b790,U+b7ab,U+b7f4,U+b82c,U+b835,U+b8e9,U+b8f8,U+b9d8,U+b9f9,U+ba5c,U+ba64,U+babd,U+bb18,U+bb3b,U+bbff,U+bc0d,U+bc45,U+bc97,U+bcbc,U+be45,U+be75,U+be7c,U+bfcc,U+c0b6,U+c0f7,U+c14b,U+c2b4,U+c30d,U+c4f8,U+c5bb,U+c5d1,U+c5e0,U+c5ee,U+c5fd,U+c606,U+c6c5,U+c6e0,U+c708,U+c81d,U+c820,U+c824,U+c878,U+c918,U+c96c,U+c9e4,U+c9f1,U+cc2e,U+cd09,U+cea1,U+cef5,U+cef7,U+cf64,U+cf69,U+cfe8,U+d035,U+d0ac,U+d230,U+d234,U+d2f4,U+d31d,U+d575,U+d578,U+d608,U+d614,U+d718,U+d751,U+d761,U+d78c,U+d790}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.84.woff2) format("woff2");unicode-range:U+2665,U+3160,U+4e2d,U+6587,U+65e5,U+ac12,U+ac14,U+ac16,U+ac81,U+ad34,U+ade0,U+ae54,U+aebc,U+af2c,U+afc0,U+afc8,U+b04c,U+b08c,U+b099,U+b0a9,U+b0ac,U+b0ae,U+b0b8,U+b123,U+b179,U+b2e5,U+b2f7,U+b4c0,U+b531,U+b538,U+b545,U+b550,U+b5a8,U+b6f0,U+b728,U+b73b,U+b7ad,U+b7ed,U+b809,U+b864,U+b86d,U+b871,U+b9bf,U+b9f5,U+ba40,U+ba4b,U+ba58,U+ba87,U+baac,U+bbc0,U+bc16,U+bc34,U+bd07,U+bd99,U+be59,U+bfd0,U+c058,U+c0e4,U+c0f5,U+c12d,U+c139,U+c228,U+c529,U+c5c7,U+c635,U+c637,U+c735,U+c77d,U+c787,U+c789,U+c8c4,U+c989,U+c98c,U+c9d0,U+c9d3,U+cc0c,U+cc99,U+cd0c,U+cd2c,U+cd98,U+cda4,U+ce59,U+ce60,U+ce6d,U+cea0,U+d0d0-d0d1,U+d0d5,U+d14d,U+d1a4,U+d29c,U+d2f1,U+d301,U+d39c,U+d3bc,U+d4e8,U+d540,U+d5ec,U+d640,U+d750}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.85.woff2) format("woff2");unicode-range:U+5e,U+25b2,U+25b6,U+314e,U+ac24,U+ace1,U+ace4,U+ae68,U+af2d,U+b0d0,U+b0e5,U+b150,U+b155,U+b193,U+b2c9,U+b2dd,U+b3c8,U+b3fc,U+b410,U+b458,U+b4dd,U+b5a0,U+b5a4,U+b5bb,U+b7b5,U+b838,U+b840,U+b86f,U+b8f9,U+b960,U+b9e5,U+bab8,U+bb50,U+bc1d,U+bc24-bc25,U+bca8,U+bcbd,U+bd04,U+bd10,U+bd24,U+be48,U+be5b,U+be68,U+c05c,U+c12c,U+c140,U+c15c,U+c168,U+c194,U+c219,U+c27d,U+c2a8,U+c2f1,U+c2f8,U+c368,U+c554-c555,U+c559,U+c564,U+c5d8,U+c5fc,U+c625,U+c65c,U+c6b1,U+c728,U+c794,U+c84c,U+c88c,U+c8e0,U+c8fd,U+c998,U+c9dd,U+cc0d,U+cc30,U+ceec,U+cf13,U+cf1c,U+cf5c,U+d050,U+d07c,U+d0a8,U+d134,U+d138,U+d154,U+d1f4,U+d2bc,U+d329,U+d32c,U+d3d0,U+d3f4,U+d3fc,U+d56b,U+d5cc,U+d600-d601,U+d639,U+d6c8,U+d754,U+d765}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.86.woff2) format("woff2");unicode-range:U+3c-3d,U+2026,U+24d2,U+314b,U+ac11,U+acf3,U+ad74,U+ad81,U+adf9,U+ae34,U+af43,U+afb8,U+b05d,U+b07c,U+b110,U+b118,U+b17c,U+b180,U+b18d,U+b192,U+b2cc,U+b355,U+b378,U+b4a4,U+b4ef,U+b78d,U+b799,U+b7a9,U+b7fd,U+b807,U+b80c,U+b839,U+b9b4,U+b9db,U+ba3c,U+bab0,U+bba4,U+bc94,U+be4c,U+c154,U+c1c4,U+c26c,U+c2ac,U+c2ed,U+c4f4,U+c55e,U+c561,U+c571,U+c5b5,U+c5c4,U+c654-c655,U+c695,U+c6e8,U+c6f9,U+c724,U+c751,U+c775,U+c7a0,U+c7c1,U+c874,U+c880,U+c9d5,U+c9f8,U+cabd,U+cc29,U+cc2c,U+cca8,U+ccab,U+ccd0,U+ce21,U+ce35,U+ce7c,U+ce90,U+cee8,U+cef4,U+cfe0,U+d070,U+d0b9,U+d0c1,U+d0c4,U+d0c8,U+d15c,U+d1a1,U+d2c0,U+d300,U+d314,U+d3ed,U+d478,U+d480,U+d48d,U+d508,U+d53d,U+d5e4,U+d611,U+d61c,U+d68d,U+d6a8,U+d798}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.87.woff2) format("woff2");unicode-range:U+23,U+25,U+5f,U+a9,U+ac08,U+ac78,U+aca8,U+acac,U+ace8,U+ad70,U+adc0,U+addc,U+b137,U+b140,U+b208,U+b290,U+b2f5,U+b3c5,U+b3cc,U+b420,U+b429,U+b529,U+b530,U+b77d,U+b79c,U+b7a8,U+b7c9,U+b7f0,U+b7fc,U+b828,U+b860,U+b9ad,U+b9c1,U+b9c9,U+b9dd-b9de,U+b9e8,U+ba38-ba39,U+babb,U+bc00,U+bc8c,U+bca0,U+bca4,U+bcd1,U+bcfc,U+bd09,U+bdf0,U+be60,U+c0ad,U+c0b4,U+c0bc,U+c190,U+c1fc,U+c220,U+c288,U+c2b9,U+c2f6,U+c528,U+c545,U+c558,U+c5bc,U+c5d4,U+c600,U+c644,U+c6c0,U+c6c3,U+c721,U+c798,U+c7a1,U+c811,U+c838,U+c871,U+c904,U+c990,U+c9dc,U+cc38,U+cc44,U+cca0,U+cd1d,U+cd95,U+cda9,U+ce5c,U+cf00,U+cf58,U+d150,U+d22c,U+d305,U+d328,U+d37c,U+d3f0,U+d551,U+d5a5,U+d5c8,U+d5d8,U+d63c,U+d64d,U+d669,U+d734,U+d76c}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.88.woff2) format("woff2");unicode-range:U+26,U+2b,U+3e,U+40,U+7e,U+ac01,U+ac19,U+ac1d,U+aca0,U+aca9,U+acb0,U+ad8c,U+ae09,U+ae38,U+ae40,U+aed8,U+b09c,U+b0a0,U+b108,U+b204,U+b298,U+b2d8,U+b2eb-b2ec,U+b2f4,U+b313,U+b358,U+b450,U+b4e0,U+b54c,U+b610,U+b780,U+b78c,U+b791,U+b8e8,U+b958,U+b974,U+b984,U+b9b0,U+b9bc-b9bd,U+b9ce,U+ba70,U+bbfc,U+bc0f,U+bc15,U+bc1b,U+bc31,U+bc95,U+bcc0,U+bcc4,U+bd81,U+bd88,U+c0c8,U+c11d,U+c13c,U+c158,U+c18d,U+c1a1,U+c21c,U+c4f0,U+c54a,U+c560,U+c5b8,U+c5c8,U+c5f4,U+c628,U+c62c,U+c678,U+c6cc,U+c808,U+c810,U+c885,U+c88b,U+c900,U+c988,U+c99d,U+c9c8,U+cc3d-cc3e,U+cc45,U+cd08,U+ce20,U+cee4,U+d074,U+d0a4,U+d0dd,U+d2b9,U+d3b8,U+d3c9,U+d488,U+d544,U+d559,U+d56d,U+d588,U+d615,U+d648,U+d655,U+d658,U+d65c}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.89.woff2) format("woff2");unicode-range:U+d,U+7c,U+ac10,U+ac15,U+ac74,U+ac80,U+ac83,U+acc4,U+ad11,U+ad50,U+ad6d,U+adfc,U+ae00,U+ae08,U+ae4c,U+b0a8,U+b124,U+b144,U+b178,U+b274,U+b2a5,U+b2e8,U+b2f9,U+b354,U+b370,U+b418,U+b41c,U+b4f1,U+b514,U+b798,U+b808,U+b824-b825,U+b8cc,U+b978,U+b9d0,U+b9e4,U+baa9,U+bb3c,U+bc18,U+bc1c,U+bc30,U+bc84,U+bcf5,U+bcf8,U+bd84,U+be0c,U+be14,U+c0b0,U+c0c9,U+c0dd,U+c124,U+c2dd,U+c2e4,U+c2ec,U+c54c,U+c57c-c57d,U+c591,U+c5c5-c5c6,U+c5ed,U+c608,U+c640,U+c6b8,U+c6d4,U+c784,U+c7ac,U+c800-c801,U+c9c1,U+c9d1,U+cc28,U+cc98,U+cc9c,U+ccad,U+cd5c,U+cd94,U+cd9c,U+cde8,U+ce68,U+cf54,U+d0dc,U+d14c,U+d1a0,U+d1b5,U+d2f0,U+d30c,U+d310,U+d398,U+d45c,U+d50c,U+d53c,U+d560,U+d568,U+d589,U+d604,U+d6c4,U+d788}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.90.woff2) format("woff2");unicode-range:U+ac04,U+ac1c,U+ac70,U+ac8c,U+acbd,U+acf5,U+acfc,U+ad00,U+ad6c,U+adf8,U+b098,U+b0b4,U+b294,U+b2c8,U+b300,U+b3c4,U+b3d9,U+b4dc,U+b4e4,U+b77c,U+b7ec,U+b85d,U+b97c,U+b9c8,U+b9cc,U+ba54,U+ba74,U+ba85,U+baa8,U+bb34,U+bb38,U+bbf8,U+bc14,U+bc29,U+bc88,U+bcf4,U+bd80,U+be44,U+c0c1,U+c11c,U+c120,U+c131,U+c138,U+c18c,U+c218,U+c2b5,U+c2e0,U+c544,U+c548,U+c5b4,U+c5d0,U+c5ec,U+c5f0,U+c601,U+c624,U+c694,U+c6a9,U+c6b0,U+c6b4,U+c6d0,U+c704,U+c720,U+c73c,U+c740,U+c744,U+c74c,U+c758,U+c77c,U+c785,U+c788,U+c790-c791,U+c7a5,U+c804,U+c815,U+c81c,U+c870,U+c8fc,U+c911,U+c9c4,U+ccb4,U+ce58,U+ce74,U+d06c,U+d0c0,U+d130,U+d2b8,U+d3ec,U+d504,U+d55c,U+d569,U+d574,U+d638,U+d654,U+d68c}
+@font-face{font-family:Pretendard;font-weight:400;font-display:swap;src:url(https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Regular.subset.91.woff2) format("woff2");unicode-range:U+20-22,U+27-2a,U+2c-39,U+3a-3b,U+3f,U+41-4e,U+4f-5d,U+61-7b,U+7d,U+a0-a1,U+ab,U+ad-ae,U+b7,U+bb,U+bf,U+2013-2014,U+201c-201d,U+2122,U+ac00,U+ace0,U+ae30,U+b2e4,U+b85c,U+b9ac,U+c0ac,U+c2a4,U+c2dc,U+c774,U+c778,U+c9c0,U+d558}
+</style>
+</head>
+<body>
+<nav>
+<svg class="logo" viewBox="0 0 100 56"><a href="#"><rect x="14" y="16" width="78" height="30"/><text x="20" y="38">ad<tspan dx="-2.09">.</tspan><tspan dx="-2.09">neue</tspan></text></a></svg>
+<svg class="menu" viewBox="1432.5 24 84 108">
+<a href="#work"><rect x="1434.5" y="26" width="78" height="32"/><text x="1440.5" y="48">Work</text><line x1="1441.17" y1="53.5" x2="1473.99" y2="53.5"/></a>
+<a href="#gallery"><rect x="1434.5" y="62" width="78" height="32"/><text x="1440.5" y="84">Gallery</text><line x1="1441.73" y1="89.5" x2="1498.93" y2="89.5"/></a>
+<a href="#about"><rect x="1434.5" y="98" width="78" height="32"/><text x="1440.5" y="120">About</text><line x1="1441.36" y1="125.5" x2="1482.36" y2="125.5"/></a>
+</svg>
+</nav>
+<ul id="works" hidden></ul>
+<section id="gallery" aria-label="Gallery" hidden></section>
+<section id="about" class="about" aria-label="About" hidden>
+<div class="d0"><p lang="ko">안녕하세요, 디자이너 정다은입니다.<br>제 이름 daeun에 e를 더해 애너그램한 adneue에<br>늘 새로운 것을 향해 가고 싶은 마음을 담았습니다.</p>
+</div>
+<div class="dd"><div class="d1"><h2>ad-</h2><p lang="ko">라틴어에서 유래한 접두사로, '~으로', '~을 향하여', '~에', <span style="white-space:nowrap">'~쪽으로'의</span> 의미를 나타냄.</p><p lang="en">A Latin prefix meaning "to," "toward," "near," or "in the direction of."</p></div>
+<div class="d2"><h2>neue</h2><p lang="ko">새로운, 새로 생긴, 신선한, 기존에 존재하지 않았던.</p><p lang="en">New; recently created, introduced, or discovered; not existing before.</p></div></div>
+<div class="d3"><dl><dt>Education</dt><dd><i>2022</i>홍익디자인고등학교(서울) 졸업</dd><dd><i>2027</i>계원예술대학교 졸업</dd><dt>Awards</dt><dd><i>2026</i>계원예술대학교 졸업전시 학과 최우수상</dd><dd><i></i><span>커뮤니케이션디자인 국제공모전(CDAK) 우수상, <a href="#bon-d">BON-D</a></span></dd><dt>Contact</dt><dd><a href="mailto:adneue.j@gmail.com">adneue.j@gmail.com</a></dd></dl></div>
+</section>
+<article id="project" hidden>
+<header class="side l"><h1></h1><p class="team"></p><dl><dt>Field</dt><dd class="type"></dd><dt>Tools</dt><dd class="tools"></dd><dt>Period</dt><dd class="period"></dd><dt>Role</dt><dd class="role"></dd></dl></header>
+<div class="side r"><h2>Info</h2><p lang="ko"></p><p lang="en"></p></div>
+<div class="shots"><div class="shot"><div class="pane"></div></div></div>
+</article>
+<template id="card-coin"><svg viewBox="0 0 1920 1373" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="1920" height="1373" fill="#fff"/><g class="mv"><image href="bon-d/coins-2.webp" width="1920" height="1373"/></g><filter id="cd-sh" x="0" y="200" width="1920" height="1000" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="13"/></filter><path id="cd-line" fill="#2247FF" d="M882.0 1092.2H865.3V1065.7H882.0V1092.2ZM794.0 1092.2H756.7V1079.6H794.0C805.2 1079.6 814.4 1077.8 821.5 1074.1C828.6 1070.4 833.8 1064.8 837.1 1057.2C840.5 1049.6 842.2 1040.0 842.2 1028.5C842.2 1017.0 840.5 1007.4 837.1 999.8C833.8 992.2 828.6 986.6 821.5 982.9C814.4 979.1 805.2 977.2 794.0 977.2H756.7V964.9H794.0C806.8 964.9 817.8 967.4 827.2 972.6C836.6 977.8 843.8 985.2 848.9 994.7C853.9 1004.2 856.5 1015.5 856.5 1028.5C856.5 1041.4 853.9 1052.6 848.9 1062.1C843.8 1071.6 836.6 1079.0 827.2 1084.4C817.8 1089.6 806.8 1092.2 794.0 1092.2ZM764.7 1092.2H751.0V964.9H764.7V1092.2ZM663.4 1092.2H649.8V964.9H663.4V1092.2ZM735.5 1092.2H654.3V1079.6H735.5V1092.2ZM732.6 1034.4H654.3V1021.9H732.6V1034.4ZM735.5 977.2H654.3V964.9H735.5V977.2ZM553.1 1092.2H539.4V964.9H591.3C600.0 964.9 607.7 966.3 614.3 969.2C621.0 972.0 626.2 976.2 629.9 981.8C633.7 987.3 635.6 994.0 635.6 1001.9C635.6 1009.0 634.0 1015.2 630.8 1020.5C627.6 1025.7 623.2 1029.8 617.5 1032.7C611.9 1035.5 605.3 1037.0 597.6 1037.2V1038.2C601.6 1039.5 605.0 1041.4 607.8 1044.1C610.6 1046.7 613.1 1050.0 615.4 1054.0L637.1 1092.2H621.3L600.8 1056.4C598.8 1052.8 596.5 1049.7 593.9 1047.3C591.5 1044.9 588.6 1043.1 585.0 1042.0C581.5 1040.9 577.0 1040.3 571.5 1040.3H553.1V1092.2ZM553.1 977.2V1028.7H593.4C603.1 1028.7 610.3 1026.7 614.8 1022.6C619.5 1018.4 621.9 1011.8 621.9 1002.9C621.9 994.1 619.5 987.7 614.8 983.5C610.3 979.3 603.1 977.2 593.4 977.2H553.1ZM464.6 1094.1C453.8 1094.1 444.5 1092.0 436.5 1088.0C428.6 1083.9 422.6 1078.0 418.3 1070.3C413.9 1062.5 411.8 1053.0 411.8 1042.0V964.9H425.5V1042.0C425.5 1051.0 426.8 1058.4 429.5 1064.2C432.1 1069.9 436.3 1074.1 442.0 1076.8C447.8 1079.4 455.4 1080.8 464.6 1080.8C473.9 1080.8 481.3 1079.4 487.0 1076.8C492.7 1074.1 496.9 1069.9 499.6 1064.2C502.2 1058.4 503.6 1051.0 503.6 1042.0V964.9H517.2V1042.0C517.2 1053.0 515.1 1062.5 510.8 1070.3C506.5 1078.0 500.4 1083.9 492.5 1088.0C484.7 1092.0 475.4 1094.1 464.6 1094.1ZM343.7 1094.1C331.8 1094.1 321.5 1091.4 312.7 1086.1C304.1 1080.6 297.5 1073.0 292.8 1063.3C288.1 1053.4 285.7 1041.8 285.7 1028.5C285.7 1015.2 288.1 1003.7 292.8 993.9C297.5 984.0 304.1 976.4 312.7 971.1C321.5 965.7 331.8 963 343.7 963C354.1 963 363.2 964.9 371.1 968.8C378.9 972.6 385.1 978.1 389.5 985.2C393.9 992.3 396.1 1000.6 396.1 1010.3V1011.8H381.7V1010.3C381.7 999.0 378.5 990.5 372.2 984.8C366.0 979.0 356.2 976.1 342.9 976.1C333.1 976.1 325 978.0 318.6 982C312.3 985.8 307.6 991.5 304.6 999.2C301.6 1007.0 300.2 1016.7 300.2 1028.5C300.2 1040.2 301.6 1049.9 304.6 1057.8C307.6 1065.5 312.3 1071.3 318.6 1075.1C325 1078.9 333.1 1080.8 342.9 1080.8C356.2 1080.8 366.0 1077.9 372.2 1072.2C378.5 1066.4 381.7 1057.8 381.7 1046.6V1045.0H396.1V1046.6C396.1 1056.2 393.9 1064.6 389.5 1071.8C385.1 1078.9 378.9 1084.4 371.1 1088.4C363.2 1092.2 354.1 1094.1 343.7 1094.1ZM203.1 1092.2H189.4V964.9H203.1V1092.2ZM275.1 1092.2H194.0V1079.6H275.1V1092.2ZM272.3 1034.4H194.0V1021.9H272.3V1034.4ZM275.1 977.2H194.0V964.9H275.1V977.2ZM128.8 1094.1C117.1 1094.1 107.6 1092.2 100.1 1088.5C92.6 1084.7 87.1 1079.8 83.4 1073.7C79.8 1067.5 78.1 1060.8 78.1 1053.6V1050.7H91.6V1052.6C91.6 1058.6 92.7 1063.7 95.0 1068.0C97.4 1072.2 101.3 1075.5 106.8 1077.9C112.2 1080.2 119.7 1081.3 129.2 1081.3C139.8 1081.3 147.6 1079.6 152.5 1076.0C157.6 1072.5 160.1 1067.1 160.1 1059.9C160.1 1055.0 159.3 1051.2 157.7 1048.3C156.2 1045.2 153.5 1042.8 149.7 1040.9C146.0 1039 141.0 1037.3 134.5 1035.9L112.5 1031.2C105.7 1029.8 99.9 1027.7 94.8 1025.1C89.8 1022.3 85.9 1018.7 83.0 1014.3C80.2 1009.7 78.8 1004.1 78.8 997.3C78.8 991.1 80.5 985.4 84.0 980.2C87.4 974.9 92.4 970.7 99.2 967.7C106.0 964.5 114.4 963 124.2 963C135.3 963 144.3 964.9 151.2 968.8C158.3 972.6 163.5 977.7 166.8 984.0C170.1 990.2 171.7 996.8 171.7 1003.8V1006.3H158.2V1004.2C158.2 998.2 157.1 993.2 154.8 989.0C152.7 984.7 149.1 981.4 144.0 979.1C139.1 976.7 132.4 975.5 124.0 975.5C113.5 975.5 105.7 977.3 100.5 980.8C95.3 984.2 92.7 989.4 92.7 996.4C92.7 1001.2 93.5 1005.1 95.2 1008.0C96.8 1010.8 99.5 1013.1 103.3 1014.8C107.1 1016.5 112.1 1018.0 118.2 1019.4L140.2 1024.5C147.3 1026.0 153.3 1028.3 158.2 1031.2C163.2 1034 167.0 1037.6 169.6 1042.2C172.4 1046.7 173.8 1052.4 173.8 1059.1C173.8 1065.4 172.2 1071.3 168.9 1076.8C165.6 1082.1 160.6 1086.3 153.9 1089.5C147.2 1092.5 138.8 1094.1 128.8 1094.1ZM751.7 864.2H738.0V736.9H789.9C798.7 736.9 806.3 738.3 812.9 741.2C819.6 744.0 824.8 748.2 828.5 753.8C832.3 759.3 834.2 766.0 834.2 773.9C834.2 781.0 832.6 787.2 829.4 792.5C826.3 797.7 821.8 801.8 816.1 804.7C810.6 807.5 803.9 809.0 796.2 809.2V810.2C800.2 811.5 803.7 813.4 806.4 816.1C809.2 818.7 811.8 822.0 814.0 826.0L835.7 864.2H819.9L799.4 828.4C797.4 824.8 795.1 821.7 792.6 819.3C790.2 816.9 787.2 815.1 783.6 814.0C780.1 812.9 775.6 812.3 770.2 812.3H751.7V864.2ZM751.7 749.2V800.7H792.0C801.8 800.7 808.9 798.7 813.5 794.6C818.2 790.4 820.5 783.8 820.5 774.9C820.5 766.1 818.2 759.7 813.5 755.5C808.9 751.3 801.8 749.2 792.0 749.2H751.7ZM650.5 864.2H636.8V736.9H650.5V864.2ZM722.5 864.2H641.3V851.6H722.5V864.2ZM719.6 806.4H641.3V793.9H719.6V806.4ZM722.5 749.2H641.3V736.9H722.5V749.2ZM578.8 864.2H560.8L510.8 736.9H526.0L569.7 849H570.7L614.0 736.9H628.8L578.8 864.2ZM432.7 864.2H419.0V736.9H432.7V864.2ZM504.7 864.2H423.6V851.6H504.7V864.2ZM501.9 806.4H423.6V793.9H501.9V806.4ZM504.7 749.2H423.6V736.9H504.7V749.2ZM322.4 864.2H308.7V736.9H360.6C369.3 736.9 377.0 738.3 383.5 741.2C390.3 744.0 395.4 748.2 399.1 753.8C402.9 759.3 404.8 766.0 404.8 773.9C404.8 781.0 403.2 787.2 400.1 792.5C396.9 797.7 392.5 801.8 386.8 804.7C381.2 807.5 374.5 809.0 366.8 809.2V810.2C370.9 811.5 374.3 813.4 377.1 816.1C379.9 818.7 382.4 822.0 384.7 826.0L406.3 864.2H390.6L370.1 828.4C368.0 824.8 365.7 821.7 363.2 819.3C360.8 816.9 357.8 815.1 354.3 814.0C350.7 812.9 346.2 812.3 340.8 812.3H322.4V864.2ZM322.4 749.2V800.7H362.6C372.4 800.7 379.6 798.7 384.1 794.6C388.8 790.4 391.1 783.8 391.1 774.9C391.1 766.1 388.8 759.7 384.1 755.5C379.6 751.3 372.4 749.2 362.6 749.2H322.4ZM234.3 866.1C222.7 866.1 212.6 863.4 203.9 858.1C195.1 852.6 188.3 845.0 183.4 835.3C178.5 825.4 176.1 813.8 176.1 800.5C176.1 787.2 178.5 775.7 183.4 765.9C188.3 756.0 195.1 748.4 203.9 743.1C212.6 737.7 222.7 735 234.3 735C245.9 735 256.1 737.7 264.9 743.1C273.6 748.4 280.3 756.0 285.0 765.9C289.8 775.7 292.2 787.2 292.2 800.5C292.2 813.8 289.8 825.4 285.0 835.3C280.3 845.0 273.6 852.6 264.9 858.1C256.1 863.4 245.9 866.1 234.3 866.1ZM234.3 852.8C244.3 852.8 252.5 850.9 259.0 847.1C265.4 843.3 270.2 837.5 273.2 829.8C276.4 821.9 278.0 812.2 278.0 800.5C278.0 788.6 276.4 778.8 273.2 771.2C270.2 763.5 265.4 757.8 259.0 754C252.5 750.0 244.3 748.1 234.3 748.1C224.4 748.1 216.2 750.0 209.6 754C203.1 757.8 198.3 763.5 195.1 771.2C192.1 778.8 190.6 788.6 190.6 800.5C190.6 812.2 192.1 821.9 195.1 829.8C198.3 837.5 203.1 843.3 209.6 847.1C216.2 850.9 224.4 852.8 234.3 852.8ZM94.6 864.2H80.9V736.9H94.6V864.2ZM163.4 810.0H85.5V797.7H163.4V810.0ZM166.2 749.2H85.5V736.9H166.2V749.2ZM1199.0 636.1H1182.3V609.7H1199.0V636.1ZM1139.1 636.2H1125.6V508.9H1139.1V636.2ZM1184.1 521.2H1080.4V508.9H1184.1V521.2ZM1000.2 636.2H986.5V508.9H1000.2V636.2ZM1072.2 636.2H991.1V623.6H1072.2V636.2ZM1069.4 578.4H991.1V565.9H1069.4V578.4ZM1072.2 521.2H991.1V508.9H1072.2V521.2ZM925.9 638.1C914.3 638.1 904.7 636.2 897.2 632.5C889.8 628.7 884.2 623.8 880.5 617.7C877.0 611.5 875.2 604.8 875.2 597.6V594.7H888.7V596.6C888.7 602.6 889.8 607.7 892.1 612.0C894.5 616.2 898.4 619.5 903.9 621.9C909.3 624.2 916.8 625.3 926.3 625.3C936.9 625.3 944.7 623.5 949.7 620.0C954.7 616.5 957.3 611.1 957.3 603.9C957.3 599.0 956.4 595.2 954.8 592.3C953.3 589.2 950.6 586.8 946.8 584.9C943.1 583 938.1 581.3 931.6 579.9L909.6 575.2C902.9 573.8 897.0 571.7 891.9 569.1C887.0 566.3 883.0 562.7 880.1 558.3C877.3 553.7 876.0 548.1 876.0 541.3C876.0 535.1 877.7 529.4 881.1 524.2C884.5 518.9 889.6 514.7 896.3 511.7C903.1 508.5 911.5 507 921.4 507C932.4 507 941.4 508.9 948.3 512.8C955.4 516.6 960.6 521.7 963.9 528.0C967.2 534.2 968.9 540.8 968.9 547.8V550.3H955.4V548.2C955.4 542.2 954.2 537.2 952.0 533.0C949.8 528.7 946.2 525.4 941.1 523.1C936.2 520.7 929.5 519.5 921.2 519.5C910.7 519.5 902.8 521.3 897.6 524.8C892.4 528.2 889.8 533.4 889.8 540.4C889.8 545.2 890.6 549.1 892.3 552.0C893.9 554.8 896.7 557.0 900.5 558.8C904.3 560.5 909.2 562.0 915.3 563.4L937.3 568.5C944.4 570.0 950.4 572.2 955.4 575.2C960.3 577.9 964.1 581.6 966.8 586.2C969.6 590.7 971.0 596.4 971.0 603.1C971.0 609.4 969.3 615.3 966.0 620.8C962.7 626.1 957.7 630.3 951.0 633.5C944.3 636.5 935.9 638.1 925.9 638.1ZM815.9 638.1C804.3 638.1 794.7 636.2 787.2 632.5C779.8 628.7 774.2 623.8 770.5 617.7C767.0 611.5 765.2 604.8 765.2 597.6V594.7H778.7V596.6C778.7 602.6 779.8 607.7 782.1 612.0C784.5 616.2 788.5 619.5 793.9 621.9C799.3 624.2 806.8 625.3 816.3 625.3C827.0 625.3 834.7 623.5 839.7 620.0C844.8 616.5 847.3 611.1 847.3 603.9C847.3 599.0 846.5 595.2 844.8 592.3C843.3 589.2 840.6 586.8 836.8 584.9C833.2 583 828.1 581.3 821.6 579.9L799.6 575.2C792.9 573.8 787.0 571.7 781.9 569.1C777.0 566.3 773.1 562.7 770.1 558.3C767.4 553.7 766.0 548.1 766.0 541.3C766.0 535.1 767.7 529.4 771.1 524.2C774.5 518.9 779.6 514.7 786.3 511.7C793.1 508.5 801.5 507 811.4 507C822.4 507 831.4 508.9 838.4 512.8C845.5 516.6 850.6 521.7 853.9 528.0C857.2 534.2 858.9 540.8 858.9 547.8V550.3H845.4V548.2C845.4 542.2 844.2 537.2 842.0 533.0C839.8 528.7 836.2 525.4 831.1 523.1C826.2 520.7 819.5 519.5 811.2 519.5C800.7 519.5 792.8 521.3 787.6 524.8C782.4 528.2 779.8 533.4 779.8 540.4C779.8 545.2 780.7 549.1 782.3 552.0C784.0 554.8 786.7 557.0 790.5 558.8C794.3 560.5 799.2 562.0 805.3 563.4L827.3 568.5C834.4 570.0 840.4 572.2 845.4 575.2C850.3 577.9 854.1 581.6 856.8 586.2C859.6 590.7 861.0 596.4 861.0 603.1C861.0 609.4 859.3 615.3 856.0 620.8C852.7 626.1 847.7 630.3 841.0 633.5C834.3 636.5 825.9 638.1 815.9 638.1ZM654.3 636.2H639.9L691.5 508.9H710.7L762.2 636.2H747.6L708.4 541.2L701.2 521.8H700.3L692.9 541.2L654.3 636.2ZM739.2 598.9H662.8V586.4H739.2V598.9ZM554.3 590.0H543.5L492.8 508.9H508.7L536.7 553.9L548.6 574.2H549.8L561.6 553.9L589.1 508.9H604.9L554.3 590.0ZM555.7 636.2H542.0V578.6H555.7V636.2ZM413.6 636.2H399.9V508.9H451.8C460.5 508.9 468.2 510.3 474.8 513.2C481.5 516.0 486.7 520.2 490.4 525.8C494.2 531.3 496.1 538.0 496.1 545.9C496.1 553.0 494.5 559.2 491.3 564.5C488.2 569.7 483.7 573.8 478.0 576.7C472.4 579.5 465.8 581.0 458.1 581.2V582.2C462.1 583.5 465.5 585.4 468.3 588.1C471.1 590.7 473.6 594.0 475.9 598.0L497.6 636.2H481.8L461.3 600.4C459.3 596.8 457.0 593.7 454.5 591.3C452.1 588.9 449.1 587.1 445.5 586.0C442.0 584.9 437.5 584.3 432.0 584.3H413.6V636.2ZM413.6 521.2V572.7H453.9C463.6 572.7 470.8 570.7 475.4 566.6C480.0 562.4 482.4 555.8 482.4 546.9C482.4 538.1 480.0 531.7 475.4 527.5C470.8 523.3 463.6 521.2 453.9 521.2H413.6ZM312.3 636.2H298.7V508.9H312.3V636.2ZM384.4 636.2H303.2V623.6H384.4V636.2ZM381.5 578.4H303.2V565.9H381.5V578.4ZM384.4 521.2H303.2V508.9H384.4V521.2ZM240.7 636.2H222.7L172.7 508.9H187.9L231.6 621H232.5L275.9 508.9H290.7L240.7 636.2ZM94.6 636.2H80.9V508.9H94.6V636.2ZM166.6 636.2H85.5V623.6H166.6V636.2ZM163.8 578.4H85.5V565.9H163.8V578.4ZM166.6 521.2H85.5V508.9H166.6V521.2ZM1382.6 408.1H1365.9V381.7H1382.6V408.1ZM1229.8 408.2H1216.2V280.9H1235.4L1271.3 359.9L1282.7 387.4H1283.8L1295.4 359.9L1330.9 280.9H1350.1V408.2H1336.4V320.0L1337.0 301.4H1336.1L1328.1 320.0L1291.2 400.6H1274.9L1238.0 320.0L1230.4 301.4H1229.1L1229.8 320.0V408.2ZM1119.5 408.2H1105.8V280.9H1157.7C1166.4 280.9 1174.1 282.3 1180.7 285.2C1187.4 288.0 1192.6 292.2 1196.3 297.8C1200.1 303.3 1202 310.0 1202 317.9C1202 325.0 1200.4 331.2 1197.2 336.5C1194.0 341.7 1189.6 345.8 1183.9 348.7C1178.3 351.5 1171.7 353.0 1164 353.2V354.2C1168.0 355.5 1171.4 357.4 1174.2 360.1C1177.0 362.7 1179.5 366.0 1181.8 370.0L1203.5 408.2H1187.7L1167.2 372.4C1165.2 368.8 1162.9 365.7 1160.3 363.3C1157.9 360.9 1155 359.1 1151.4 358.0C1147.9 356.9 1143.4 356.3 1137.9 356.3H1119.5V408.2ZM1119.5 293.2V344.7H1159.8C1169.5 344.7 1176.7 342.7 1181.2 338.6C1185.9 334.4 1188.3 327.8 1188.3 318.9C1188.3 310.1 1185.9 303.7 1181.2 299.5C1176.7 295.3 1169.5 293.2 1159.8 293.2H1119.5ZM1031.4 410.1C1019.9 410.1 1009.7 407.4 1001.0 402.1C992.3 396.6 985.4 389.0 980.5 379.3C975.7 369.4 973.3 357.8 973.3 344.5C973.3 331.2 975.7 319.7 980.5 309.9C985.4 300.0 992.3 292.4 1001.0 287.1C1009.7 281.7 1019.9 279 1031.4 279C1043.1 279 1053.3 281.7 1062.0 287.1C1070.7 292.4 1077.4 300.0 1082.1 309.9C1086.9 319.7 1089.4 331.2 1089.4 344.5C1089.4 357.8 1086.9 369.4 1082.1 379.3C1077.4 389.0 1070.7 396.6 1062.0 402.1C1053.3 407.4 1043.1 410.1 1031.4 410.1ZM1031.4 396.8C1041.4 396.8 1049.6 394.9 1056.1 391.1C1062.6 387.3 1067.3 381.5 1070.4 373.8C1073.5 365.9 1075.1 356.2 1075.1 344.5C1075.1 332.6 1073.5 322.8 1070.4 315.2C1067.3 307.5 1062.6 301.8 1056.1 298C1049.6 294.0 1041.4 292.1 1031.4 292.1C1021.5 292.1 1013.3 294.0 1006.7 298C1000.2 301.8 995.4 307.5 992.3 315.2C989.2 322.8 987.7 332.6 987.7 344.5C987.7 356.2 989.2 365.9 992.3 373.8C995.4 381.5 1000.2 387.3 1006.7 391.1C1013.3 394.9 1021.5 396.8 1031.4 396.8ZM891.7 408.2H878.0V280.9H891.7V408.2ZM960.5 354.0H882.6V341.7H960.5V354.0ZM963.4 293.2H882.6V280.9H963.4V293.2ZM824.7 408.2H811.2V280.9H824.7V408.2ZM869.7 293.2H766.0V280.9H869.7V293.2ZM676.4 408.2H661.9L713.6 280.9H732.8L784.3 408.2H769.7L730.5 313.2L723.3 293.8H722.4L714.9 313.2L676.4 408.2ZM761.3 370.9H684.9V358.4H761.3V370.9ZM590.5 408.2H576.8V280.9H590.5V408.2ZM660.1 408.2H581.0V395.6H660.1V408.2ZM517.4 364.5H473.5V352.3H519.5C529.9 352.3 537.5 350.0 542.5 345.5C547.4 340.8 549.9 333.2 549.9 322.7C549.9 312.3 547.4 304.8 542.5 300.2C537.5 295.5 529.9 293.2 519.5 293.2H473.5V280.9H517.4C526.3 280.9 534.2 282.5 541.1 285.8C548.1 289.1 553.6 293.8 557.5 300.0C561.5 306.2 563.6 313.8 563.6 322.7C563.6 331.5 561.5 339.1 557.5 345.5C553.6 351.7 548.1 356.4 541.1 359.7C534.2 362.9 526.3 364.5 517.4 364.5ZM481.3 408.2H467.6V280.9H481.3V408.2ZM344.8 408.2H331.1V280.9H344.8V408.2ZM416.8 408.2H335.7V395.6H416.8V408.2ZM414.0 350.4H335.7V337.9H414.0V350.4ZM416.8 293.2H335.7V280.9H416.8V293.2ZM222.4 408.2H208.7V280.9H223.3L280.7 365.6L294.0 385.5H295.4V365.6V280.9H308.8V408.2H294.0L236.5 323.4L223.2 303.8H222.4V323.4V408.2ZM134.3 410.1C122.8 410.1 112.6 407.4 103.9 402.1C95.2 396.6 88.3 389.0 83.4 379.3C78.6 369.4 76.2 357.8 76.2 344.5C76.2 331.2 78.6 319.7 83.4 309.9C88.3 300.0 95.2 292.4 103.9 287.1C112.6 281.7 122.8 279 134.3 279C146.0 279 156.2 281.7 164.9 287.1C173.6 292.4 180.4 300.0 185.0 309.9C189.9 319.7 192.3 331.2 192.3 344.5C192.3 357.8 189.9 369.4 185.0 379.3C180.4 389.0 173.6 396.6 164.9 402.1C156.2 407.4 146.0 410.1 134.3 410.1ZM134.3 396.8C144.3 396.8 152.5 394.9 159.0 391.1C165.5 387.3 170.2 381.5 173.3 373.8C176.4 365.9 178.0 356.2 178.0 344.5C178.0 332.6 176.4 322.8 173.3 315.2C170.2 307.5 165.5 301.8 159.0 298C152.5 294.0 144.3 292.1 134.3 292.1C124.4 292.1 116.2 294.0 109.6 298C103.1 301.8 98.3 307.5 95.2 315.2C92.1 322.8 90.6 332.6 90.6 344.5C90.6 356.2 92.1 365.9 95.2 373.8C98.3 381.5 103.1 387.3 109.6 391.1C116.2 394.9 124.4 396.8 134.3 396.8Z"/><mask id="cd-coin" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1373"><g class="mv"><image href="bon-d/coins-2.webp" width="1920" height="1373"/></g></mask><g mask="url(#cd-coin)"><path fill="#001a66" opacity=".55" filter="url(#cd-sh)" d="M882.0 1092.2H865.3V1065.7H882.0V1092.2ZM794.0 1092.2H756.7V1079.6H794.0C805.2 1079.6 814.4 1077.8 821.5 1074.1C828.6 1070.4 833.8 1064.8 837.1 1057.2C840.5 1049.6 842.2 1040.0 842.2 1028.5C842.2 1017.0 840.5 1007.4 837.1 999.8C833.8 992.2 828.6 986.6 821.5 982.9C814.4 979.1 805.2 977.2 794.0 977.2H756.7V964.9H794.0C806.8 964.9 817.8 967.4 827.2 972.6C836.6 977.8 843.8 985.2 848.9 994.7C853.9 1004.2 856.5 1015.5 856.5 1028.5C856.5 1041.4 853.9 1052.6 848.9 1062.1C843.8 1071.6 836.6 1079.0 827.2 1084.4C817.8 1089.6 806.8 1092.2 794.0 1092.2ZM764.7 1092.2H751.0V964.9H764.7V1092.2ZM663.4 1092.2H649.8V964.9H663.4V1092.2ZM735.5 1092.2H654.3V1079.6H735.5V1092.2ZM732.6 1034.4H654.3V1021.9H732.6V1034.4ZM735.5 977.2H654.3V964.9H735.5V977.2ZM553.1 1092.2H539.4V964.9H591.3C600.0 964.9 607.7 966.3 614.3 969.2C621.0 972.0 626.2 976.2 629.9 981.8C633.7 987.3 635.6 994.0 635.6 1001.9C635.6 1009.0 634.0 1015.2 630.8 1020.5C627.6 1025.7 623.2 1029.8 617.5 1032.7C611.9 1035.5 605.3 1037.0 597.6 1037.2V1038.2C601.6 1039.5 605.0 1041.4 607.8 1044.1C610.6 1046.7 613.1 1050.0 615.4 1054.0L637.1 1092.2H621.3L600.8 1056.4C598.8 1052.8 596.5 1049.7 593.9 1047.3C591.5 1044.9 588.6 1043.1 585.0 1042.0C581.5 1040.9 577.0 1040.3 571.5 1040.3H553.1V1092.2ZM553.1 977.2V1028.7H593.4C603.1 1028.7 610.3 1026.7 614.8 1022.6C619.5 1018.4 621.9 1011.8 621.9 1002.9C621.9 994.1 619.5 987.7 614.8 983.5C610.3 979.3 603.1 977.2 593.4 977.2H553.1ZM464.6 1094.1C453.8 1094.1 444.5 1092.0 436.5 1088.0C428.6 1083.9 422.6 1078.0 418.3 1070.3C413.9 1062.5 411.8 1053.0 411.8 1042.0V964.9H425.5V1042.0C425.5 1051.0 426.8 1058.4 429.5 1064.2C432.1 1069.9 436.3 1074.1 442.0 1076.8C447.8 1079.4 455.4 1080.8 464.6 1080.8C473.9 1080.8 481.3 1079.4 487.0 1076.8C492.7 1074.1 496.9 1069.9 499.6 1064.2C502.2 1058.4 503.6 1051.0 503.6 1042.0V964.9H517.2V1042.0C517.2 1053.0 515.1 1062.5 510.8 1070.3C506.5 1078.0 500.4 1083.9 492.5 1088.0C484.7 1092.0 475.4 1094.1 464.6 1094.1ZM343.7 1094.1C331.8 1094.1 321.5 1091.4 312.7 1086.1C304.1 1080.6 297.5 1073.0 292.8 1063.3C288.1 1053.4 285.7 1041.8 285.7 1028.5C285.7 1015.2 288.1 1003.7 292.8 993.9C297.5 984.0 304.1 976.4 312.7 971.1C321.5 965.7 331.8 963 343.7 963C354.1 963 363.2 964.9 371.1 968.8C378.9 972.6 385.1 978.1 389.5 985.2C393.9 992.3 396.1 1000.6 396.1 1010.3V1011.8H381.7V1010.3C381.7 999.0 378.5 990.5 372.2 984.8C366.0 979.0 356.2 976.1 342.9 976.1C333.1 976.1 325 978.0 318.6 982C312.3 985.8 307.6 991.5 304.6 999.2C301.6 1007.0 300.2 1016.7 300.2 1028.5C300.2 1040.2 301.6 1049.9 304.6 1057.8C307.6 1065.5 312.3 1071.3 318.6 1075.1C325 1078.9 333.1 1080.8 342.9 1080.8C356.2 1080.8 366.0 1077.9 372.2 1072.2C378.5 1066.4 381.7 1057.8 381.7 1046.6V1045.0H396.1V1046.6C396.1 1056.2 393.9 1064.6 389.5 1071.8C385.1 1078.9 378.9 1084.4 371.1 1088.4C363.2 1092.2 354.1 1094.1 343.7 1094.1ZM203.1 1092.2H189.4V964.9H203.1V1092.2ZM275.1 1092.2H194.0V1079.6H275.1V1092.2ZM272.3 1034.4H194.0V1021.9H272.3V1034.4ZM275.1 977.2H194.0V964.9H275.1V977.2ZM128.8 1094.1C117.1 1094.1 107.6 1092.2 100.1 1088.5C92.6 1084.7 87.1 1079.8 83.4 1073.7C79.8 1067.5 78.1 1060.8 78.1 1053.6V1050.7H91.6V1052.6C91.6 1058.6 92.7 1063.7 95.0 1068.0C97.4 1072.2 101.3 1075.5 106.8 1077.9C112.2 1080.2 119.7 1081.3 129.2 1081.3C139.8 1081.3 147.6 1079.6 152.5 1076.0C157.6 1072.5 160.1 1067.1 160.1 1059.9C160.1 1055.0 159.3 1051.2 157.7 1048.3C156.2 1045.2 153.5 1042.8 149.7 1040.9C146.0 1039 141.0 1037.3 134.5 1035.9L112.5 1031.2C105.7 1029.8 99.9 1027.7 94.8 1025.1C89.8 1022.3 85.9 1018.7 83.0 1014.3C80.2 1009.7 78.8 1004.1 78.8 997.3C78.8 991.1 80.5 985.4 84.0 980.2C87.4 974.9 92.4 970.7 99.2 967.7C106.0 964.5 114.4 963 124.2 963C135.3 963 144.3 964.9 151.2 968.8C158.3 972.6 163.5 977.7 166.8 984.0C170.1 990.2 171.7 996.8 171.7 1003.8V1006.3H158.2V1004.2C158.2 998.2 157.1 993.2 154.8 989.0C152.7 984.7 149.1 981.4 144.0 979.1C139.1 976.7 132.4 975.5 124.0 975.5C113.5 975.5 105.7 977.3 100.5 980.8C95.3 984.2 92.7 989.4 92.7 996.4C92.7 1001.2 93.5 1005.1 95.2 1008.0C96.8 1010.8 99.5 1013.1 103.3 1014.8C107.1 1016.5 112.1 1018.0 118.2 1019.4L140.2 1024.5C147.3 1026.0 153.3 1028.3 158.2 1031.2C163.2 1034 167.0 1037.6 169.6 1042.2C172.4 1046.7 173.8 1052.4 173.8 1059.1C173.8 1065.4 172.2 1071.3 168.9 1076.8C165.6 1082.1 160.6 1086.3 153.9 1089.5C147.2 1092.5 138.8 1094.1 128.8 1094.1ZM751.7 864.2H738.0V736.9H789.9C798.7 736.9 806.3 738.3 812.9 741.2C819.6 744.0 824.8 748.2 828.5 753.8C832.3 759.3 834.2 766.0 834.2 773.9C834.2 781.0 832.6 787.2 829.4 792.5C826.3 797.7 821.8 801.8 816.1 804.7C810.6 807.5 803.9 809.0 796.2 809.2V810.2C800.2 811.5 803.7 813.4 806.4 816.1C809.2 818.7 811.8 822.0 814.0 826.0L835.7 864.2H819.9L799.4 828.4C797.4 824.8 795.1 821.7 792.6 819.3C790.2 816.9 787.2 815.1 783.6 814.0C780.1 812.9 775.6 812.3 770.2 812.3H751.7V864.2ZM751.7 749.2V800.7H792.0C801.8 800.7 808.9 798.7 813.5 794.6C818.2 790.4 820.5 783.8 820.5 774.9C820.5 766.1 818.2 759.7 813.5 755.5C808.9 751.3 801.8 749.2 792.0 749.2H751.7ZM650.5 864.2H636.8V736.9H650.5V864.2ZM722.5 864.2H641.3V851.6H722.5V864.2ZM719.6 806.4H641.3V793.9H719.6V806.4ZM722.5 749.2H641.3V736.9H722.5V749.2ZM578.8 864.2H560.8L510.8 736.9H526.0L569.7 849H570.7L614.0 736.9H628.8L578.8 864.2ZM432.7 864.2H419.0V736.9H432.7V864.2ZM504.7 864.2H423.6V851.6H504.7V864.2ZM501.9 806.4H423.6V793.9H501.9V806.4ZM504.7 749.2H423.6V736.9H504.7V749.2ZM322.4 864.2H308.7V736.9H360.6C369.3 736.9 377.0 738.3 383.5 741.2C390.3 744.0 395.4 748.2 399.1 753.8C402.9 759.3 404.8 766.0 404.8 773.9C404.8 781.0 403.2 787.2 400.1 792.5C396.9 797.7 392.5 801.8 386.8 804.7C381.2 807.5 374.5 809.0 366.8 809.2V810.2C370.9 811.5 374.3 813.4 377.1 816.1C379.9 818.7 382.4 822.0 384.7 826.0L406.3 864.2H390.6L370.1 828.4C368.0 824.8 365.7 821.7 363.2 819.3C360.8 816.9 357.8 815.1 354.3 814.0C350.7 812.9 346.2 812.3 340.8 812.3H322.4V864.2ZM322.4 749.2V800.7H362.6C372.4 800.7 379.6 798.7 384.1 794.6C388.8 790.4 391.1 783.8 391.1 774.9C391.1 766.1 388.8 759.7 384.1 755.5C379.6 751.3 372.4 749.2 362.6 749.2H322.4ZM234.3 866.1C222.7 866.1 212.6 863.4 203.9 858.1C195.1 852.6 188.3 845.0 183.4 835.3C178.5 825.4 176.1 813.8 176.1 800.5C176.1 787.2 178.5 775.7 183.4 765.9C188.3 756.0 195.1 748.4 203.9 743.1C212.6 737.7 222.7 735 234.3 735C245.9 735 256.1 737.7 264.9 743.1C273.6 748.4 280.3 756.0 285.0 765.9C289.8 775.7 292.2 787.2 292.2 800.5C292.2 813.8 289.8 825.4 285.0 835.3C280.3 845.0 273.6 852.6 264.9 858.1C256.1 863.4 245.9 866.1 234.3 866.1ZM234.3 852.8C244.3 852.8 252.5 850.9 259.0 847.1C265.4 843.3 270.2 837.5 273.2 829.8C276.4 821.9 278.0 812.2 278.0 800.5C278.0 788.6 276.4 778.8 273.2 771.2C270.2 763.5 265.4 757.8 259.0 754C252.5 750.0 244.3 748.1 234.3 748.1C224.4 748.1 216.2 750.0 209.6 754C203.1 757.8 198.3 763.5 195.1 771.2C192.1 778.8 190.6 788.6 190.6 800.5C190.6 812.2 192.1 821.9 195.1 829.8C198.3 837.5 203.1 843.3 209.6 847.1C216.2 850.9 224.4 852.8 234.3 852.8ZM94.6 864.2H80.9V736.9H94.6V864.2ZM163.4 810.0H85.5V797.7H163.4V810.0ZM166.2 749.2H85.5V736.9H166.2V749.2ZM1199.0 636.1H1182.3V609.7H1199.0V636.1ZM1139.1 636.2H1125.6V508.9H1139.1V636.2ZM1184.1 521.2H1080.4V508.9H1184.1V521.2ZM1000.2 636.2H986.5V508.9H1000.2V636.2ZM1072.2 636.2H991.1V623.6H1072.2V636.2ZM1069.4 578.4H991.1V565.9H1069.4V578.4ZM1072.2 521.2H991.1V508.9H1072.2V521.2ZM925.9 638.1C914.3 638.1 904.7 636.2 897.2 632.5C889.8 628.7 884.2 623.8 880.5 617.7C877.0 611.5 875.2 604.8 875.2 597.6V594.7H888.7V596.6C888.7 602.6 889.8 607.7 892.1 612.0C894.5 616.2 898.4 619.5 903.9 621.9C909.3 624.2 916.8 625.3 926.3 625.3C936.9 625.3 944.7 623.5 949.7 620.0C954.7 616.5 957.3 611.1 957.3 603.9C957.3 599.0 956.4 595.2 954.8 592.3C953.3 589.2 950.6 586.8 946.8 584.9C943.1 583 938.1 581.3 931.6 579.9L909.6 575.2C902.9 573.8 897.0 571.7 891.9 569.1C887.0 566.3 883.0 562.7 880.1 558.3C877.3 553.7 876.0 548.1 876.0 541.3C876.0 535.1 877.7 529.4 881.1 524.2C884.5 518.9 889.6 514.7 896.3 511.7C903.1 508.5 911.5 507 921.4 507C932.4 507 941.4 508.9 948.3 512.8C955.4 516.6 960.6 521.7 963.9 528.0C967.2 534.2 968.9 540.8 968.9 547.8V550.3H955.4V548.2C955.4 542.2 954.2 537.2 952.0 533.0C949.8 528.7 946.2 525.4 941.1 523.1C936.2 520.7 929.5 519.5 921.2 519.5C910.7 519.5 902.8 521.3 897.6 524.8C892.4 528.2 889.8 533.4 889.8 540.4C889.8 545.2 890.6 549.1 892.3 552.0C893.9 554.8 896.7 557.0 900.5 558.8C904.3 560.5 909.2 562.0 915.3 563.4L937.3 568.5C944.4 570.0 950.4 572.2 955.4 575.2C960.3 577.9 964.1 581.6 966.8 586.2C969.6 590.7 971.0 596.4 971.0 603.1C971.0 609.4 969.3 615.3 966.0 620.8C962.7 626.1 957.7 630.3 951.0 633.5C944.3 636.5 935.9 638.1 925.9 638.1ZM815.9 638.1C804.3 638.1 794.7 636.2 787.2 632.5C779.8 628.7 774.2 623.8 770.5 617.7C767.0 611.5 765.2 604.8 765.2 597.6V594.7H778.7V596.6C778.7 602.6 779.8 607.7 782.1 612.0C784.5 616.2 788.5 619.5 793.9 621.9C799.3 624.2 806.8 625.3 816.3 625.3C827.0 625.3 834.7 623.5 839.7 620.0C844.8 616.5 847.3 611.1 847.3 603.9C847.3 599.0 846.5 595.2 844.8 592.3C843.3 589.2 840.6 586.8 836.8 584.9C833.2 583 828.1 581.3 821.6 579.9L799.6 575.2C792.9 573.8 787.0 571.7 781.9 569.1C777.0 566.3 773.1 562.7 770.1 558.3C767.4 553.7 766.0 548.1 766.0 541.3C766.0 535.1 767.7 529.4 771.1 524.2C774.5 518.9 779.6 514.7 786.3 511.7C793.1 508.5 801.5 507 811.4 507C822.4 507 831.4 508.9 838.4 512.8C845.5 516.6 850.6 521.7 853.9 528.0C857.2 534.2 858.9 540.8 858.9 547.8V550.3H845.4V548.2C845.4 542.2 844.2 537.2 842.0 533.0C839.8 528.7 836.2 525.4 831.1 523.1C826.2 520.7 819.5 519.5 811.2 519.5C800.7 519.5 792.8 521.3 787.6 524.8C782.4 528.2 779.8 533.4 779.8 540.4C779.8 545.2 780.7 549.1 782.3 552.0C784.0 554.8 786.7 557.0 790.5 558.8C794.3 560.5 799.2 562.0 805.3 563.4L827.3 568.5C834.4 570.0 840.4 572.2 845.4 575.2C850.3 577.9 854.1 581.6 856.8 586.2C859.6 590.7 861.0 596.4 861.0 603.1C861.0 609.4 859.3 615.3 856.0 620.8C852.7 626.1 847.7 630.3 841.0 633.5C834.3 636.5 825.9 638.1 815.9 638.1ZM654.3 636.2H639.9L691.5 508.9H710.7L762.2 636.2H747.6L708.4 541.2L701.2 521.8H700.3L692.9 541.2L654.3 636.2ZM739.2 598.9H662.8V586.4H739.2V598.9ZM554.3 590.0H543.5L492.8 508.9H508.7L536.7 553.9L548.6 574.2H549.8L561.6 553.9L589.1 508.9H604.9L554.3 590.0ZM555.7 636.2H542.0V578.6H555.7V636.2ZM413.6 636.2H399.9V508.9H451.8C460.5 508.9 468.2 510.3 474.8 513.2C481.5 516.0 486.7 520.2 490.4 525.8C494.2 531.3 496.1 538.0 496.1 545.9C496.1 553.0 494.5 559.2 491.3 564.5C488.2 569.7 483.7 573.8 478.0 576.7C472.4 579.5 465.8 581.0 458.1 581.2V582.2C462.1 583.5 465.5 585.4 468.3 588.1C471.1 590.7 473.6 594.0 475.9 598.0L497.6 636.2H481.8L461.3 600.4C459.3 596.8 457.0 593.7 454.5 591.3C452.1 588.9 449.1 587.1 445.5 586.0C442.0 584.9 437.5 584.3 432.0 584.3H413.6V636.2ZM413.6 521.2V572.7H453.9C463.6 572.7 470.8 570.7 475.4 566.6C480.0 562.4 482.4 555.8 482.4 546.9C482.4 538.1 480.0 531.7 475.4 527.5C470.8 523.3 463.6 521.2 453.9 521.2H413.6ZM312.3 636.2H298.7V508.9H312.3V636.2ZM384.4 636.2H303.2V623.6H384.4V636.2ZM381.5 578.4H303.2V565.9H381.5V578.4ZM384.4 521.2H303.2V508.9H384.4V521.2ZM240.7 636.2H222.7L172.7 508.9H187.9L231.6 621H232.5L275.9 508.9H290.7L240.7 636.2ZM94.6 636.2H80.9V508.9H94.6V636.2ZM166.6 636.2H85.5V623.6H166.6V636.2ZM163.8 578.4H85.5V565.9H163.8V578.4ZM166.6 521.2H85.5V508.9H166.6V521.2ZM1382.6 408.1H1365.9V381.7H1382.6V408.1ZM1229.8 408.2H1216.2V280.9H1235.4L1271.3 359.9L1282.7 387.4H1283.8L1295.4 359.9L1330.9 280.9H1350.1V408.2H1336.4V320.0L1337.0 301.4H1336.1L1328.1 320.0L1291.2 400.6H1274.9L1238.0 320.0L1230.4 301.4H1229.1L1229.8 320.0V408.2ZM1119.5 408.2H1105.8V280.9H1157.7C1166.4 280.9 1174.1 282.3 1180.7 285.2C1187.4 288.0 1192.6 292.2 1196.3 297.8C1200.1 303.3 1202 310.0 1202 317.9C1202 325.0 1200.4 331.2 1197.2 336.5C1194.0 341.7 1189.6 345.8 1183.9 348.7C1178.3 351.5 1171.7 353.0 1164 353.2V354.2C1168.0 355.5 1171.4 357.4 1174.2 360.1C1177.0 362.7 1179.5 366.0 1181.8 370.0L1203.5 408.2H1187.7L1167.2 372.4C1165.2 368.8 1162.9 365.7 1160.3 363.3C1157.9 360.9 1155 359.1 1151.4 358.0C1147.9 356.9 1143.4 356.3 1137.9 356.3H1119.5V408.2ZM1119.5 293.2V344.7H1159.8C1169.5 344.7 1176.7 342.7 1181.2 338.6C1185.9 334.4 1188.3 327.8 1188.3 318.9C1188.3 310.1 1185.9 303.7 1181.2 299.5C1176.7 295.3 1169.5 293.2 1159.8 293.2H1119.5ZM1031.4 410.1C1019.9 410.1 1009.7 407.4 1001.0 402.1C992.3 396.6 985.4 389.0 980.5 379.3C975.7 369.4 973.3 357.8 973.3 344.5C973.3 331.2 975.7 319.7 980.5 309.9C985.4 300.0 992.3 292.4 1001.0 287.1C1009.7 281.7 1019.9 279 1031.4 279C1043.1 279 1053.3 281.7 1062.0 287.1C1070.7 292.4 1077.4 300.0 1082.1 309.9C1086.9 319.7 1089.4 331.2 1089.4 344.5C1089.4 357.8 1086.9 369.4 1082.1 379.3C1077.4 389.0 1070.7 396.6 1062.0 402.1C1053.3 407.4 1043.1 410.1 1031.4 410.1ZM1031.4 396.8C1041.4 396.8 1049.6 394.9 1056.1 391.1C1062.6 387.3 1067.3 381.5 1070.4 373.8C1073.5 365.9 1075.1 356.2 1075.1 344.5C1075.1 332.6 1073.5 322.8 1070.4 315.2C1067.3 307.5 1062.6 301.8 1056.1 298C1049.6 294.0 1041.4 292.1 1031.4 292.1C1021.5 292.1 1013.3 294.0 1006.7 298C1000.2 301.8 995.4 307.5 992.3 315.2C989.2 322.8 987.7 332.6 987.7 344.5C987.7 356.2 989.2 365.9 992.3 373.8C995.4 381.5 1000.2 387.3 1006.7 391.1C1013.3 394.9 1021.5 396.8 1031.4 396.8ZM891.7 408.2H878.0V280.9H891.7V408.2ZM960.5 354.0H882.6V341.7H960.5V354.0ZM963.4 293.2H882.6V280.9H963.4V293.2ZM824.7 408.2H811.2V280.9H824.7V408.2ZM869.7 293.2H766.0V280.9H869.7V293.2ZM676.4 408.2H661.9L713.6 280.9H732.8L784.3 408.2H769.7L730.5 313.2L723.3 293.8H722.4L714.9 313.2L676.4 408.2ZM761.3 370.9H684.9V358.4H761.3V370.9ZM590.5 408.2H576.8V280.9H590.5V408.2ZM660.1 408.2H581.0V395.6H660.1V408.2ZM517.4 364.5H473.5V352.3H519.5C529.9 352.3 537.5 350.0 542.5 345.5C547.4 340.8 549.9 333.2 549.9 322.7C549.9 312.3 547.4 304.8 542.5 300.2C537.5 295.5 529.9 293.2 519.5 293.2H473.5V280.9H517.4C526.3 280.9 534.2 282.5 541.1 285.8C548.1 289.1 553.6 293.8 557.5 300.0C561.5 306.2 563.6 313.8 563.6 322.7C563.6 331.5 561.5 339.1 557.5 345.5C553.6 351.7 548.1 356.4 541.1 359.7C534.2 362.9 526.3 364.5 517.4 364.5ZM481.3 408.2H467.6V280.9H481.3V408.2ZM344.8 408.2H331.1V280.9H344.8V408.2ZM416.8 408.2H335.7V395.6H416.8V408.2ZM414.0 350.4H335.7V337.9H414.0V350.4ZM416.8 293.2H335.7V280.9H416.8V293.2ZM222.4 408.2H208.7V280.9H223.3L280.7 365.6L294.0 385.5H295.4V365.6V280.9H308.8V408.2H294.0L236.5 323.4L223.2 303.8H222.4V323.4V408.2ZM134.3 410.1C122.8 410.1 112.6 407.4 103.9 402.1C95.2 396.6 88.3 389.0 83.4 379.3C78.6 369.4 76.2 357.8 76.2 344.5C76.2 331.2 78.6 319.7 83.4 309.9C88.3 300.0 95.2 292.4 103.9 287.1C112.6 281.7 122.8 279 134.3 279C146.0 279 156.2 281.7 164.9 287.1C173.6 292.4 180.4 300.0 185.0 309.9C189.9 319.7 192.3 331.2 192.3 344.5C192.3 357.8 189.9 369.4 185.0 379.3C180.4 389.0 173.6 396.6 164.9 402.1C156.2 407.4 146.0 410.1 134.3 410.1ZM134.3 396.8C144.3 396.8 152.5 394.9 159.0 391.1C165.5 387.3 170.2 381.5 173.3 373.8C176.4 365.9 178.0 356.2 178.0 344.5C178.0 332.6 176.4 322.8 173.3 315.2C170.2 307.5 165.5 301.8 159.0 298C152.5 294.0 144.3 292.1 134.3 292.1C124.4 292.1 116.2 294.0 109.6 298C103.1 301.8 98.3 307.5 95.2 315.2C92.1 322.8 90.6 332.6 90.6 344.5C90.6 356.2 92.1 365.9 95.2 373.8C98.3 381.5 103.1 387.3 109.6 391.1C116.2 394.9 124.4 396.8 134.3 396.8Z"/><path fill="#fff" d="M882.0 1092.2H865.3V1065.7H882.0V1092.2ZM794.0 1092.2H756.7V1079.6H794.0C805.2 1079.6 814.4 1077.8 821.5 1074.1C828.6 1070.4 833.8 1064.8 837.1 1057.2C840.5 1049.6 842.2 1040.0 842.2 1028.5C842.2 1017.0 840.5 1007.4 837.1 999.8C833.8 992.2 828.6 986.6 821.5 982.9C814.4 979.1 805.2 977.2 794.0 977.2H756.7V964.9H794.0C806.8 964.9 817.8 967.4 827.2 972.6C836.6 977.8 843.8 985.2 848.9 994.7C853.9 1004.2 856.5 1015.5 856.5 1028.5C856.5 1041.4 853.9 1052.6 848.9 1062.1C843.8 1071.6 836.6 1079.0 827.2 1084.4C817.8 1089.6 806.8 1092.2 794.0 1092.2ZM764.7 1092.2H751.0V964.9H764.7V1092.2ZM663.4 1092.2H649.8V964.9H663.4V1092.2ZM735.5 1092.2H654.3V1079.6H735.5V1092.2ZM732.6 1034.4H654.3V1021.9H732.6V1034.4ZM735.5 977.2H654.3V964.9H735.5V977.2ZM553.1 1092.2H539.4V964.9H591.3C600.0 964.9 607.7 966.3 614.3 969.2C621.0 972.0 626.2 976.2 629.9 981.8C633.7 987.3 635.6 994.0 635.6 1001.9C635.6 1009.0 634.0 1015.2 630.8 1020.5C627.6 1025.7 623.2 1029.8 617.5 1032.7C611.9 1035.5 605.3 1037.0 597.6 1037.2V1038.2C601.6 1039.5 605.0 1041.4 607.8 1044.1C610.6 1046.7 613.1 1050.0 615.4 1054.0L637.1 1092.2H621.3L600.8 1056.4C598.8 1052.8 596.5 1049.7 593.9 1047.3C591.5 1044.9 588.6 1043.1 585.0 1042.0C581.5 1040.9 577.0 1040.3 571.5 1040.3H553.1V1092.2ZM553.1 977.2V1028.7H593.4C603.1 1028.7 610.3 1026.7 614.8 1022.6C619.5 1018.4 621.9 1011.8 621.9 1002.9C621.9 994.1 619.5 987.7 614.8 983.5C610.3 979.3 603.1 977.2 593.4 977.2H553.1ZM464.6 1094.1C453.8 1094.1 444.5 1092.0 436.5 1088.0C428.6 1083.9 422.6 1078.0 418.3 1070.3C413.9 1062.5 411.8 1053.0 411.8 1042.0V964.9H425.5V1042.0C425.5 1051.0 426.8 1058.4 429.5 1064.2C432.1 1069.9 436.3 1074.1 442.0 1076.8C447.8 1079.4 455.4 1080.8 464.6 1080.8C473.9 1080.8 481.3 1079.4 487.0 1076.8C492.7 1074.1 496.9 1069.9 499.6 1064.2C502.2 1058.4 503.6 1051.0 503.6 1042.0V964.9H517.2V1042.0C517.2 1053.0 515.1 1062.5 510.8 1070.3C506.5 1078.0 500.4 1083.9 492.5 1088.0C484.7 1092.0 475.4 1094.1 464.6 1094.1ZM343.7 1094.1C331.8 1094.1 321.5 1091.4 312.7 1086.1C304.1 1080.6 297.5 1073.0 292.8 1063.3C288.1 1053.4 285.7 1041.8 285.7 1028.5C285.7 1015.2 288.1 1003.7 292.8 993.9C297.5 984.0 304.1 976.4 312.7 971.1C321.5 965.7 331.8 963 343.7 963C354.1 963 363.2 964.9 371.1 968.8C378.9 972.6 385.1 978.1 389.5 985.2C393.9 992.3 396.1 1000.6 396.1 1010.3V1011.8H381.7V1010.3C381.7 999.0 378.5 990.5 372.2 984.8C366.0 979.0 356.2 976.1 342.9 976.1C333.1 976.1 325 978.0 318.6 982C312.3 985.8 307.6 991.5 304.6 999.2C301.6 1007.0 300.2 1016.7 300.2 1028.5C300.2 1040.2 301.6 1049.9 304.6 1057.8C307.6 1065.5 312.3 1071.3 318.6 1075.1C325 1078.9 333.1 1080.8 342.9 1080.8C356.2 1080.8 366.0 1077.9 372.2 1072.2C378.5 1066.4 381.7 1057.8 381.7 1046.6V1045.0H396.1V1046.6C396.1 1056.2 393.9 1064.6 389.5 1071.8C385.1 1078.9 378.9 1084.4 371.1 1088.4C363.2 1092.2 354.1 1094.1 343.7 1094.1ZM203.1 1092.2H189.4V964.9H203.1V1092.2ZM275.1 1092.2H194.0V1079.6H275.1V1092.2ZM272.3 1034.4H194.0V1021.9H272.3V1034.4ZM275.1 977.2H194.0V964.9H275.1V977.2ZM128.8 1094.1C117.1 1094.1 107.6 1092.2 100.1 1088.5C92.6 1084.7 87.1 1079.8 83.4 1073.7C79.8 1067.5 78.1 1060.8 78.1 1053.6V1050.7H91.6V1052.6C91.6 1058.6 92.7 1063.7 95.0 1068.0C97.4 1072.2 101.3 1075.5 106.8 1077.9C112.2 1080.2 119.7 1081.3 129.2 1081.3C139.8 1081.3 147.6 1079.6 152.5 1076.0C157.6 1072.5 160.1 1067.1 160.1 1059.9C160.1 1055.0 159.3 1051.2 157.7 1048.3C156.2 1045.2 153.5 1042.8 149.7 1040.9C146.0 1039 141.0 1037.3 134.5 1035.9L112.5 1031.2C105.7 1029.8 99.9 1027.7 94.8 1025.1C89.8 1022.3 85.9 1018.7 83.0 1014.3C80.2 1009.7 78.8 1004.1 78.8 997.3C78.8 991.1 80.5 985.4 84.0 980.2C87.4 974.9 92.4 970.7 99.2 967.7C106.0 964.5 114.4 963 124.2 963C135.3 963 144.3 964.9 151.2 968.8C158.3 972.6 163.5 977.7 166.8 984.0C170.1 990.2 171.7 996.8 171.7 1003.8V1006.3H158.2V1004.2C158.2 998.2 157.1 993.2 154.8 989.0C152.7 984.7 149.1 981.4 144.0 979.1C139.1 976.7 132.4 975.5 124.0 975.5C113.5 975.5 105.7 977.3 100.5 980.8C95.3 984.2 92.7 989.4 92.7 996.4C92.7 1001.2 93.5 1005.1 95.2 1008.0C96.8 1010.8 99.5 1013.1 103.3 1014.8C107.1 1016.5 112.1 1018.0 118.2 1019.4L140.2 1024.5C147.3 1026.0 153.3 1028.3 158.2 1031.2C163.2 1034 167.0 1037.6 169.6 1042.2C172.4 1046.7 173.8 1052.4 173.8 1059.1C173.8 1065.4 172.2 1071.3 168.9 1076.8C165.6 1082.1 160.6 1086.3 153.9 1089.5C147.2 1092.5 138.8 1094.1 128.8 1094.1ZM751.7 864.2H738.0V736.9H789.9C798.7 736.9 806.3 738.3 812.9 741.2C819.6 744.0 824.8 748.2 828.5 753.8C832.3 759.3 834.2 766.0 834.2 773.9C834.2 781.0 832.6 787.2 829.4 792.5C826.3 797.7 821.8 801.8 816.1 804.7C810.6 807.5 803.9 809.0 796.2 809.2V810.2C800.2 811.5 803.7 813.4 806.4 816.1C809.2 818.7 811.8 822.0 814.0 826.0L835.7 864.2H819.9L799.4 828.4C797.4 824.8 795.1 821.7 792.6 819.3C790.2 816.9 787.2 815.1 783.6 814.0C780.1 812.9 775.6 812.3 770.2 812.3H751.7V864.2ZM751.7 749.2V800.7H792.0C801.8 800.7 808.9 798.7 813.5 794.6C818.2 790.4 820.5 783.8 820.5 774.9C820.5 766.1 818.2 759.7 813.5 755.5C808.9 751.3 801.8 749.2 792.0 749.2H751.7ZM650.5 864.2H636.8V736.9H650.5V864.2ZM722.5 864.2H641.3V851.6H722.5V864.2ZM719.6 806.4H641.3V793.9H719.6V806.4ZM722.5 749.2H641.3V736.9H722.5V749.2ZM578.8 864.2H560.8L510.8 736.9H526.0L569.7 849H570.7L614.0 736.9H628.8L578.8 864.2ZM432.7 864.2H419.0V736.9H432.7V864.2ZM504.7 864.2H423.6V851.6H504.7V864.2ZM501.9 806.4H423.6V793.9H501.9V806.4ZM504.7 749.2H423.6V736.9H504.7V749.2ZM322.4 864.2H308.7V736.9H360.6C369.3 736.9 377.0 738.3 383.5 741.2C390.3 744.0 395.4 748.2 399.1 753.8C402.9 759.3 404.8 766.0 404.8 773.9C404.8 781.0 403.2 787.2 400.1 792.5C396.9 797.7 392.5 801.8 386.8 804.7C381.2 807.5 374.5 809.0 366.8 809.2V810.2C370.9 811.5 374.3 813.4 377.1 816.1C379.9 818.7 382.4 822.0 384.7 826.0L406.3 864.2H390.6L370.1 828.4C368.0 824.8 365.7 821.7 363.2 819.3C360.8 816.9 357.8 815.1 354.3 814.0C350.7 812.9 346.2 812.3 340.8 812.3H322.4V864.2ZM322.4 749.2V800.7H362.6C372.4 800.7 379.6 798.7 384.1 794.6C388.8 790.4 391.1 783.8 391.1 774.9C391.1 766.1 388.8 759.7 384.1 755.5C379.6 751.3 372.4 749.2 362.6 749.2H322.4ZM234.3 866.1C222.7 866.1 212.6 863.4 203.9 858.1C195.1 852.6 188.3 845.0 183.4 835.3C178.5 825.4 176.1 813.8 176.1 800.5C176.1 787.2 178.5 775.7 183.4 765.9C188.3 756.0 195.1 748.4 203.9 743.1C212.6 737.7 222.7 735 234.3 735C245.9 735 256.1 737.7 264.9 743.1C273.6 748.4 280.3 756.0 285.0 765.9C289.8 775.7 292.2 787.2 292.2 800.5C292.2 813.8 289.8 825.4 285.0 835.3C280.3 845.0 273.6 852.6 264.9 858.1C256.1 863.4 245.9 866.1 234.3 866.1ZM234.3 852.8C244.3 852.8 252.5 850.9 259.0 847.1C265.4 843.3 270.2 837.5 273.2 829.8C276.4 821.9 278.0 812.2 278.0 800.5C278.0 788.6 276.4 778.8 273.2 771.2C270.2 763.5 265.4 757.8 259.0 754C252.5 750.0 244.3 748.1 234.3 748.1C224.4 748.1 216.2 750.0 209.6 754C203.1 757.8 198.3 763.5 195.1 771.2C192.1 778.8 190.6 788.6 190.6 800.5C190.6 812.2 192.1 821.9 195.1 829.8C198.3 837.5 203.1 843.3 209.6 847.1C216.2 850.9 224.4 852.8 234.3 852.8ZM94.6 864.2H80.9V736.9H94.6V864.2ZM163.4 810.0H85.5V797.7H163.4V810.0ZM166.2 749.2H85.5V736.9H166.2V749.2ZM1199.0 636.1H1182.3V609.7H1199.0V636.1ZM1139.1 636.2H1125.6V508.9H1139.1V636.2ZM1184.1 521.2H1080.4V508.9H1184.1V521.2ZM1000.2 636.2H986.5V508.9H1000.2V636.2ZM1072.2 636.2H991.1V623.6H1072.2V636.2ZM1069.4 578.4H991.1V565.9H1069.4V578.4ZM1072.2 521.2H991.1V508.9H1072.2V521.2ZM925.9 638.1C914.3 638.1 904.7 636.2 897.2 632.5C889.8 628.7 884.2 623.8 880.5 617.7C877.0 611.5 875.2 604.8 875.2 597.6V594.7H888.7V596.6C888.7 602.6 889.8 607.7 892.1 612.0C894.5 616.2 898.4 619.5 903.9 621.9C909.3 624.2 916.8 625.3 926.3 625.3C936.9 625.3 944.7 623.5 949.7 620.0C954.7 616.5 957.3 611.1 957.3 603.9C957.3 599.0 956.4 595.2 954.8 592.3C953.3 589.2 950.6 586.8 946.8 584.9C943.1 583 938.1 581.3 931.6 579.9L909.6 575.2C902.9 573.8 897.0 571.7 891.9 569.1C887.0 566.3 883.0 562.7 880.1 558.3C877.3 553.7 876.0 548.1 876.0 541.3C876.0 535.1 877.7 529.4 881.1 524.2C884.5 518.9 889.6 514.7 896.3 511.7C903.1 508.5 911.5 507 921.4 507C932.4 507 941.4 508.9 948.3 512.8C955.4 516.6 960.6 521.7 963.9 528.0C967.2 534.2 968.9 540.8 968.9 547.8V550.3H955.4V548.2C955.4 542.2 954.2 537.2 952.0 533.0C949.8 528.7 946.2 525.4 941.1 523.1C936.2 520.7 929.5 519.5 921.2 519.5C910.7 519.5 902.8 521.3 897.6 524.8C892.4 528.2 889.8 533.4 889.8 540.4C889.8 545.2 890.6 549.1 892.3 552.0C893.9 554.8 896.7 557.0 900.5 558.8C904.3 560.5 909.2 562.0 915.3 563.4L937.3 568.5C944.4 570.0 950.4 572.2 955.4 575.2C960.3 577.9 964.1 581.6 966.8 586.2C969.6 590.7 971.0 596.4 971.0 603.1C971.0 609.4 969.3 615.3 966.0 620.8C962.7 626.1 957.7 630.3 951.0 633.5C944.3 636.5 935.9 638.1 925.9 638.1ZM815.9 638.1C804.3 638.1 794.7 636.2 787.2 632.5C779.8 628.7 774.2 623.8 770.5 617.7C767.0 611.5 765.2 604.8 765.2 597.6V594.7H778.7V596.6C778.7 602.6 779.8 607.7 782.1 612.0C784.5 616.2 788.5 619.5 793.9 621.9C799.3 624.2 806.8 625.3 816.3 625.3C827.0 625.3 834.7 623.5 839.7 620.0C844.8 616.5 847.3 611.1 847.3 603.9C847.3 599.0 846.5 595.2 844.8 592.3C843.3 589.2 840.6 586.8 836.8 584.9C833.2 583 828.1 581.3 821.6 579.9L799.6 575.2C792.9 573.8 787.0 571.7 781.9 569.1C777.0 566.3 773.1 562.7 770.1 558.3C767.4 553.7 766.0 548.1 766.0 541.3C766.0 535.1 767.7 529.4 771.1 524.2C774.5 518.9 779.6 514.7 786.3 511.7C793.1 508.5 801.5 507 811.4 507C822.4 507 831.4 508.9 838.4 512.8C845.5 516.6 850.6 521.7 853.9 528.0C857.2 534.2 858.9 540.8 858.9 547.8V550.3H845.4V548.2C845.4 542.2 844.2 537.2 842.0 533.0C839.8 528.7 836.2 525.4 831.1 523.1C826.2 520.7 819.5 519.5 811.2 519.5C800.7 519.5 792.8 521.3 787.6 524.8C782.4 528.2 779.8 533.4 779.8 540.4C779.8 545.2 780.7 549.1 782.3 552.0C784.0 554.8 786.7 557.0 790.5 558.8C794.3 560.5 799.2 562.0 805.3 563.4L827.3 568.5C834.4 570.0 840.4 572.2 845.4 575.2C850.3 577.9 854.1 581.6 856.8 586.2C859.6 590.7 861.0 596.4 861.0 603.1C861.0 609.4 859.3 615.3 856.0 620.8C852.7 626.1 847.7 630.3 841.0 633.5C834.3 636.5 825.9 638.1 815.9 638.1ZM654.3 636.2H639.9L691.5 508.9H710.7L762.2 636.2H747.6L708.4 541.2L701.2 521.8H700.3L692.9 541.2L654.3 636.2ZM739.2 598.9H662.8V586.4H739.2V598.9ZM554.3 590.0H543.5L492.8 508.9H508.7L536.7 553.9L548.6 574.2H549.8L561.6 553.9L589.1 508.9H604.9L554.3 590.0ZM555.7 636.2H542.0V578.6H555.7V636.2ZM413.6 636.2H399.9V508.9H451.8C460.5 508.9 468.2 510.3 474.8 513.2C481.5 516.0 486.7 520.2 490.4 525.8C494.2 531.3 496.1 538.0 496.1 545.9C496.1 553.0 494.5 559.2 491.3 564.5C488.2 569.7 483.7 573.8 478.0 576.7C472.4 579.5 465.8 581.0 458.1 581.2V582.2C462.1 583.5 465.5 585.4 468.3 588.1C471.1 590.7 473.6 594.0 475.9 598.0L497.6 636.2H481.8L461.3 600.4C459.3 596.8 457.0 593.7 454.5 591.3C452.1 588.9 449.1 587.1 445.5 586.0C442.0 584.9 437.5 584.3 432.0 584.3H413.6V636.2ZM413.6 521.2V572.7H453.9C463.6 572.7 470.8 570.7 475.4 566.6C480.0 562.4 482.4 555.8 482.4 546.9C482.4 538.1 480.0 531.7 475.4 527.5C470.8 523.3 463.6 521.2 453.9 521.2H413.6ZM312.3 636.2H298.7V508.9H312.3V636.2ZM384.4 636.2H303.2V623.6H384.4V636.2ZM381.5 578.4H303.2V565.9H381.5V578.4ZM384.4 521.2H303.2V508.9H384.4V521.2ZM240.7 636.2H222.7L172.7 508.9H187.9L231.6 621H232.5L275.9 508.9H290.7L240.7 636.2ZM94.6 636.2H80.9V508.9H94.6V636.2ZM166.6 636.2H85.5V623.6H166.6V636.2ZM163.8 578.4H85.5V565.9H163.8V578.4ZM166.6 521.2H85.5V508.9H166.6V521.2ZM1382.6 408.1H1365.9V381.7H1382.6V408.1ZM1229.8 408.2H1216.2V280.9H1235.4L1271.3 359.9L1282.7 387.4H1283.8L1295.4 359.9L1330.9 280.9H1350.1V408.2H1336.4V320.0L1337.0 301.4H1336.1L1328.1 320.0L1291.2 400.6H1274.9L1238.0 320.0L1230.4 301.4H1229.1L1229.8 320.0V408.2ZM1119.5 408.2H1105.8V280.9H1157.7C1166.4 280.9 1174.1 282.3 1180.7 285.2C1187.4 288.0 1192.6 292.2 1196.3 297.8C1200.1 303.3 1202 310.0 1202 317.9C1202 325.0 1200.4 331.2 1197.2 336.5C1194.0 341.7 1189.6 345.8 1183.9 348.7C1178.3 351.5 1171.7 353.0 1164 353.2V354.2C1168.0 355.5 1171.4 357.4 1174.2 360.1C1177.0 362.7 1179.5 366.0 1181.8 370.0L1203.5 408.2H1187.7L1167.2 372.4C1165.2 368.8 1162.9 365.7 1160.3 363.3C1157.9 360.9 1155 359.1 1151.4 358.0C1147.9 356.9 1143.4 356.3 1137.9 356.3H1119.5V408.2ZM1119.5 293.2V344.7H1159.8C1169.5 344.7 1176.7 342.7 1181.2 338.6C1185.9 334.4 1188.3 327.8 1188.3 318.9C1188.3 310.1 1185.9 303.7 1181.2 299.5C1176.7 295.3 1169.5 293.2 1159.8 293.2H1119.5ZM1031.4 410.1C1019.9 410.1 1009.7 407.4 1001.0 402.1C992.3 396.6 985.4 389.0 980.5 379.3C975.7 369.4 973.3 357.8 973.3 344.5C973.3 331.2 975.7 319.7 980.5 309.9C985.4 300.0 992.3 292.4 1001.0 287.1C1009.7 281.7 1019.9 279 1031.4 279C1043.1 279 1053.3 281.7 1062.0 287.1C1070.7 292.4 1077.4 300.0 1082.1 309.9C1086.9 319.7 1089.4 331.2 1089.4 344.5C1089.4 357.8 1086.9 369.4 1082.1 379.3C1077.4 389.0 1070.7 396.6 1062.0 402.1C1053.3 407.4 1043.1 410.1 1031.4 410.1ZM1031.4 396.8C1041.4 396.8 1049.6 394.9 1056.1 391.1C1062.6 387.3 1067.3 381.5 1070.4 373.8C1073.5 365.9 1075.1 356.2 1075.1 344.5C1075.1 332.6 1073.5 322.8 1070.4 315.2C1067.3 307.5 1062.6 301.8 1056.1 298C1049.6 294.0 1041.4 292.1 1031.4 292.1C1021.5 292.1 1013.3 294.0 1006.7 298C1000.2 301.8 995.4 307.5 992.3 315.2C989.2 322.8 987.7 332.6 987.7 344.5C987.7 356.2 989.2 365.9 992.3 373.8C995.4 381.5 1000.2 387.3 1006.7 391.1C1013.3 394.9 1021.5 396.8 1031.4 396.8ZM891.7 408.2H878.0V280.9H891.7V408.2ZM960.5 354.0H882.6V341.7H960.5V354.0ZM963.4 293.2H882.6V280.9H963.4V293.2ZM824.7 408.2H811.2V280.9H824.7V408.2ZM869.7 293.2H766.0V280.9H869.7V293.2ZM676.4 408.2H661.9L713.6 280.9H732.8L784.3 408.2H769.7L730.5 313.2L723.3 293.8H722.4L714.9 313.2L676.4 408.2ZM761.3 370.9H684.9V358.4H761.3V370.9ZM590.5 408.2H576.8V280.9H590.5V408.2ZM660.1 408.2H581.0V395.6H660.1V408.2ZM517.4 364.5H473.5V352.3H519.5C529.9 352.3 537.5 350.0 542.5 345.5C547.4 340.8 549.9 333.2 549.9 322.7C549.9 312.3 547.4 304.8 542.5 300.2C537.5 295.5 529.9 293.2 519.5 293.2H473.5V280.9H517.4C526.3 280.9 534.2 282.5 541.1 285.8C548.1 289.1 553.6 293.8 557.5 300.0C561.5 306.2 563.6 313.8 563.6 322.7C563.6 331.5 561.5 339.1 557.5 345.5C553.6 351.7 548.1 356.4 541.1 359.7C534.2 362.9 526.3 364.5 517.4 364.5ZM481.3 408.2H467.6V280.9H481.3V408.2ZM344.8 408.2H331.1V280.9H344.8V408.2ZM416.8 408.2H335.7V395.6H416.8V408.2ZM414.0 350.4H335.7V337.9H414.0V350.4ZM416.8 293.2H335.7V280.9H416.8V293.2ZM222.4 408.2H208.7V280.9H223.3L280.7 365.6L294.0 385.5H295.4V365.6V280.9H308.8V408.2H294.0L236.5 323.4L223.2 303.8H222.4V323.4V408.2ZM134.3 410.1C122.8 410.1 112.6 407.4 103.9 402.1C95.2 396.6 88.3 389.0 83.4 379.3C78.6 369.4 76.2 357.8 76.2 344.5C76.2 331.2 78.6 319.7 83.4 309.9C88.3 300.0 95.2 292.4 103.9 287.1C112.6 281.7 122.8 279 134.3 279C146.0 279 156.2 281.7 164.9 287.1C173.6 292.4 180.4 300.0 185.0 309.9C189.9 319.7 192.3 331.2 192.3 344.5C192.3 357.8 189.9 369.4 185.0 379.3C180.4 389.0 173.6 396.6 164.9 402.1C156.2 407.4 146.0 410.1 134.3 410.1ZM134.3 396.8C144.3 396.8 152.5 394.9 159.0 391.1C165.5 387.3 170.2 381.5 173.3 373.8C176.4 365.9 178.0 356.2 178.0 344.5C178.0 332.6 176.4 322.8 173.3 315.2C170.2 307.5 165.5 301.8 159.0 298C152.5 294.0 144.3 292.1 134.3 292.1C124.4 292.1 116.2 294.0 109.6 298C103.1 301.8 98.3 307.5 95.2 315.2C92.1 322.8 90.6 332.6 90.6 344.5C90.6 356.2 92.1 365.9 95.2 373.8C98.3 381.5 103.1 387.3 109.6 391.1C116.2 394.9 124.4 396.8 134.3 396.8Z"/></g></svg></template>
+<div class="ctl"><button type="button" class="ex" title="확대 보기" aria-label="확대 보기"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3.2" y="3.2" width="13.6" height="13.6" rx="1.8"/><rect class="in" x="3.2" y="9.4" width="7.4" height="7.4" rx="1.8"/></svg></button><button type="button" class="dl" title="다크 모드" aria-label="다크 모드"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="7.4" cy="10" r="4.9"/><circle cx="12.6" cy="10" r="4.9"/></svg></button></div>
+<svg id="mark" viewBox="55 83 1252.16 309.9" preserveAspectRatio="xMidYMid meet" role="img" aria-label="adneue">
+<defs>
+  <clipPath id="e1-clip"><circle cx="764.77" cy="263.26" r="119.3"/></clipPath>
+  <clipPath id="e2-clip"><circle cx="1212.89" cy="298.63" r="94.4"/></clipPath>
+</defs>
+<g fill="none" style="stroke:var(--tx)" stroke-width="5" stroke-miterlimit="10">
+  <g id="a"><path d="M264.522 276.489A103.511 103.511 0 1 1 57.500 276.489A103.511 103.511 0 1 1 264.522 276.489Z"/></g>
+  <g id="a-stem"><path d="M264.522 172.978V380"/></g>
+  <g id="d"><path d="M403.527 329.707A50.293 50.293 0 1 1 302.942 329.707A50.293 50.293 0 1 1 403.527 329.707Z"/></g>
+  <g id="d-stem"><path d="M403.527 83.000V380"/></g>
+  <g id="n"><path d="M446.859 217.250V380M446.859 298.625A81.375 81.375 0 0 1 609.609 298.625V380"/></g>
+  <g id="e1" clip-path="url(#e1-clip)"><path d="M648.029 263.257L881.516 263.257A116.743 116.743 0 0 0 648.029 263.257A116.743 116.743 0 0 0 877.609 293.207"/></g>
+  <g id="u"><path d="M919.936 217.250V298.625A81.375 81.375 0 0 0 1082.687 298.625M1082.687 217.250V380"/></g>
+  <g id="e2" clip-path="url(#e2-clip)"><path d="M1134.814 346.875L1290.956 250.374A91.778 91.778 0 0 0 1134.814 346.875A91.778 91.778 0 0 0 1300.722 272.018"/></g>
+</g>
+</svg>
+<script>
+{
+const PHI=(1+Math.sqrt(5))/2, BASE=380, REST_W=5, OPEN=14.865;
+const TILT=Math.atan(1/PHI)*180/Math.PI, DROP=10.403;
+const svg=document.getElementById('mark'), $=id=>document.getElementById(id);
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+const clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n)), lerp=(a,b,t)=>a+(b-a)*t, f=n=>n.toFixed(2);
+
+// ---- 색. 바탕은 바뀌지 않고, 한 번에 한 팔레트만 쓴다: [주색, 보조색] ----
+const PALETTES=[
+  ['var(--m1)','var(--s1)'],
+  ['var(--m2)','var(--s2)'],
+  ['var(--m3)','var(--s3)'],
+  ['var(--m4)','var(--m1)'],
+  ['var(--m5)','var(--s5)'],
+  ['var(--m6)','var(--m1)']
+];
+const INK='var(--tx)', BG='var(--gr)';
+let palette=PALETTES[0];
+// ---- 무늬. open: 선 사이가 벌어진 정도, duo: 안쪽 색 띠 비율, dash: 흐르는 무늬 ----
+const PLAIN={style:'solid',colors:[INK,INK]};
+const LINE=4, GAP=5.5;                             // 겹줄의 선 굵기(항상 일정)와 기본 간격
+const STYLES={
+  solid:  {open:0,duo:0,  dash:0},
+  lines:  {open:1,duo:0,  dash:0},                 // 일정한 굵기의 가는 선이 겹겹이
+  outline:{open:1,duo:0,  dash:0},                 // 외곽선만 (겹줄이 두 줄인 경우)
+  duo:    {open:0,duo:.46,dash:0},                 // 두 색
+  ticks:  {open:0,duo:0,  dash:1},                 // 촘촘한 눈금 (원과 선에만)
+  dots:   {open:0,duo:0,  dash:.26}                // 흐르는 작은 점
+};
+const FANCY=['lines','lines','lines','outline','outline','duo','solid','solid','ticks','ticks','dots'];
+
+// ---- 따로 움직이는 부분들. zone: 반응하는 가로 범위 ----
+const parts=[
+  {id:'a',     kind:'ring',right:264.522,d:207.022,max:1.22,zone:[36,240]},
+  {id:'a-stem',kind:'stem',x:264.522,h:207.022,cap:64,top:300,zone:[240,284], ring:'a'},
+  {id:'d',     kind:'ring',right:403.527,d:100.585,max:1.32,zone:[284,383]},
+  {id:'d-stem',kind:'stem',x:403.527,h:297,cap:40,top:350,    zone:[383,425], ring:'d'},
+  {id:'n', kind:'n',cx:528.234, d:162.750,max:1.22,zone:[425,629]},
+  {id:'e1',kind:'e',cx:764.772, d:233.487,max:1.2, zone:[629,901],tilt:0,   base:BASE},
+  {id:'u', kind:'u',cx:1001.312,d:162.750,max:1.22,zone:[901,1102]},
+  {id:'e2',kind:'e',cx:1212.885,d:183.556,max:1.24,zone:[1102,1328],tilt:TILT,base:BASE+DROP}
+];
+// ---- 글자 단위. ratio: 원 지름 대비 선 길이의 한계(a와 d로 읽히는 범위) ----
+const MIN=.6;
+const byId=Object.fromEntries(parts.map(p=>[p.id,p]));
+const letters=[
+  {parts:['a','a-stem'],ratio:[1,1.18]},
+  {parts:['d','d-stem'],ratio:[2.2,3.1]},
+  {parts:['n']},{parts:['e1']},{parts:['u']},{parts:['e2']}
+];
+const T0=.3;                                       // 원래 두께의 위치 (0 얇게 ~ 1 꽉 차게)
+for(const p of parts){
+  p.el=$(p.id); p.clip=document.querySelector('#'+p.id+'-clip circle'); p.base??=BASE;
+  p.h0=p.h||p.d; p.color=INK; p.spin=0; p.t=T0; p.phase=0;
+  p.to={k:1,w:REST_W,y:0,open:0,duo:0,dash:0}; p.now={...p.to,spin:0}; p.vel={k:0,w:0,y:0,open:0,duo:0,dash:0,spin:0};
+  p.layers=[p.el.firstElementChild];
+  for(let i=1;i<14;i++) p.layers.push(p.el.appendChild(p.layers[0].cloneNode()));
+  p.layers.forEach((n,i)=>{ if(i>1&&i<13&&i%2===0&&p.kind!=='ring'&&p.kind!=='e') n.style.strokeLinecap='square';
+    n.style.stroke=INK; n.style.transition='stroke .45s'; });
+  p.look=PLAIN; p.m=p.mTo=1;                       // m: 겹줄의 간격 수 (선은 m+1줄)
+  p.lines=p.kind==='n'||p.kind==='u'?Array.from({length:12},()=>{
+    const n=p.el.appendChild(p.layers[0].cloneNode()); n.style.display='none'; n.style.transition='stroke .45s'; return n; }):[];
+}
+for(const l of letters){
+  l.parts=l.parts.map(id=>byId[id]); [l.main,l.stem]=l.parts;
+  l.pinned=false; l.rest=0;
+  for(const p of l.parts) p.letter=l;
+}
+const maxW=(p,at='now')=>{
+  const o=p.d*p[at].k/2+2.5;
+  if(p.kind==='stem'){ const r=p.letter.main; return Math.min(p.cap,r.d*r[at].k*.34); }
+  return p.kind==='ring'?o:p.kind==='e'?o*.42:o-6;
+};
+const sizeAt=(p,v)=>v<.5?lerp(MIN,1,v*2):lerp(1,p.max,v*2-1);
+const sizePos=(p,k)=>clamp(k<1?(k-MIN)/(1-MIN)/2:.5+(k-1)/(p.max-1)/2);
+
+// 바뀐 값을 정리한다. 원과 선 중 lead가 움직이면 나머지는 비율을 지키며 따라온다
+function settle(l,lead=l.main){
+  if(l.stem){
+    const [lo,hi]=l.ratio, r=l.main, s=l.stem;
+    let D=r.d*r.to.k, H=s.h0*s.to.k;
+    if(lead===s) D=clamp(D,H/hi,H/lo);
+    D=clamp(D,r.d*MIN,Math.min(r.d*r.max,s.top/lo));
+    H=clamp(H,D*lo,Math.min(s.top,D*hi));
+    r.to.k=D/r.d; s.to.k=H/s.h0;
+  }
+  for(const p of l.parts){
+    const m=maxW(p,'to');
+    p.to.w=p.t<T0?lerp(2,REST_W,p.t/T0):REST_W*(m/REST_W)**((p.t-T0)/(1-T0));
+    if(p.to.open){                                   // 줄 수를 정한다. 굵기가 바뀌면 간격이 고르게 늘고 준다
+      const step=LINE+GAP, max=Math.min(11,Math.floor((m-LINE)/step)), g=(p.to.w-LINE)/p.mTo-LINE;
+      if(p.look.style==='outline'||max<1) p.mTo=1;
+      else if(!(held&&held.letter===l&&g>3.2&&g<9)){
+        if(p.to.w>9){
+          p.mTo=clamp(Math.round((p.to.w-LINE)/step),1,max); p.to.w=LINE+step*p.mTo;
+          p.t=clamp(T0+(1-T0)*Math.log(p.to.w/REST_W)/Math.log(m/REST_W));
+        }else p.mTo=1;
+      }
+    }
+  }
+}
+// look: {style, colors:[바탕선, 안쪽 색]}
+// 층: 0 바탕선, 1 안쪽 색, 2~12 가는 선(바탕색과 번갈아), 13 흐르는 무늬
+function paint(p,look){
+  let style=look.style;
+  if(style==='ticks'&&p.kind!=='ring'&&p.kind!=='stem') style='lines';
+  const s=STYLES[style], [a,b]=look.colors;
+  p.look=look; p.color=a; p.round=style==='dots'||(style!=='ticks'&&p.round);
+  Object.assign(p.to,s);
+  p.layers.forEach((n,i)=>{ n.style.stroke=i===1?b:i===13||(i>1&&i%2===0)?BG:a; });
+  p.layers[1].style.stroke=b;
+  p.lines.forEach(n=>{ n.style.stroke=a; });
+  p.layers[13].style.strokeLinecap=p.round?'round':'butt';
+}
+
+// n과 u의 겹줄: 세로획은 끝까지 곧게, 아치는 세로획 바로 앞에서 끊는다
+function drawLines(p,on,w,th,pitch,top,foot){
+  const D=p.d*p.now.k, r=D/2+2.5-w/2, inner=r-w/2, space=Math.min(pitch-th,GAP), n=p.kind==='n', dir=n?1:-1;
+  const cy=n?BASE-D/2:BASE-D/2, cx=p.cx;
+  p.lines.forEach((el,i)=>{
+    const show=on&&i<=p.m;
+    if(el._on!==show){ el._on=show; el.style.display=show?'':'none'; }
+    if(!show) return;
+    const R=r+w/2-th/2-i*pitch, sx=cx-dir*R, c=clamp((inner-space)/(R+th/2)), q=Math.sqrt(1-c*c);
+    const x0=f(cx-dir*R*c), y0=f((n?p.liveTop+D/2:cy)-dir*R*q), leg=n?p.liveTop+D/2:cy, end=f(cx+dir*R);
+    el.setAttribute('stroke-width',f(th));
+    if(p.m===1){                                   // 외곽선: 바깥 윤곽과 안쪽 윤곽을 각각 한 줄로
+      const Ro=r+w/2-th/2, Ri=r-w/2+th/2, sweep=`${f(cx+dir*R)} ${f(leg)}V${n?foot:f(top)}`, a=f(cx-dir*Ri);
+      el.setAttribute('d',i?`M${a} ${n?foot:f(top)}V${f(leg)}A${f(Ri)} ${f(Ri)} 0 0 1 ${sweep}`
+        :`M${f(cx-dir*Ro)} ${f(top)}V${foot}M${a} ${n?f(top):foot}V${f(leg-dir*Math.sqrt(Ro*Ro-Ri*Ri))}A${f(Ro)} ${f(Ro)} 0 0 1 ${sweep}`);
+      return;
+    }
+    el.setAttribute('d',`M${f(sx)} ${f(top)}V${foot}M${x0} ${y0}A${f(R)} ${f(R)} 0 0 1 ${end} ${f(leg)}V${n?foot:f(top)}`);
+    el.setAttribute('stroke-width',f(th));
+  });
+}
+function draw(p){
+  const k=p.now.k, w=clamp(p.now.w,1.5,Math.max(3,maxW(p))), half=2.5, e=half*clamp((w-5)/20);
+  let H=p.h0*k;
+  if(p.kind==='stem'){                             // 튕기는 중에도 비율을 벗어나지 않는다
+    const q=p.letter, D=q.main.d*q.main.now.k; H=clamp(H,D*q.ratio[0],D*q.ratio[1]);
+  }
+  const top=p.base-H-e, foot=f(BASE+e);
+  let d;
+  p.liveTop=p.base-H;
+  if(p.kind==='stem'){
+    const x=p.x+half-w/2;                          // 오른쪽 끝은 고정, 왼쪽으로 두꺼워진다
+    d=`M${f(x)} ${f(top)}V${foot}`;
+  }else{
+    const D=p.d*k, r=D/2+half-w/2, cx=p.kind==='ring'?p.right-D/2-.6*clamp((p.letter.stem.now.w-5)/5):p.cx;
+    if(p.kind==='ring'){                           // 원은 늘 선에 붙어 있다
+      const y=BASE-D/2;
+      d=`M${f(cx+r)} ${f(y)}A${f(r)} ${f(r)} 0 1 1 ${f(cx-r)} ${f(y)}A${f(r)} ${f(r)} 0 1 1 ${f(cx+r)} ${f(y)}Z`;
+    }else if(p.kind==='n'){
+      const y=BASE-H-half+w/2+r;
+      d=`M${f(cx-r)} ${f(top)}V${foot}M${f(cx-r)} ${f(y)}A${f(r)} ${f(r)} 0 0 1 ${f(cx+r)} ${f(y)}V${foot}`;
+    }else if(p.kind==='u'){
+      const y=BASE+half-w/2-r;
+      d=`M${f(cx-r)} ${f(top)}V${f(y)}A${f(r)} ${f(r)} 0 0 0 ${f(cx+r)} ${f(y)}M${f(cx+r)} ${f(top)}V${foot}`;
+    }else{
+      const cy=p.base-D/2, a=(p.now.spin-p.tilt)*Math.PI/180;
+      const o=OPEN*Math.PI/180+Math.asin(clamp((w/2-half)/(r-w/2),0,.95));   // 두꺼워져도 틈의 폭은 그대로
+      const pt=t=>f(cx+r*Math.cos(t))+' '+f(cy+r*Math.sin(t)), arc=`A${f(r)} ${f(r)} 0 0 0 `;
+      d=`M${pt(a+Math.PI)}L${pt(a)}${arc}${pt(a+Math.PI)}${arc}${pt(a+o)}`;
+      p.clip.setAttribute('cx',f(cx)); p.clip.setAttribute('cy',f(cy)); p.clip.setAttribute('r',f(D/2+half+.1));
+    }
+  }
+  const n=p.now, open=clamp(n.open), th=lerp(w/(p.m+1),Math.min(LINE,w/(p.m+1)),open), pitch=(w-th)/p.m;
+  const split=pitch-th>.12, single=split&&p.lines.length>0;
+  const widths=[single?0:w,w*clamp(n.duo)*clamp((w-10)/10)];
+  for(let i=2;i<13;i++){                           // 모든 선의 굵기는 th로 같다
+    const q=w-2*pitch*Math.floor((i-1)/2);
+    widths.push(split&&!single?(i%2?q:q-2*th):0);
+  }
+  if(p.lines.length) drawLines(p,single,w,th,pitch,top,foot);
+  widths.push(w*clamp(n.dash)*clamp((w-10)/10));
+  widths.forEach((v,i)=>{
+    const el=p.layers[i], on=v>.4;
+    if(el._on!==on){ el._on=on; el.style.display=on?'':'none'; }
+    if(!on) return;
+    el.setAttribute('d',d); el.setAttribute('stroke-width',f(v));
+  });
+  const flow=p.layers[13];
+  if(flow._on){
+    let step=p.round?Math.max(9,w*.55):11;
+    if(p.kind==='ring'){ const len=2*Math.PI*(p.d*k/2+half-w/2); step=len/Math.max(p.round?8:24,Math.round(len/step)); }
+    flow.setAttribute('stroke-dasharray',p.round?`0 ${f(step)}`:`${f(step*.45)} ${f(step*.55)}`);
+    flow.setAttribute('stroke-dashoffset',f(-p.phase*step));
+  }
+  p.el.setAttribute('transform',`translate(0 ${f(n.y)})`);
+}
+
+// ---- 움직임 ----
+const SPRING={k:[120,18],w:[105,18],y:[150,20],open:[80,17],duo:[90,18],dash:[90,19],spin:[30,9.5]};   // 튀지 않고 매끄럽게 멈춘다
+const FLOW=.9;                                     // 무늬가 흐르는 속도
+let raf=0,last=0,held=null,view='home';
+const wake=()=>{ if(!raf){ last=performance.now(); raf=requestAnimationFrame(frame); } };
+function frame(t){
+  const dt=clamp((t-last)/1000,0,.04)/4; last=t;
+  let moving=false;
+  for(const p of parts){
+    let m=false;
+    for(const key in SPRING){
+      const shut=key==='open'&&p.m!==p.mTo, goal=key==='spin'?p.spin:shut?0:p.to[key], e=goal-p.now[key], tiny=key==='w'||key==='y'||key==='spin'?.02:.0006;
+      if(calm.matches||(Math.abs(e)<tiny&&Math.abs(p.vel[key])<tiny*10)){ if(e) m=true; p.now[key]=goal; p.vel[key]=0; continue; }
+      m=true;
+      const [s,c]=shut?[600,46]:SPRING[key];
+      for(let n=0;n<4;n++){ p.vel[key]+=((goal-p.now[key])*s-p.vel[key]*c)*dt; p.now[key]+=p.vel[key]*dt; }
+    }
+    if(p.m!==p.mTo){ m=true; if(p.now.open<.05){ p.m=p.mTo; p.now.open=Math.max(0,p.now.open); p.vel.open=0; } }
+    if(p.to.dash&&!p.letter.pinned&&!calm.matches&&seen){ p.phase=(p.phase+dt*4*FLOW)%1; m=true; }
+    if(m){ p.letter.dirty=true; moving=true; }
+  }
+  for(const l of letters) if(l.dirty){ l.parts.forEach(draw); l.dirty=false; }
+  raf=moving?requestAnimationFrame(frame):0;
+}
+
+// ---- 혼자 있을 때: 한 박자에 한두 글자씩 아무렇게나 변한다 ----
+const rand=(a=1,b=0)=>b+Math.random()*(a-b), pick=a=>a[Math.floor(Math.random()*a.length)];
+const free=l=>view==='home'&&!l.pinned&&(!held||held.letter!==l)&&performance.now()>l.rest;
+function newLook(l,style=pick(FANCY)){
+  const i=letters.indexOf(l), near=[letters[i-1],letters[i+1]].flatMap(n=>n?[n.main.color]:[]);
+  const [main,sub]=palette, pool=[main,main,INK,INK,sub].filter(c=>!near.includes(c));
+  const a=pick(pool.length?pool:[INK]), b=a===main?pick([sub,INK]):main;
+  return {style,colors:[a,b]};
+}
+const hop=(l,v)=>{ for(const p of l.parts) p.vel.y-=v; };
+const roll=l=>{ if(l.main.kind==='e') l.main.spin+=pick([360,-360]); };
+// opt로 크기(size), 두께(t), 무늬(style)를 정하지 않으면 전부 랜덤
+function mutate(l,opt={}){
+  const who=l.stem&&!opt.all?pick([[l.main],[l.stem],l.parts,l.parts]):l.parts;
+  const look=opt.look||newLook(l,opt.style);
+  for(const p of who){
+    p.t=opt.t??(Math.random()<.35?rand(.32,.12):rand(1,.62));
+    p.to.k=p.kind==='stem'?l.main.d*l.main.to.k*rand(l.ratio[1],l.ratio[0])/p.h0:sizeAt(p,opt.size??rand(.97));
+    paint(p,l.stem&&p===l.stem&&!opt.look&&Math.random()<.35?newLook(l,opt.style):look);
+  }
+  if(!opt.calm&&Math.random()<.4) roll(l);
+  settle(l,who[0]); wake();
+}
+function home(l){                                  // 원래 워드마크로
+  for(const p of l.parts){ p.t=T0; p.to.k=1; paint(p,PLAIN); }
+  settle(l); wake();
+}
+const each=(gap,fn)=>letters.forEach((l,i)=>setTimeout(()=>free(l)&&fn(l,i),i*gap));
+
+// ---- 다 같이 움직이는 장면들. 돌려주는 값은 다음 박자까지의 시간(ms) ----
+const SCENES={
+  wave(){                                          // 같은 무늬가 왼쪽부터 번진다
+    const style=pick(['lines','outline','duo','lines']);
+    each(110,l=>{ mutate(l,{all:true,style,t:rand(1,.8),size:rand(.85,.5)}); roll(l); });
+    return 2300;
+  },
+  passing(){                                       // 가는 글자들 사이로 굵은 글자 하나가 지나간다
+    const style=pick(['lines','solid','duo','outline']), look={style,colors:[palette[0],palette[1]]};
+    each(0,home);
+    for(let n=0;n<6;n++) setTimeout(()=>each(0,(l,i)=>{
+      if(i===n) mutate(l,{all:true,look,t:1,size:.72,calm:true}); else if(i===n-1) home(l);
+    }),500+n*330);
+    setTimeout(()=>each(0,(l,i)=>i===5&&home(l)),500+6*330);
+    return 3300;
+  },
+  slope(){                                         // 가는 글자에서 굵은 글자로 이어지는 단계
+    const flip=Math.random()<.5, style=pick(['solid','lines','duo']), color=pick([palette[0],INK]);
+    each(70,(l,i)=>{ const v=(flip?5-i:i)/5; mutate(l,{all:true,look:{style,colors:[color,color===INK?palette[0]:palette[1]]},t:lerp(.15,1,v),size:lerp(.8,.5,v),calm:true}); });
+    return 2300;
+  },
+  rhythm(){                                        // 큰 글자와 작은 글자가 천천히 자리를 바꾼다
+    each(0,l=>mutate(l,{all:true,style:pick(['lines','solid','outline']),t:.85,calm:true}));
+    for(let n=0;n<3;n++) setTimeout(()=>each(40,(l,i)=>{
+      l.main.to.k=sizeAt(l.main,(i+n)%2?.9:.15); settle(l); wake();
+    }),n*750);
+    return 2900;
+  }
+};
+let beats=4,round=0,scene='',lastPick=null,seen=true;
+function beat(){
+  let wait=rand(720,430);
+  if(view==='home'&&!document.hidden&&seen&&!calm.matches){
+    if(beats--<=0){
+      beats=Math.round(rand(5,3));
+      if(++round%3===0){                             // 원래 로고로 모인 뒤 팔레트를 바꾼다
+        each(70,home); wait=2300; palette=pick(PALETTES.filter(p=>p!==palette));
+      }
+      else{ scene=pick(Object.keys(SCENES).filter(n=>n!==scene)); wait=SCENES[scene](); }
+    }else{
+      const open=letters.filter(l=>free(l)&&l!==lastPick).sort(()=>Math.random()-.5);
+      open.slice(0,pick([1,1,2])).forEach(l=>mutate(lastPick=l));
+    }
+  }
+  setTimeout(beat,wait);
+}
+
+// ---- 마우스: 대면 그 모습에서 멈추고, 움직인 만큼 변한다 ----
+let group=[],prev=null,travel=0;
+const COLOR_EVERY=320;                             // 이만큼 휘저으면 다음 색과 무늬
+const LINGER=1300;                                 // 벗어난 뒤 다시 혼자 변하기까지(ms)
+function inside(p,x,y){
+  const own=p===held, m=own?(p.kind==='stem'?26:6):0;
+  const top=own?p.base-(p.top||p.h0*p.max)-24:Math.min(p.base-p.h0,p.liveTop)-16;
+  return x>=p.zone[0]-m&&x<p.zone[1]+m&&y>=top&&y<=p.base+18;
+}
+const find=(x,y)=>held&&inside(held,x,y)?held:parts.find(p=>p!==held&&inside(p,x,y));
+const point=e=>new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+function grab(p,y){
+  held=p; group=[p]; travel=0;
+  if(p.ring){                                      // 원과 선이 맞닿은 곳이면 둘이 같이
+    const r=byId[p.ring], D=r.d*r.now.k;
+    if(Math.abs(y-(BASE-D/2))<D*.2) group=[r,p];
+  }
+  if(!p.letter.pinned&&!calm.matches){             // 지금 보이는 모습 그대로 멈춘다
+    for(const q of p.letter.parts){ q.to.k=q.now.k; q.vel.k=.5; q.vel.y=0; }
+    settle(p.letter,p); wake();
+  }
+  document.documentElement.style.cursor='pointer';
+}
+function drop(){
+  if(held) held.letter.rest=performance.now()+LINGER;
+  held=null; group=[]; prev=null; document.documentElement.style.cursor='';
+}
+function move(e){
+  if(view!=='home') return;
+  const {x,y}=point(e), p=find(x,y);
+  if(p!==held){ drop(); if(p) grab(p,y); prev={x,y}; return; }
+  if(!held) return;
+  const dx=x-prev.x, dy=y-prev.y, l=held.letter; prev={x,y};
+  if(l.pinned) return;
+  const span=held.kind==='stem'?80:(held.zone[1]-held.zone[0])*.7;
+  for(const q of group) q.t=clamp(q.t+dx/span);    // 좌우: 두께
+  const lead=group[0];
+  if(lead.kind==='stem') lead.to.k=clamp(lead.to.k-dy/lead.h0,.2,lead.top/lead.h0);   // 위아래: 길이
+  else{
+    const k=sizeAt(lead,clamp(sizePos(lead,lead.to.k)-dy/(lead.h0*.85)));             // 위아래: 크기
+    if(group[1]) group[1].to.k*=k/lead.to.k;
+    lead.to.k=k;
+  }
+  settle(l,lead);
+  travel+=Math.hypot(dx,dy);
+  if(travel>COLOR_EVERY){ travel=0; const look=newLook(l); for(const q of group) paint(q,look); settle(l,lead); }
+  wake();
+}
+function toggle(e){
+  if(view!=='home'||e.target.closest?.('nav,.ctl')) return;                                // 클릭: 고정 / 해제. 빈 곳은 전부 해제
+  const {x,y}=point(e), p=find(x,y);
+  if(!p){ for(const l of letters) l.pinned=false; return; }
+  const l=p.letter; l.pinned=!l.pinned;
+  if(calm.matches) return;
+  for(const q of l.parts){
+    if(l.pinned){ q.vel.k=-1.5; q.vel.w=q.now.w*3; }   // 꾹 눌리는 느낌
+    else q.vel.k=1.5;                                  // 풀려나며 튀어 오르는 느낌
+  }
+  if(!l.pinned){ roll(l); hop(l,260); }
+  wake();
+}
+parts.forEach(draw);
+addEventListener('pointermove',move);
+addEventListener('pointerdown',move);
+addEventListener('pointerup',e=>{ if(e.pointerType!=='mouse') setTimeout(drop,30); });
+addEventListener('pointercancel',drop);
+document.documentElement.addEventListener('pointerleave',drop);
+addEventListener('click',toggle);
+new IntersectionObserver(es=>{ seen=es[es.length-1].isIntersecting; }).observe(svg);
+setTimeout(beat,700);
+
+// ================= Work =================
+// 작업물 목록. img가 썸네일이고, 비어 있으면 빈 칸으로 나온다
+const WORKS=[
+  {name:'halo',         type:['UI·UX', 'HUD', 'Branding', 'Interaction'], img:'img/halo.jpg'},
+  {name:'still riding', type:['BX', 'Brand Campaign', 'Web Design'], img:'img/still-riding.jpg'},
+  {name:'BON-D',        type:['UI·UX', 'Branding', 'Service Design', 'Web Design'], img:'img/bon-d.jpg'},
+  {name:"LET'S SYNC!",  type:['Branding', 'Visual Identity', 'Editorial Design', 'Exhibition', 'Poster', 'Web Design'], img:'img/lets-sync.jpg'}
+];
+const list=$('works');
+WORKS.forEach(w=>{ w.id=w.name.toLowerCase().replace(/'/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''); });   // 주소: #still-riding
+const node=(tag,cls,text)=>{ const n=document.createElement(tag); if(cls) n.className=cls; if(text) n.textContent=text; return n; };
+const tiles=WORKS.map((w,i)=>{
+  const li=node('li'), link=li.appendChild(node('a')), cover=node('div','cover'), info=node('div','info');
+  li.style.setProperty('--i',i);
+  if(w.img){ const im=node('img'); im.src=w.img; im.alt=w.name; cover.appendChild(node('div','clip')).append(im); }
+  info.append(node('h2','',w.name),node('p','',w.type.join(', '))); link.href='#'+w.id; link.append(cover,info); list.append(li);
+  return {li,cover};
+});
+// 랜딩과 작업 목록 사이: 로고가 사라지고 작업 칸이 차례로 떠오른다
+function go(to,instant){
+  finish(); if(to===view) return;
+  const root=document.documentElement, still=instant||calm.matches;
+  drop(); if(view==='gallery') shutGallery(); if(view==='about') $('about').hidden=true;
+  for(const a of document.querySelectorAll('.menu a')) a.getAttribute('href')==='#'+to?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+  if(to==='gallery'){
+    letters.forEach(l=>{ l.pinned=false; }); list.hidden=true; list.classList.remove('on');
+    view='gallery'; root.classList.add('work','gallery'); showGallery();
+  }else if(to==='about'){
+    letters.forEach(l=>{ l.pinned=false; }); list.hidden=true; list.classList.remove('on');
+    view='about'; root.classList.add('work'); $('about').hidden=false; scrollTo(0,0);
+  }else if(to==='work'){
+    letters.forEach(l=>{ l.pinned=false; });
+    view='work'; root.classList.add('work'); list.hidden=false; scrollTo(0,0);
+    list.classList.toggle('still',still); list.getBoundingClientRect(); list.classList.add('on');
+  }else{
+    const end=()=>{ list.hidden=true; root.classList.remove('work'); scrollTo(0,0); view='home'; };
+    list.classList.remove('on'); view='leaving';
+    if(still) end(); else later(260,end);
+  }
+}
+
+// ================= 상세 =================
+// 상세 내용. shots에 이미지나 영상 주소를 넣으면 위에서부터 차례로 놓이고(@는 프로젝트 이름의 폴더, half는 반 폭, strip은 흐르는 띠, band는 색 바탕 위 세로 영상), 비어 있으면 썸네일과 빈 칸 두 개가 나온다
+const DETAILS={
+  'halo':{page:'halo/page-e013971b.html',period:'2026. 12',tools:['Figma','Photoshop','After Effects','Claude','Midjourney','Kling','Three.js'],link:'https://adneue.github.io/halo/',shots:[],
+    en:'halo is a collaborative EVA platform set on a private space station in the 2030s. Crew members outside and inside share a spacewalk, yet explain positions and targets mostly by voice. halo links the helmet HUD with the station screens, so both see the same procedure, location and camera feed in real time. Three views each cover transit, work and emergency, and the brand grows from the ring of a halo.',
+    ko:'halo는 2030년대 민간 우주정거장을 배경으로 한 선외활동 협업 플랫폼입니다. 우주유영은 선외 크루와 선내 크루가 함께 수행하지만, 위치와 작업 대상을 대부분 음성 교신으로만 설명해야 합니다. halo는 헬멧 HUD와 선내 화면을 연결하여 작업 절차와 위치, 카메라 영상을 실시간으로 공유합니다. 이동, 작업, 이상 상황에 맞추어 화면을 3개씩 설계하고, 빛무리의 고리에서 출발한 로고와 브랜드 요소를 제작하였습니다.'},
+  'still-riding':{period:'2026. 09 - 12',link:'https://adneue.github.io/stillriding/',tools:['Illustrator','Photoshop','After Effects','Claude','Midjourney','Kling'],
+    shots:['@hero.jpg','@brand.jpg','@logo-motion.mp4',
+      {src:'@symbol.mp4',r:'1/1',half:1},{src:'@logo-slogan.jpg',r:'1/1',half:1},
+      '@poster-mockup.jpg','@feed-mockup.jpg',
+      {strip:[1,2,3,4,5,6,7,8,9].map(k=>`@feed-${k}.jpg`),r:'1840/736'},
+      {band:['@story-1.mp4','@story-2.mp4','@story-3.mp4'],r:'1440/738',bg:'#324f3d'},
+      '@site-scroll.mp4','@popup-main-2.jpg',
+      {src:'@popup-1.jpg',r:'4/3',half:1},{src:'@popup-2.jpg',r:'4/3',half:1},{src:'@billboard.jpg',r:'4096/2800'}],
+    en:'still riding is a fictional brand campaign for the British brand Barbour. It moves the horse and the waxed jacket, both long part of English country living, onto city streets to show a heritage that carries on in everyday life. The slogan WEAR OUT means both to wear something until it is worn and to put it on and go out. A logo, a horse symbol and a tartan grid extend across posters, Instagram, a website and a pop-up.',
+    ko:'still riding은 영국 브랜드 Barbour의 가상 브랜드 캠페인입니다. 영국 전원 생활과 함께해 온 말과 왁스 재킷을 도시의 거리로 옮겨, 브랜드의 헤리티지가 오늘의 일상에서도 이어지고 있음을 보여주고자 하였습니다. 슬로건 WEAR OUT에는 오래 입어 닳을수록 멋이 난다는 뜻과 입고 밖으로 나간다는 뜻을 함께 담았습니다. 로고와 말 심볼, 타탄 체크 그리드를 포스터와 인스타그램, 웹사이트, 팝업에 적용하였습니다.'},
+  'bon-d':{period:'2026. 03 - 06',link:'https://adneue.github.io/bon-d/',tools:['Figma','Photoshop','After Effects','Blender','Claude','ChatGPT'],team:'Team project',role:'Project Proposal, Symbol & Logotype, UI Design, Web Design, Image Generation',shots:[
+      '@cover.jpg',{src:'@hand.jpg',r:'1672/941'},{card:'coin',r:'1920/1373'},'@logo-film.mp4',{src:'@mark.jpg',r:'885/650',half:1},{src:'@app-icon.jpg',r:'885/650',half:1},{src:'@key-visual.jpg',r:'2400/2320'},
+      {src:'@flow-3.mp4',r:'3/2'},
+      {src:'@dash-phone.jpg',r:'885/1240',half:1,tall:1},{src:'@asset-ratio-2.mp4',r:'885/534',half:1},{src:'@asset-chart-2.mp4',r:'885/677',half:1},{src:'@coin-wide.mp4',r:'4/3'},
+      {src:'@inherit-give.mp4',r:'885/1137',half:1},{src:'@inherit-add-2.mp4',r:'885/1137',half:1},
+      {src:'@notify-1.jpg',r:'885/1400',half:1},{src:'@notify.mp4',r:'885/1400',half:1},{src:'@closing.jpg',r:'1672/941'},
+      {src:'@record.mp4',r:'885/1090',half:1},{src:'@record-types-2.mp4',r:'885/1090',half:1},{src:'@sns.mp4',r:'2400/942'},
+      {src:'@identity.jpg',r:'1796/1100'},{src:'@bito-3.jpg',r:'1/1',half:1,w:'113.048%'},{src:'@bito-1.jpg',r:'1766/2296',half:1,w:'86.952%'},{src:'@bito-2.jpg',r:'1800/1060'}],
+    en:'BON-D is a digital inheritance platform where people manage assets and records scattered across institutions and prepare their inheritance while they are still alive. Users connect their assets, choose recipients and set each share, then leave messages alongside. Difficult legal terms are rewritten in plain language, and the AI guide BITO explains the steps ahead.\n\nThis was a team project of three. I proposed the project and was responsible for the symbol and logotype, app UI, website and image generation.',
+    ko:'BON-D는 여러 기관과 플랫폼에 흩어진 자산과 기록을 한곳에서 관리하고, 상속을 생전에 준비할 수 있도록 돕는 디지털 상속 관리 플랫폼입니다. 사용자는 자산을 연결한 뒤 상속받을 사람과 배분 비율을 정하고, 전하고 싶은 메시지를 함께 남길 수 있습니다. 어려운 상속 용어는 이해하기 쉬운 말로 바꾸었으며, AI 가이드 BITO가 필요한 절차를 안내합니다.\n\n3인 팀 프로젝트로 진행하였으며, 기획 제안과 심볼 및 로고타입, 앱 UI, 웹 디자인, 이미지 생성을 담당하였습니다.'},
+  'lets-sync':{period:'2026. 09 - 12',link:'https://www.digital-media.kr/degreeshow/2026/',tools:[],team:'Team project',role:'Key Visual (Main), Brand Identity, Web Design, Mobile Design, Poster, Motion Poster, Leaflet, Honeycomb Board, Profile Photo Retouching, Goods, Exhibition Planning',shots:['img/lets-sync.jpg',{src:'@gloss-2.mp4',r:'16/9'},{src:'@shapes-2.svg',r:'1/1',half:1},{letters:1,r:'1/1',half:1},{src:'@letter.webp',r:'1711/1060'},{src:'@poster-2.webp',r:'1300/800'},{src:'@poster-stool.jpg',r:'1/1',half:1},{src:'@motion-poster.mp4',r:'1/1',half:1,box:'#F4F4F4'},{src:'@leaflet.webp',r:'1300/550'},{src:'@leaflet-mockup.webp',r:'16/10'},{src:'@sticker-mockup.webp',r:'4000/4319',half:1},{src:'@sticker.webp',r:'4000/4319',half:1},{src:'@site-live.mp4',r:'4/3'},{src:'@board-corner.webp',r:'4/5',half:1},{src:'@board-stand.webp',r:'4/5',half:1}],
+    en:'LET’S SYNC! is the theme of 2026 DELIGHT INSIGHT, the graduation exhibition of Digital Media Design at Kaywon University of Art & Design. It stands for a generative connection, where different personalities influence each other and open new possibilities. The graphics build on particles that gather and scatter while letters connect and change, across posters, motion, the exhibition space and the website.',
+    ko:'LET’S SYNC!는 계원예술대학교 디지털미디어디자인과의 졸업 전시 2026 DELIGHT INSIGHT의 주제입니다. 서로 다른 개성이 영향을 주고받으며 이전에는 없던 가능성을 만드는 생성적 연결을 의미합니다. 입자가 모이고 흩어지는 움직임을 바탕으로 글자가 연결되며 변하는 그래픽을 제작하고, 포스터와 모션, 전시 공간, 웹사이트에 적용하였습니다.'}
+};
+const page=$('project'), hero=page.querySelector('.pane'), EASE='cubic-bezier(.72,0,.16,1)';
+let opened=-1,spot=0,pending=null;
+function finish(){ const f=pending; pending=null; if(f) f(); }   // 진행 중이던 전환을 바로 끝낸다
+const later=(ms,fn)=>{ const f=pending=()=>{ clearTimeout(t); fn(); }, t=setTimeout(()=>{ if(pending===f) finish(); },ms); };
+function grow(from,to){                            // 작업 칸과 상세의 첫 이미지 사이를 잇는다
+  const px=q=>({left:q.left+'px',top:q.top+'px',width:q.width+'px',height:q.height+'px'});
+  return hero.animate([px(from),px(to)],{duration:850,easing:EASE,fill:'both'});
+}
+// 따로 만든 케이스 페이지(halo/page.html)를 상세 화면 위에 똑같은 배치로 얹는다
+let sheet=null,wait=0,sheetY=0;
+function showSheet(src,ms){
+  hideSheet(true);
+  wait=setTimeout(()=>{
+    const f=sheet=node('iframe','sheet'), touch=matchMedia('(max-width:700px)').matches;
+    f.title=page.querySelector('h1').textContent; f.allow='autoplay; fullscreen'; f.src=src+(rootEl.classList.contains('dark')?'#dark':'');
+    f.name=touch?'touch':''; sheetY=0; document.body.append(f);
+  },ms);
+}
+function hideSheet(now){
+  clearTimeout(wait); document.documentElement.classList.remove('away');
+  const f=sheet; sheet=null; if(!f) return;
+  f.classList.remove('on'); f.style.pointerEvents='none'; if(now) f.remove(); else setTimeout(()=>f.remove(),420);
+}
+addEventListener('message',e=>{
+  if(!sheet||e.source!==sheet.contentWindow||!e.data) return;
+  if(e.data.halo==='ready'){ send({dark:rootEl.classList.contains('dark'),wide:rootEl.classList.contains('wide')}); sheet.classList.add('on'); sheet.focus({preventScroll:true}); }
+  if(e.data.halo==='view') rootEl.classList.toggle('viewing',!!e.data.on);
+  if(e.data.halo==='wide') widen(false);
+  if(e.data.halo==='scroll'){ sheetY=e.data.y; document.documentElement.classList.toggle('away',!!e.data.away); }
+});
+
+// 리서치 카드: 화면에 들어오면 숫자가 올라오고, 그래픽은 7초마다 스스로 반복한다. 포인터에도 조금 반응한다
+const cardSeen=new IntersectionObserver(es=>es.forEach(e=>e.target.run(e.isIntersecting)),{threshold:.15});
+function card(pane,kind){
+  pane.classList.add('card'); pane.setAttribute('role','img'); pane.setAttribute('aria-label',{rate:'상속받는 과정에서 어려움을 겪는다고 응답한 비율 72%',loss:'상속 절차 부재 등의 이유로 영구 손실되는 암호 화폐 157M+',rise:'유언장 제도 미개선으로 인해 증가한 상속 분쟁 비율 59%'}[kind]); pane.append(document.getElementById('card-'+kind).content.cloneNode(true));
+  const svg=pane.querySelector('svg'), all=q=>[...svg.querySelectorAll(q)], T=7, clamp=v=>Math.max(0,Math.min(1,v));
+  const out=v=>1-Math.pow(1-clamp(v),4), io=v=>{ v=clamp(v); return v<.5?4*v*v*v:1-Math.pow(-2*v+2,3)/2; };
+  const back=v=>{ v=clamp(v); return v?1+2.2*Math.pow(v-1,3)+1.2*Math.pow(v-1,2):0; };
+  const glyphs=all('.g'), at={x:290,y:315,on:0}, to={x:290,y:315,on:0};
+  let draw;
+  if(kind==='rate'){                               // 열 명 중 일곱이 차례로 채워진다
+    const o=all('.o').map((g,i)=>({g,b:g.querySelector('.b'),x:98+96*(i%5),y:273+96*(i>4)}));
+    draw=(t,c)=>o.forEach((s,i)=>{
+      const near=at.on*Math.exp(-((at.x-s.x)**2+(at.y-s.y)**2)/9000), k=back((t-.1-i*.06)/.7)*(1-.16*near);
+      s.g.setAttribute('transform',`translate(${s.x} ${s.y}) scale(${Math.max(0,k).toFixed(4)})`);
+      if(s.b) s.b.setAttribute('transform',`scale(${(io((c-.6-i*.17)/.6)*(1-io((c-5.8-(6-i)*.05)/.5))).toFixed(4)})`);
+    });
+  }else if(kind==='loss'){                         // 점이 흩어져 사라졌다가 다시 모인다
+    const cv=pane.appendChild(document.createElement('canvas')), S=2.4, x=cv.getContext('2d'), D=5.47273, dots=[];
+    cv.width=580*S; cv.height=630*S;
+    for(let j=-27;j<=27;j++) for(let i=-27;i<=27;i++){ const u=i*D,v=j*D; if(u*u+v*v<148.5**2){
+      const r=Math.random(), a=Math.random()*6.283;
+      dots.push({x:290+u,y:314.5+v,r,dx:Math.cos(a)*26+46*r+18,dy:Math.sin(a)*26-52*Math.random()-14,w:((u-v)/300+.7)/1.4,stay:Math.random()<.14}); } }
+    draw=(t,c)=>{
+      x.setTransform(S,0,0,S,0,0); x.clearRect(0,0,580,630); x.fillStyle='#2089F9';
+      const B=[[],[],[],[],[]];
+      for(const d of dots){
+        const come=io((c-.1-(1-d.w)*.7-d.r*.5)/.9), go=d.stay?0:io((c-3.6-(1-d.w)*1.3-d.r*.7)/1.3), first=t<T;
+        let k=go>0?1-go:(d.stay&&!first?1:come), px=d.x, py=d.y;
+        if(k<=.02) continue;
+        const m=go>0?go:(d.stay&&!first?0:-(1-come)*.45); px+=d.dx*m; py+=d.dy*m;
+        if(at.on>.01){ const ex=px-at.x, ey=py-at.y, l=Math.hypot(ex,ey)||1, f=at.on*Math.max(0,1-l/62); px+=ex/l*f*20; py+=ey/l*f*20; }
+        B[Math.min(4,k*5|0)].push(px,py,1.82*(.35+.65*k));
+      }
+      B.forEach((l,n)=>{ x.globalAlpha=(n+1)/5; x.beginPath(); for(let i=0;i<l.length;i+=3){ x.moveTo(l[i]+l[i+2],l[i+1]); x.arc(l[i],l[i+1],l[i+2],0,6.283); } x.fill(); });
+    };
+  }else{                                           // 작은 원에서 큰 원으로 늘어난다
+    const cone=all('.cone')[0], big=all('.big')[0], bn=all('.bn')[0], old=all('.old')[0], A={x:166.42,y:382.58,r:67.83}, Z={x:363.05,y:270.36,r:118.36};
+    draw=(t,c)=>{
+      const a=back((t-.1)/.7), k=io((c-.6)/1.5)*(1-io((c-5.7)/1)), px=at.on*(at.x-290)*.05*k, py=at.on*(at.y-315)*.05*k;
+      const X=A.x+(Z.x-A.x)*k+px, Y=A.y+(Z.y-A.y)*k+py, R=(A.r+(Z.r-A.r)*k)*Math.min(1,a), L=Math.hypot(X-A.x,Y-A.y);
+      old.setAttribute('transform',`translate(${A.x} ${A.y}) scale(${Math.max(0,a).toFixed(4)}) translate(${-A.x} ${-A.y})`);
+      big.setAttribute('cx',X); big.setAttribute('cy',Y); big.setAttribute('r',Math.max(0,R-.5*(1-k)));
+      const n=clamp((k-.55)/.45); bn.style.opacity=n; bn.setAttribute('transform',`translate(${X} ${Y}) scale(${(R/Z.r).toFixed(4)}) translate(${-Z.x} ${-Z.y})`);
+      if(L<Math.abs(R-A.r)+1||a<1&&t<.8) return cone.setAttribute('d','');
+      const ux=(X-A.x)/L, uy=(Y-A.y)/L, q=(A.r-R)/L, s=Math.sqrt(Math.max(0,1-q*q)), p=(e,C,r)=>`${(C[0]+r*(ux*q-e*uy*s)).toFixed(2)} ${(C[1]+r*(uy*q+e*ux*s)).toFixed(2)}`;
+      cone.setAttribute('d',`M${p(1,[A.x,A.y],A.r)}L${p(1,[X,Y],R)}L${p(-1,[X,Y],R)}L${p(-1,[A.x,A.y],A.r)}Z`);
+    };
+  }
+  let t=0, last=0, id=0;
+  const paint=()=>{ glyphs.forEach((g,i)=>g.setAttribute('transform',`translate(0 ${(96*(1-out((t-.5-i*.09)/1.1))).toFixed(2)})`)); draw(t,t%T); };
+  const tick=now=>{ id=requestAnimationFrame(tick); const dt=Math.min(.05,(now-last)/1000); last=now; t+=dt; for(const k in at) at[k]+=(to[k]-at[k])*Math.min(1,dt*9); paint(); };
+  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  pane.run=on=>{ if(!pane.isConnected) on=false; if(calm){ t=3.4; paint(); return; } cancelAnimationFrame(id); if(on){ last=performance.now(); id=requestAnimationFrame(tick); } };
+  pane.addEventListener('pointermove',e=>{ if(e.pointerType!=='mouse') return; const b=pane.getBoundingClientRect(); to.x=(e.clientX-b.left)/b.width*580; to.y=(e.clientY-b.top)/b.height*630; if(!to.on){ at.x=to.x; at.y=to.y; } to.on=1; });
+  pane.addEventListener('pointerleave',()=>to.on=0);
+  if(calm) t=3.4; paint(); cardSeen.observe(pane);
+}
+
+// 코인: 천천히 흔들리고, 글자는 코인과 겹친 부분만 흰색이 된다
+function coins(pane){
+  pane.classList.add('card'); pane.setAttribute('role','img'); pane.setAttribute('aria-label','One platform. Every asset. Forever secured.');
+  pane.append(document.getElementById('card-coin').content.cloneNode(true));
+  const mv=[...pane.querySelectorAll('.mv')]; let t=0,last=0,id=0,p=0,q=0,tp=0,tq=0;
+  const paint=()=>{ const v=`translate(${(960+Math.sin(t*.5)*32+p*18).toFixed(2)} ${(686.5+Math.sin(t*.8+1)*12+q*14).toFixed(2)}) scale(1.06) translate(-960 -686.5)`; mv.forEach(g=>g.setAttribute('transform',v)); };
+  const tick=now=>{ id=requestAnimationFrame(tick); const d=Math.min(.05,(now-last)/1000); last=now; t+=d; p+=(tp-p)*Math.min(1,d*3); q+=(tq-q)*Math.min(1,d*3); paint(); };
+  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  pane.run=on=>{ cancelAnimationFrame(id); if(on&&!calm&&pane.isConnected){ last=performance.now(); id=requestAnimationFrame(tick); } };
+  pane.addEventListener('pointermove',e=>{ if(e.pointerType!=='mouse') return; const b=pane.getBoundingClientRect(); tp=(e.clientX-b.left)/b.width*2-1; tq=(e.clientY-b.top)/b.height*2-1; });
+  pane.addEventListener('pointerleave',()=>tp=tq=0);
+  paint(); cardSeen.observe(pane);
+}
+
+const inView=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()),{rootMargin:'20% 0px'});   // 보이는 영상만 재생
+// 상세의 첫 사진이 썸네일과 다르면, 칸이 움직이는 동안 두 사진을 겹쳐 바꾼다
+function veil(w,from,to){
+  const first=DETAILS[w.id].shots[0]; if(!first||first===w.img||!w.img) return;
+  const im=node('img'); im.src=w.img; im.alt=''; hero.append(im);
+  im.animate([{opacity:from},{opacity:to}],{duration:700,easing:'ease-in-out',fill:'forwards'}).onfinish=()=>{ if(!to) im.remove(); };
+}
+// LET'S SYNC! 한 글자씩: 낱말 순서대로 넘기되 돌 때마다 다른 모양이 나온다. 숫자를 줄이면 더 빨라진다
+const LETTER_MS=200;
+const LETTERS='FF3D87 940067 FF9500 8B07B7 C681FF BFFF00 FF36B9 E53500 B700C4 F4FFC4 5600BF A2FFFF FFB338 B443FF B12A6E FFF957 39FEE2 D4FC66 FDD2FF BAE1FF A6A6FF FF8CAF FF2DC0 4026D7 3B00BA D2FF20 FF88D9 F648FF FF90CD 00DEE5 FFE32D ACACAC FD8BFF A4FFE1 FFF9DE FD00A0 00E9F1 E5BFFF C3006E 204CFF 00E1E5 FF7B00 A362FF DE90FF BFFF9E 00E6FF 320033 E06EFF FCF400 A353FF 00CFC4 FB2ED9 AFFFD8 C637FF E9003A FFF700 A8FF76 E5FF99 E70096 FF76E6 B5FF81 4410C7 FE4C00 EEFFA8 FF9FAA EE0053 FFEF9E 9A00C5 EEFFE0 481BD2 F32051 BCFF89 C208C5 FF2600 FF3052 FF209E FFC144 230F5E A3FF47 FFB2EE FFE88B E734FF FF3FC5 8CBEFF FFB4FA E0FF46 B949FF A300C7 C8FF00 B1DFFF 0033FF ED005F 1A05FF 3B7DFF D600BD B2FFC0 F2FF38 D3D3D3 FFCC25 E1FFDB F03A3D FF7D72 FF61B6 C1FF26 FBDEFF FF748C D300D0 FFDD00 1FF4FF A8FF85 ED168C FF5F02 A600E2 D0FF50 0A0C3F F7FF0C FFAD32 2F1CFF F4FF81 00334C FFF23D 7000C6 FF563C 5E5E5E 67EC20 78FFB3 7700BC 3DFF98 BBFF8A 74F5D7 002BD9 FF781E 1DF8EA E2FF26 00D0E3 FF93CE FFC663 B2B2B2 F98AFF E2E2E2 0051C3 19E8E1 FFE252 FFE6E6'.split(' '), SPELL=[[26,27,34,36,38,32,24,30,29],[18,28,20,22,4,7,5,1,3],[92,75,78,37,91,21,89,73,76],[131,135,117,128,125,109,144,106,112,129,100,107,134,116,104,111,118,127,108,110,119,138,124,137,136,105,114,132,126,130,123,121,122,113,115,120],[51,33,63,49,17,52,88,48,46],[70,65,19,90,35,53,68,71,67],[23,94,93,99,96,39,64,97,72],[69,45,77,31,50,6,41,44,98],[74,66,43,2,42,40,95,47,25],[142,15,60,61,57,140,11,103,56,8,86,143,83,62,87,16,102,84,59,14,101,133,10,82,80,58,139,85,12,55,54,141,9,81,79,13]];
+const LT_BEAT={n:0,t:0,on:new Set()};
+const beatRun=()=>{ clearInterval(LT_BEAT.t); if(LT_BEAT.on.size) LT_BEAT.t=setInterval(()=>{ LT_BEAT.n=(LT_BEAT.n+1)%360; LT_BEAT.on.forEach(f=>f()); },calm.matches?1600:LETTER_MS); };
+function letterBox(pane){
+  pane.classList.add('lt'); pane.setAttribute('role','img'); pane.setAttribute('aria-label',"LET'S SYNC! 레터링이 한 글자씩 바뀌는 모션");
+  const id=k=>SPELL[k%10][(k/10|0)%SPELL[k%10].length], im={};
+  const get=n=>im[n]||(im[n]=(()=>{ const m=node('img'); m.alt=''; m.decoding='sync'; m.src=`lets-sync/l/${String(n).padStart(3,'0')}.svg`; pane.append(m); return m; })());
+  let cur=null;
+  const show=()=>{ const k=LT_BEAT.n, n=id(k), m=get(n); for(let j=1;j<13;j++) get(id((k+j)%360)); if(!m.complete||m===cur) return; if(cur) cur.classList.remove('on'); m.classList.add('on'); cur=m; pane.style.background='#'+LETTERS[n-1]; };
+  new IntersectionObserver(([e])=>{ e.isIntersecting?(show(),LT_BEAT.on.add(show)):LT_BEAT.on.delete(show); beatRun(); }).observe(pane);
+}
+function open(i,instant){
+  finish(); if(view==='detail'&&opened===i) return;
+  const fromGal=view==='gallery';
+  if(view==='detail') close(true);
+  if(view!=='work') go('work',true);
+  hist=fromGal;
+  const t=tiles[i], w=WORKS[i], info=DETAILS[w.id], still=instant||calm.matches, a=t.cover.getBoundingClientRect(), root=document.documentElement;
+  spot=scrollY; opened=i; view='detail';
+  const h1=page.querySelector('h1'); h1.textContent=w.name;
+  if(info.link){ const a=h1.appendChild(node('a','go')); a.href=info.link; a.target='_blank'; a.rel='noopener'; a.setAttribute('aria-label',w.name+' 웹사이트 새 탭으로 열기'); a.title='Visit website'; a.innerHTML='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M3.4 2H10v6.6"/></svg>'; }
+  page.querySelector('.team').textContent=info.team||''; page.querySelector('.role').textContent=info.role||'';
+  page.querySelector('.period').textContent=info.period; page.querySelector('.tools').textContent=info.tools.join(', ');
+  page.querySelector('.type').textContent=w.type.join(', ');
+  page.querySelector('[lang=en]').textContent=info.en; page.querySelector('[lang=ko]').textContent=info.ko;
+  page.classList.toggle('full',!!info.page); root.classList.toggle('full',!!info.page);
+  const shots=info.page?[w.img]:info.shots.length?info.shots:[w.img,'',''], box=page.querySelector('.shots');
+  while(box.children.length>1) box.lastChild.remove();
+  hero.replaceChildren();
+  const media=(u,alt)=>{                          // 이미지 또는 소리 없는 반복 영상
+    u=u.replace('@',w.id+'/'); const v=u.endsWith('.mp4'), m=node(v?'video':'img');
+    if(v){ m.muted=m.loop=m.playsInline=true; m.preload='metadata'; m.poster=u.replace('.mp4','.jpg'); m.setAttribute('aria-label',alt); inView.observe(m); } else m.alt=alt;
+    m.src=u; return m;
+  };
+  shots.forEach((it,n)=>{
+    const o=typeof it==='string'?{src:it}:it, pane=n?box.appendChild(node('div','shot'+(o.half?' half':'')+(o.tall?' tall':'')+(o.third?' third':''))).appendChild(node('div','pane')):hero, alt=`${w.name} ${n+1}`; if(o.w){pane.parentNode.classList.add('fit');pane.parentNode.style.setProperty('--w',o.w)}
+    if(n&&o.r) pane.parentNode.style.aspectRatio=o.r;
+    if(o.bg) pane.style.background=o.bg; if(o.box){ pane.classList.add('boxed'); pane.style.background=o.box; }
+    if(o.letters){ letterBox(pane); return; }
+    if(o.card){ o.card==='coin'?coins(pane):card(pane,o.card); return; }
+    if(o.src) pane.append(media(o.src,alt));
+    if(o.strip){ const t=pane.appendChild(node('div','strip')); if(o.sr) t.style.setProperty('--sr',o.sr); for(let k=0;k<2;k++) o.strip.forEach(u=>t.append(media(u,k?'':alt))); }
+    if(o.band){ const t=pane.appendChild(node('div','band')); o.band.forEach(u=>t.append(media(u,alt))); }
+  });
+  root.classList.add('detail'); page.hidden=false; page.classList.remove('bye');
+  t.li.style.visibility='hidden'; list.style.top=-spot+'px'; list.classList.add('ghost');
+  viewer.mark(); scrollTo(0,0);
+  const b=hero.parentNode.getBoundingClientRect();
+  const done=()=>{ list.hidden=true; list.classList.remove('ghost'); };
+  page.classList.add('on');
+  if(info.page) showSheet(info.page,still?0:900);
+  if(still) return done();
+  if(!info.page) veil(w,1,0);
+  const fly=grow({left:a.left-b.left,top:a.top-b.top,width:a.width,height:a.height},{left:0,top:0,width:b.width,height:b.height});
+  later(860,()=>{ fly.cancel(); done(); });
+}
+function close(instant){                           // 작업 목록으로
+  finish(); if(view!=='detail') return;
+  viewer.hide(true); widen(false,true); rootEl.classList.remove('viewing');
+  const t=tiles[opened], still=instant||calm.matches, a=hero.getBoundingClientRect(), b=hero.parentNode.getBoundingClientRect(), y=scrollY, root=document.documentElement;
+  const full=root.classList.contains('full')&&sheetY>4;
+  hideSheet(still||!full); view='work'; opened=-1; list.hidden=false; list.style.top='';
+  page.style.top=-y+'px'; page.classList.add('bye'); page.classList.remove('on'); root.classList.remove('detail','full');
+  scrollTo(0,spot);
+  const done=()=>{ t.li.style.visibility=''; page.hidden=true; page.style.top=''; page.classList.remove('bye'); };
+  if(full||still) return done();                   // 긴 페이지는 스크롤 위치가 제각각이라 그대로 걷어 낸다
+  veil(WORKS[tiles.indexOf(t)],0,1);
+  const c=t.cover.getBoundingClientRect();
+  const fly=grow({left:a.left-b.left,top:a.top-b.top,width:a.width,height:a.height},{left:c.left-b.left,top:c.top-b.top,width:c.width,height:c.height});
+  later(860,()=>{ done(); fly.cancel(); });
+}
+// ================= Gallery =================
+// 상세에 넣은 이미지와 영상을 모두 모은다. 상세에 넣으면 여기에도 저절로 들어간다
+const HALO=[['img/hero.jpg','1232/850'],['video/intro-loop.mp4','16/9','img/intro-loop.jpg'],['video/background.mp4','16/9'],['video/visual-identity.mp4','16/9'],['img/icons.svg','1840/800'],['img/earth.jpg','2560/1707'],
+  ...[1,2,3].map(k=>[`video/screens/H${k}.mp4`,'1882/880',`img/screens/H${k}_poster.jpg`]),['video/screens/S1.mp4','2880/810','img/screens/S1.jpg'],['video/screens/S2.mp4','16/9','img/screens/S2.jpg'],['video/screens/S3.mp4','16/9','img/screens/S3.jpg']];
+const gal=$('gallery'), PIECES=WORKS.flatMap(w=>{
+  if(w.id==='halo') return HALO.map(([u,r,p])=>({w,u:'halo/'+u,r,p:p&&'halo/'+p}));
+  return DETAILS[w.id].shots.flatMap(it=>{ const o=typeof it==='string'?{src:it}:it;
+    return (o.letters?[['',o.r]]:o.src?[[o.src,o.r||'16/9',o.box]]:o.strip?o.strip.map(u=>[u,'4/5']):o.band?o.band.map(u=>[u,'9/16']):[]).map(([u,r,box])=>{ u=u.replace('@',w.id+'/'); return {w,u,r,box,p:u.endsWith('.mp4')?u.replace('.mp4','.jpg'):''}; }); });
+});
+let order=[],cols=0,keep=false,hist=false,galY=0,lastY=0;   // 상세에서 뒤로 오면 순서와 자리를 그대로 두고, 새로 열면 다시 섞는다
+const piece=(p,i)=>{
+  const f=node('figure','gi'), b=f.appendChild(node('div','gb')), v=p.u.endsWith('.mp4'), m=node(v?'video':'img'); if(p.u) b.append(m); else letterBox(b);
+  f.style.setProperty('--i',i); b.style.aspectRatio=p.r; if(p.w.id==='halo'&&v) b.style.background='#05070c'; if(p.box){ b.classList.add('boxed'); b.style.background=p.box; }
+  if(v){ m.muted=m.loop=m.playsInline=true; m.preload=p.p?'none':'metadata'; if(p.p) m.poster=p.p; m.setAttribute('aria-label',p.w.name); } else { m.loading='lazy'; m.decoding='async'; m.alt=p.w.name; }
+  if(p.u) m.src=p.u; b.work=p.w;
+  const [x,y]=p.r.split('/'); return {f,b,h:y/x+.045,m:v&&m};
+};
+function stack(){                                  // 가장 짧은 단에 하나씩 쌓는다
+  cols=innerWidth<=700?2:innerWidth<=1100?3:4;
+  const C=[...Array(cols)].map(()=>({el:node('div','gc'),h:0}));
+  order.forEach(o=>{ const c=C.reduce((a,b)=>b.h<a.h-.01?b:a); c.el.append(o.f); c.h+=o.h; });
+  gal.querySelectorAll('.gc').forEach(c=>c.remove()); gal.prepend(...C.map(c=>c.el));
+  order.forEach(o=>{ if(o.m){ inView.unobserve(o.m); inView.observe(o.m); } });
+}
+function showGallery(){
+  const back=keep&&order.length; keep=false;
+  if(!back){
+    order.forEach(o=>o.m&&inView.unobserve(o.m));
+    const a=[...PIECES]; for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; }
+    order=a.map(piece); galY=0;
+  }
+  gal.hidden=false; stack(); gview.mark(); lastY=galY; scrollTo(0,galY); if(back) requestAnimationFrame(()=>{ if(view==='gallery') scrollTo(0,galY); });
+}
+function shutGallery(){ galY=scrollY; gview.hide(true); gal.hidden=true; rootEl.classList.remove('gallery','away'); }
+addEventListener('resize',()=>{ if(view==='gallery'&&!rootEl.classList.contains('viewing')&&cols!==(innerWidth<=700?2:innerWidth<=1100?3:4)) stack(); });
+addEventListener('scroll',()=>{ if(view!=='gallery'||rootEl.classList.contains('viewing')) return; const d=scrollY-lastY; if(Math.abs(d)>5||scrollY<20){ rootEl.classList.toggle('away',scrollY>20&&d>0); lastY=scrollY; } },{passive:true});
+const route=first=>{
+  const h=location.hash.slice(1), i=WORKS.findIndex(w=>w.id===h);
+  if(i>=0) open(i,first||view!=='work');
+  else if(h==='work'){ if(view==='detail') close(first); else go('work',first); }
+  else if(h==='gallery'){ keep=view==='detail'&&hist; if(view==='detail') close(true); go('gallery',first); }
+  else if(h==='about'){ if(view==='detail') close(true); go('about',first); }
+  else if(h===''){ if(view==='detail') close(true); go('home',first); }
+};
+
+const POINT=[];                                    // 포인터 모양을 정하는 규칙들
+// 크게 보기: 상자를 복제하지 않고 그대로 들어 올려서 영상과 모션이 이어진다
+function makeViewer(host,find,tell,foot){          // foot: 사진 곁에 글을 놓을 때. area는 사진 자리, fill은 글, after는 사진이 놓인 뒤
+  const root=document.documentElement, calm=matchMedia('(prefers-reduced-motion:reduce)'), ease='cubic-bezier(.72,0,.16,1)';
+  const ui=document.createElement('div'); ui.className='viewer'; ui.hidden=true;
+  ui.setAttribute('role','dialog'); ui.setAttribute('aria-modal','true'); ui.setAttribute('aria-label','이미지 크게 보기');
+  ui.innerHTML='<button type="button" class="vx" aria-label="닫기"></button><button type="button" class="vp" aria-label="이전 이미지"></button><button type="button" class="vn" aria-label="다음 이미지"></button><span class="vc" aria-live="polite"></span>';
+  host.append(ui); const fb=foot?ui.appendChild(document.createElement('div')):null; if(fb){ fb.className='vf'; ui.classList.add('vg'); }
+  let items=[],at=-1,hole=null,busy=false,sx=null,fl=null,swiped=0,down=false;
+  const place=()=>{                                 // 화면에 맞는 배율로 가운데에 둔다
+    const el=items[at], small=innerWidth<=700, w=hole.w, h=hole.h, b=foot?foot.area():small?[16,68,innerWidth-32,innerHeight-136]:[72,56,innerWidth-144,innerHeight-112], k=Math.min(b[2]/w,b[3]/h);
+    const x=b[0]+(b[2]-w*k)/2, y=b[1]+(b[3]-h*k)/2;
+    el.style.cssText=hole.css+`;position:fixed;left:${x}px;top:${y}px;width:${w}px;height:${h}px;margin:0;aspect-ratio:auto;max-width:none;transform-origin:0 0;transform:scale(${k});z-index:61;touch-action:none;cursor:${items.length<2?'default':'none'}`;
+    if(foot){ el.style.borderRadius=4/k+'px'; foot.after(fb,y+h*k); }
+    return {x,y,k};
+  };
+  const lift=i=>{
+    at=(i+items.length)%items.length;
+    const el=items[at], q=el.getBoundingClientRect(), cs=getComputedStyle(el), box=document.createElement('div');
+    box.style.cssText=`grid-column:${cs.gridColumnStart}/${cs.gridColumnEnd};height:${q.height}px`;
+    hole={box,css:el.style.cssText,w:q.width,h:q.height}; el.before(box);
+    ui.querySelector('.vc').textContent=`${at+1} / ${items.length}`; if(fb) fb.replaceChildren(...foot.fill(el));
+    return {q,...place()};
+  };
+  const drop=()=>{ if(!hole) return; if(fl){ fl.cancel(); fl=null; } items[at].style.cssText=hole.css; hole.box.remove(); hole=null; };
+  const fly=(el,q,p,back)=>{
+    const a={transform:`translate(${q.left-p.x}px,${q.top-p.y}px) scale(1)`}, b={transform:`scale(${p.k})`};
+    return el.animate(back?[b,a]:[a,b],{duration:calm.matches?0:520,easing:ease});
+  };
+  function show(el){
+    items=find(); const i=items.indexOf(el); if(i<0||busy||at>=0) return;
+    root.classList.add('viewing'); ui.classList.toggle('one',items.length<2); ui.hidden=false; ui.offsetWidth; ui.classList.add('on');
+    const p=lift(i); fl=fly(el,p.q,p); ui.querySelector('.vx').focus({preventScroll:true}); tell(true);
+  }
+  function step(d){                                 // 움직임 없이 그 자리에서 바로 바뀐다
+    if(at<0||busy||items.length<2) return;
+    const n=at+d; drop(); lift(n);
+  }
+  function hide(now){
+    if(at<0||(busy&&!now)) return;
+    const el=items[at], end=()=>{ drop(); at=-1; busy=false; ui.hidden=true; root.classList.remove('viewing'); el.focus({preventScroll:true}); tell(false); };
+    ui.classList.remove('on'); if(now) return end();
+    let q=hole.box.getBoundingClientRect();
+    if(q.bottom<80||q.top>innerHeight-80){ scrollBy({top:q.top+q.height/2-innerHeight/2,behavior:'instant'}); q=hole.box.getBoundingClientRect(); }
+    busy=true; if(fl){ fl.cancel(); fl=null; } const p=place(), done=fly(el,q,p,true); done.onfinish=done.oncancel=end;
+  }
+  const hit=e=>{ const el=e.target.closest?.('[data-view]'); return el&&!(e.target!==el&&e.target.closest('button,a'))?el:null; };
+  host.addEventListener('click',e=>{
+    if(at>=0){ if(e.target.closest('.vx')||(e.target===ui&&Date.now()-swiped>300)) hide(); else if(e.target.closest('.vp')) step(-1); else if(e.target.closest('.vn')) step(1); return; }
+    const el=hit(e); if(el) show(el);
+  });
+  addEventListener('keydown',e=>{
+    if(at<0){ if((e.key==='Enter'||e.key===' ')&&e.target.matches?.('[data-view]')){ e.preventDefault(); show(e.target); } return; }
+    if(e.key==='Escape'){ e.preventDefault(); e.stopImmediatePropagation(); hide(); }
+    else if(e.key==='ArrowLeft') step(-1); else if(e.key==='ArrowRight') step(1);
+    else if(e.key==='Tab'){ const b=[...ui.querySelectorAll('button,a')].filter(x=>x.offsetWidth), k=b.indexOf(document.activeElement); e.preventDefault(); b[(k+(e.shiftKey?-1:1)+b.length)%b.length].focus(); }
+  });
+  // 누른 채 끌면 일정 거리마다 한 장씩 착착 바뀐다. 왼쪽으로 끌면 다음, 오른쪽으로 끌면 이전
+  const NOTCH=48;
+  addEventListener('dragstart',e=>{ if(e.target.closest?.('[data-view]')) e.preventDefault(); });
+  addEventListener('pointerdown',e=>{
+    if(at<0||busy||items.length<2||e.button||!items[at].contains(e.target)||e.target.closest('button')) return;
+    sx=e.clientX; down=true; e.preventDefault();
+  });
+  addEventListener('pointermove',e=>{
+    if(!down||at<0) return;
+    while(Math.abs(e.clientX-sx)>=NOTCH){ const d=e.clientX<sx?1:-1; sx-=d*NOTCH; swiped=Date.now(); step(d); }
+  });
+  const up=()=>{ if(down&&swiped) swiped=Math.max(swiped,Date.now()-200); down=false; };
+  addEventListener('pointerup',up); addEventListener('pointercancel',up);
+  addEventListener('resize',()=>{ if(at>=0&&hole&&!busy) place(); });
+  // 포인터를 따라다니는 유리 칩: 사진 위에서는 View detail, 크게 띄운 사진 위에서는 양쪽 화살표
+  POINT.push(t=>{
+    if(t.closest('button,a')) return null;
+    if(at>=0) return items.length>1&&items[at].contains(t)?'drag':null;
+    return !root.classList.contains('wide')&&t.closest('[data-view]')?'View detail':null;   // 확대 보기에서는 점 그대로
+  });
+  const mark=()=>find().forEach(el=>{ el.dataset.view=''; el.tabIndex=0; });
+  mark(); return {mark,hide};
+}
+// 포인터: 평소에는 작은 유리 점, 누를 수 있는 곳에서는 조금 커지고, 사진 위에서는 칩이 된다
+{
+  const root=document.documentElement;
+  if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+    const c=document.createElement('div'); c.className='chip'; c.setAttribute('aria-hidden','true'); document.body.append(c);
+    let x=-1,y=-1,now='';
+    const set=t=>{
+      if(!t||!t.closest||t.tagName==='IFRAME'){ now=''; c.classList.remove('on'); return; }
+      let k=null; for(const f of POINT) if(k=f(t)) break;
+      k=k||(t.closest('a,button,[role=tab],#mark *')?'link':'dot'); c.classList.add('on'); if(k===now) return; now=k;
+      const text=!['dot','link','drag'].includes(k);
+      c.classList.toggle('dot',k==='dot'||k==='link'); c.classList.toggle('link',k==='link'); c.classList.toggle('drag',k==='drag');
+      c.innerHTML=k==='drag'?'<svg viewBox="0 0 20 20"><path d="M2.5 10h15M6 6.5 2.5 10 6 13.5M14 6.5l3.5 3.5-3.5 3.5"/></svg>':''; if(text) c.textContent=k;
+    };
+    const look=()=>{ if(x>=0) set(document.elementFromPoint(x,y)); };
+    addEventListener('pointermove',e=>{ if(e.pointerType==='touch') return; root.classList.add('point'); x=e.clientX; y=e.clientY; c.style.translate=x+'px '+y+'px'; set(document.elementFromPoint(x,y)); });
+    const gone=()=>{ x=-1; set(null); };             // 다른 화면으로 넘어가면 이쪽 점은 지운다
+    addEventListener('pointerover',e=>{ if(e.target.tagName==='IFRAME') gone(); });
+    addEventListener('pointerout',e=>{ if(!e.relatedTarget||e.relatedTarget.tagName==='IFRAME') gone(); });
+    addEventListener('scroll',look,{passive:true});
+    addEventListener('click',()=>setTimeout(look,60)); addEventListener('keydown',()=>setTimeout(look,60));
+    root.addEventListener('pointerleave',()=>{ x=-1; set(null); });
+  }
+}
+// 확대 보기: 가운데 단을 화면 폭 전체로 펼친다. 보던 자리는 그대로 둔다
+function setWide(on,main,boxes){
+  const root=document.documentElement; if(root.classList.contains('wide')===on) return;
+  const top=scrollY<20, mid=innerHeight/2, el=boxes.find(b=>b.getBoundingClientRect().bottom>mid)||boxes[0], a=el.getBoundingClientRect(), f=(mid-a.top)/a.height;
+  root.classList.toggle('wide',on); dispatchEvent(new Event('resize'));
+  if(top) scrollTo(0,0); else { const b=el.getBoundingClientRect(); scrollBy({top:b.top+f*b.height-mid,behavior:'instant'}); }
+  if(!matchMedia('(prefers-reduced-motion:reduce)').matches) main.animate([{opacity:0},{opacity:1}],{duration:600,easing:'ease'});
+}
+
+const rootEl=document.documentElement, exBtn=document.querySelector('.ctl .ex'), dlBtn=document.querySelector('.ctl .dl');
+const send=o=>{ if(sheet) sheet.contentWindow.postMessage(o,'*'); };
+const shotsNow=()=>[...page.querySelectorAll('.shot')].filter(b=>b.querySelector('img,video,canvas,svg'));
+const gview=makeViewer(gal,()=>order.map(o=>o.b),()=>{},{
+  area:()=>{ const W=innerWidth,H=innerHeight; if(W<=700) return [16,64,W-32,H-230]; const u=W/1920,c=(W-480*u)/12; return [20*u+3*(c+40*u),56,6*c+200*u,H-112]; },   // 상세와 같은 가운데 4~9단
+  fill:el=>{ const w=el.work, d=DETAILS[w.id], a=node('a','vt'), l=node('dl','vd');
+    a.href='#'+w.id; a.setAttribute('aria-label',w.name+' 상세 보기'); a.append(node('span','',w.name));
+    [['Field',w.type.join(', ')],['Tools',d.tools.join(', ')],['Period',d.period]].forEach(([k,v])=>{ const c=k==='Tools'?'tl':''; if(v) l.append(node('dt',c,k),node('dd',c,v)); }); return [a,l]; },
+  after:(f,b)=>{ f.style.top=innerWidth<=700?b+16+'px':''; }
+});
+const viewer=makeViewer(page,()=>rootEl.classList.contains('full')?[]:shotsNow(),()=>{});
+POINT.push(t=>t.closest('#works .cover')?'View project':null);
+function widen(on,quiet){
+  if(quiet||rootEl.classList.contains('full')) rootEl.classList.toggle('wide',on); else setWide(on,page.querySelector('.shots'),[...page.querySelectorAll('.shot')]);
+  if(!quiet) send({wide:on});
+  exBtn.title=on?'원래 크기로':'확대 보기'; exBtn.setAttribute('aria-label',exBtn.title);
+}
+function setDark(on){
+  rootEl.classList.toggle('dark',on); send({dark:on});
+  dlBtn.title=on?'라이트 모드':'다크 모드'; dlBtn.setAttribute('aria-label',dlBtn.title);
+  try{ localStorage.setItem('adneue-dark',on?'1':''); }catch(e){}
+}
+exBtn.addEventListener('click',()=>widen(!rootEl.classList.contains('wide')));
+dlBtn.addEventListener('click',()=>setDark(!rootEl.classList.contains('dark')));
+addEventListener('keydown',e=>{ if(e.key==='Escape'&&rootEl.classList.contains('wide')) widen(false); });
+try{ if(localStorage.getItem('adneue-dark')) setDark(true); }catch(e){}
+addEventListener('hashchange',()=>route(false));
+document.querySelector('.logo a').addEventListener('click',e=>{ e.preventDefault(); history.pushState(null,'',location.pathname+location.search); route(false); });
+addEventListener('popstate',()=>route(false));
+route(true);
+}
+</script>
+</body>
+</html>
